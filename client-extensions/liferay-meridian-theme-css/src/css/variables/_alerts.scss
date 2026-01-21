@@ -1,0 +1,77 @@
+// .alert
+
+$alert-border-radius: $border-radius-lg;
+$alert-border-width: var(--alert-border-width);
+$alert-font-size: $font-size-sm;
+$alert-padding-x: 1rem;
+$alert-padding-y: 0.9375rem;
+
+// .alert .close
+
+$alert-close: (
+	top: 0.6rem,
+);
+
+// .alert-notifications .alert
+
+$alert-notifications-box-shadow: 0 0.5rem 1rem set-alpha($gray-900, 8%);
+
+// .alert-primary
+
+$alert-primary: (
+	color: c-unset,
+	lead: (
+		color: c-unset,
+	),
+	alert-indicator: (
+		color: $primary,
+	),
+);
+
+// .alert-info
+
+$alert-info: (
+	color: c-unset,
+	lead: (
+		color: c-unset,
+	),
+	alert-indicator: (
+		color: $info,
+	),
+);
+
+// .alert-success
+
+$alert-success: (
+	color: c-unset,
+	lead: (
+		color: c-unset,
+	),
+	alert-indicator: (
+		color: $success,
+	),
+);
+
+// .alert-warning
+
+$alert-warning: (
+	color: c-unset,
+	lead: (
+		color: c-unset,
+	),
+	alert-indicator: (
+		color: $warning,
+	),
+);
+
+// .alert-danger
+
+$alert-danger: (
+	color: c-unset,
+	lead: (
+		color: c-unset,
+	),
+	alert-indicator: (
+		color: $danger,
+	),
+);

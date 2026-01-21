@@ -1,0 +1,58 @@
+.table thead .btn-monospaced {
+	border-radius: $btn-border-radius-sm;
+	height: $btn-monospaced-size-sm;
+	width: $btn-monospaced-size-sm;
+}
+
+.table-sm thead .btn-monospaced {
+	border-radius: $btn-border-radius-xs;
+	height: $btn-monospaced-size-xs;
+	width: $btn-monospaced-size-xs;
+}
+
+.table-spaced {
+	@include clay-table-variant($c-table-spaced);
+}
+
+
+.fds .dnd-table {
+	border-color: $table-border-color !important;
+	border-radius: $table-border-radius !important;
+	color: $table-color !important;
+	font-size: $table-font-size !important;
+
+	.dnd-td,
+	.dnd-th {
+		border-color: $table-data-border-color;
+		padding: $table-cell-padding;
+
+		&.item-actions .btn-monospaced {
+			border-radius: $btn-border-radius-xs;
+			height: $btn-monospaced-size-xs;
+			width: $btn-monospaced-size-xs;
+		}
+	}
+
+	.dnd-tbody {
+		.dnd-tr {
+			&:hover {
+				background-color: $table-hover-bg;
+			}
+
+			&.selected {
+				background-color: $table-active-bg;
+			}
+
+			&:nth-child(odd):not(:hover):not(.selected) {
+				background-color: $table-accent-bg;
+			}
+
+			&:last-child {
+				.dnd-td,
+				.dnd-th {
+					border-bottom: none;
+				}
+			}
+		}
+	}
+}

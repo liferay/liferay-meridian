@@ -1,0 +1,22 @@
+.search-facet {
+    .panel-body {
+
+        > ul:last-child {
+            margin-bottom: 0;
+        }
+
+        .panel-body {
+            padding: 0;
+        }
+    }
+
+    .facet-value:not(:last-child) {
+        margin-bottom: 1rem;
+    }
+
+    .facet-clear-btn {
+        color: $text-secondary;
+        font-size: $font-size-xs;
+        margin-bottom: 1rem;
+    }
+}

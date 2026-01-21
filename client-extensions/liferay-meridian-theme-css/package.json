@@ -1,0 +1,15 @@
+{
+	"devDependencies": {
+		"rtlcss": "^4.3.0"
+	},
+	"liferayDesignPack": {
+		"baseTheme": "styled"
+	},
+	"main": "package.json",
+	"name": "@liferay/liferay-meridian-theme-css",
+    "private": true,
+	"scripts": {
+		"rtlCss": "rtlcss build/buildTheme/css/main.css build/buildTheme/css/main_rtl.css && rtlcss build/buildTheme/css/clay.css build/buildTheme/css/clay_rtl.css"
+	},
+	"version": "1.0.0"
+}

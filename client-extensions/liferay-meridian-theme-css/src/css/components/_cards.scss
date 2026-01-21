@@ -1,0 +1,54 @@
+.image-card {
+	&.card-interactive {
+		.aspect-ratio-item-center-middle {
+			scale: 1;
+			transform: translateZ(0);
+			transition: scale 0.3s ease;
+			translate: -50% -50%;
+		}
+
+		&:hover,
+		&.hover {
+			.aspect-ratio-item-center-middle {
+				scale: 1.03;
+			}
+		}
+
+		&:disabled,
+		&.disabled {
+			.aspect-ratio-item-center-middle {
+				scale: 1;
+			}
+		}
+	}
+}
+
+.card-outline {
+	@include clay-card-variant($card-outline);
+
+	&.card-interactive {
+		@include clay-card-variant($card-outline-interactive);
+	}
+}
+
+.card-flat {
+	@include clay-card-variant($card-flat);
+
+	&.card-interactive {
+		@include clay-card-variant($card-flat-interactive);
+	}
+}
+
+.card-flush {
+	@include clay-card-variant($card-flush);
+
+	.card-item-first {
+		@include clay-css(
+			map-get($card-flush, card-item-fist)
+		);
+	}
+
+	&.card-interactive {
+		@include clay-card-variant($card-flush-interactive);
+	}
+}

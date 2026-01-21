@@ -1,0 +1,278 @@
+// Theme Base Colors
+
+$white: var(--white, #fff);
+$gray-100: var(--gray-100);
+$gray-200: var(--gray-200);
+$gray-300: var(--gray-300);
+$gray-400: var(--gray-400);
+$gray-500: var(--gray-500);
+$gray-600: var(--gray-600);
+$gray-700: var(--gray-700);
+$gray-800: var(--gray-800);
+$gray-900: var(--gray-900);
+$black: var(--black, #000);
+
+$primary: var(--primary);
+$primary-d1: var(--primary-d1);
+$primary-d2: var(--primary-d2);
+$primary-l0: var(--primary-l0);
+$primary-l1: var(--primary-l1);
+$primary-l2: var(--primary-l2);
+$primary-l3: var(--primary-l3);
+
+$info: var(--info);
+$info-d1: var(--info-d1);
+$info-d2: var(--info-d2);
+$info-l1: var(--info-l1);
+$info-l2: var(--info-l2);
+
+$success: var(--success);
+$success-d1: var(--success-d1);
+$success-d2: var(--success-d2);
+$success-l1: var(--success-l1);
+$success-l2: var(--success-l2);
+
+$warning: var(--warning);
+$warning-d1: var(--warning-d1);
+$warning-d2: var(--warning-d2);
+$warning-l1: var(--warning-l1);
+$warning-l2: var(--warning-l2);
+
+$danger: var(--danger);
+$danger-d1: var(--danger-d1);
+$danger-d2: var(--danger-d2);
+$danger-l1: var(--danger-l1);
+$danger-l2: var(--danger-l2);
+
+$blue: var(--blue);
+$indigo: var(--indigo);
+$purple: var(--purple);
+$pink: var(--pink);
+$red: var(--red);
+$orange: var(--orange);
+$yellow: var(--yellow);
+$green: var(--green);
+$teal: var(--teal);
+$cyan: var(--cyan);
+
+// Spacers
+
+$spacers: (
+	0: var(--spacer-0, 0),
+	1: var(--spacer-1, 0.25rem),
+	2: var(--spacer-2, 0.5rem),
+	3: var(--spacer-3, 1rem),
+	4: var(--spacer-4, 1.5rem),
+	5: var(--spacer-5, 2rem),
+	6: var(--spacer-6, 2.5rem),
+	7: var(--spacer-7, 3rem),
+	8: var(--spacer-8, 4rem),
+	9: var(--spacer-9, 5rem),
+	10: var(--spacer-10, 6rem),
+);
+
+// Opacity
+
+$translucent: (
+	0: 100%,
+	1: 40%,
+	2: 8%,
+	3: 6%,
+	4: 4%,
+);
+
+// Reusable Values
+
+$line-height-lg: 1.5;
+$line-height-sm: 1.5;
+
+$border-radius-sm: var(--border-radius-sm);
+$border-radius: var(--border-radius);
+$border-radius-lg: var(--border-radius-lg);
+$border-radius-xl: var(--border-radius-xl);
+
+$border-width: 0.0625rem;
+
+$component-focus-border-color: var(--component-focus-border-color);
+$component-focus-box-shadow: var(--component-focus-box-shadow);
+$component-focus-inset-box-shadow: var(--component-focus-inset-box-shadow);
+
+$component-active-bg: var(--component-active-background-color);
+$component-active-color: var(--component-active-color);
+$component-disabled-opacity: var(--component-disabled-opacity);
+
+$disabled-cursor: not-allowed;
+
+
+// Fonts
+
+$font-family-sans-serif: var(--font-family-sans-serif);
+$font-family-base: var(--font-family-base);
+
+$font-size-base: var(--font-size-base);
+$font-size-lg: var(--font-size-lg);
+$font-size-sm: var(--font-size-sm);
+$font-size-xs: var(--font-size-xs);
+
+$font-weight-lighter: lighter;
+$font-weight-light: var(--font-weight-light);
+$font-weight-normal: var(--font-weight-normal);
+$font-weight-semi-bold: var(--font-weight-semi-bold);
+$font-weight-bold: var(--font-weight-bold);
+$font-weight-bolder: 900;
+
+$font-weight-base: var(--font-weight-base);
+
+$line-height-base: 1.5;
+
+// Font sizes
+
+$font-sizes: (
+	text-lg: (
+		font-size: $font-size-lg,
+	),
+	text-sm: (
+		font-size: $font-size-sm,
+	),
+	text-small-caps: (
+		font-size: $font-size-sm,
+		text-transform: uppercase,
+	),
+	text-small-caps-tiny: (
+		font-size: $font-size-xs,
+		text-transform: uppercase,
+	),
+	text-xs: (
+		font-size: $font-size-xs,
+	),
+);
+
+// h1, .h1
+
+$h1: (
+	font-size: var(--h1-font-size),
+	media-breakpoint-down: (
+		md: (
+			font-size: var(--h1-font-size-tablet),
+		),
+		sm: (
+			font-size: var(--h1-font-size-mobile),
+		),
+	),
+);
+
+// h2, .h2
+
+$h2: (
+	font-size: var(--h2-font-size),
+	media-breakpoint-down: (
+		md: (
+			font-size: var(--h2-font-size-tablet),
+		),
+		sm: (
+			font-size: var(--h2-font-size-mobile),
+		),
+	),
+);
+
+// h3, .h3
+
+$h3: (
+	font-size: var(--h3-font-size),
+	media-breakpoint-down: (
+		md: (
+			font-size: var(--h3-font-size-tablet),
+		),
+		sm: (
+			font-size: var(--h3-font-size-mobile),
+		),
+	),
+);
+
+// h4, .h4
+
+$h4: (
+	font-size: var(--h4-font-size),
+	media-breakpoint-down: (
+		md: (
+			font-size: var(--h4-font-size-tablet),
+		),
+		sm: (
+			font-size: var(--h4-font-size-mobile),
+		),
+	),
+);
+
+// h5, .h5
+
+$h5: (
+	font-size: var(--h5-font-size),
+	media-breakpoint-down: (
+		md: (
+			font-size: var(--h5-font-size-tablet),
+		),
+		sm: (
+			font-size: var(--h5-font-size-mobile),
+		),
+	),
+);
+
+// h6, .h6
+
+$h6: (
+	font-size: var(--h6-font-size),
+	media-breakpoint-down: (
+		md: (
+			font-size: var(--h6-font-size-tablet),
+		),
+		sm: (
+			font-size: var(--h6-font-size-mobile),
+		),
+	),
+);
+
+// Headings h1-h6
+
+$headings-font-weight: var(--headings-font-weight);
+$headings-line-height: var(--headings-line-height);
+$headings-margin-bottom: var(--headings-margin-bottom);
+
+// Body
+
+$body-bg: var(--body-background-color);
+$body-color: var(--body-color);
+$text-secondary: var(--text-secondary-color);
+
+// Link
+
+$link-color: var(--link-color);
+$link-decoration: var(--link-text-decoration);
+$link-hover-color: var(--link-hover-color);
+$link-hover-decoration: var(--link-hover-text-decoration);
+
+// Buttons + Forms
+
+$label-margin-bottom: 0.5rem;
+
+$input-btn-height: var(--btn-monospaced-size);
+$input-btn-padding-x: 1rem;
+$input-btn-padding-y: 0.6875rem;
+
+$input-btn-focus-width: 0.2rem !default;
+
+$input-btn-focus-color: set-alpha($component-active-bg, 25%) !default;
+$input-btn-focus-box-shadow: 0 0 0 $input-btn-focus-width $input-btn-focus-color !default;
+
+$input-btn-height-sm: var(--btn-monospaced-size-sm);
+$input-btn-font-size-sm: $font-size-sm;
+$input-btn-line-height-sm: $line-height-sm;
+$input-btn-padding-x-sm: 0.75rem;
+$input-btn-padding-y-sm: 0.53125rem;
+
+$input-btn-height-lg: var(--btn-monospaced-size-lg);
+$input-btn-font-size-lg: $font-size-lg;
+$input-btn-line-height-lg: $line-height-lg;
+$input-btn-padding-x-lg: 1.125rem;
+$input-btn-padding-y-lg: 0.8125rem;
+
+$input-btn-border-width: $border-width !default;

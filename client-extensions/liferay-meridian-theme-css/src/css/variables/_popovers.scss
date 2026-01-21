@@ -1,0 +1,24 @@
+// .popover
+
+$popover-border-radius: $border-radius-lg;
+$popover-box-shadow: 0 0.25rem 1rem set-alpha($gray-900, 8%);
+$popover-font-size: $font-size-sm;
+
+// .popover-header
+
+$popover-header: (
+    align-items: center,
+    border-color: $gray-300,
+    display: flex,
+    font-size: $font-size-sm,
+    justify-content: space-between,
+    close: (
+        font-size: $font-size-xs,
+        height: 1.5rem,
+        width: 1.5rem,
+    ),
+);
+
+// .popover-body
+
+$popover-body-color: $text-secondary;

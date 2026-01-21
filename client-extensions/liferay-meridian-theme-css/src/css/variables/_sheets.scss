@@ -1,0 +1,13 @@
+// .sheet
+
+$sheet-border-color: $gray-200;
+$sheet-border-radius: $border-radius-lg;
+
+// .sheet-title
+
+$sheet-title-font-size: map-get($h3, font-size);
+$sheet-title-font-weight: $font-weight-semi-bold;
+
+// .sheet-text
+
+$sheet-text-color: $text-secondary;

@@ -1,0 +1,149 @@
+// .form-control
+
+$input-bg: var(--input-background-color);
+$input-border-color: var(--input-border-color);
+$input-border-radius: $border-radius-lg;
+$input-border-width: var(--input-border-width);
+$input-color: $body-color;
+$input-height: $input-btn-height;
+$input-padding-x: 1rem;
+$input-padding-y: 0.6875rem;
+
+$input-border-top-width: $input-border-width;
+$input-border-right-width: $input-border-width;
+$input-border-bottom-width: $input-border-width;
+$input-border-left-width: $input-border-width;
+
+// .form-control::placeholder
+
+$input-placeholder-color: $gray-600;
+
+// .form-control:focus
+
+$input-focus-bg: $input-bg;
+$input-focus-border-color: $component-focus-border-color;
+
+// .form-control:disabled
+
+$input-disabled-color: c-unset;
+$input-disabled-bg: $gray-100;
+$input-disabled-border-color: $gray-300;
+$input-disabled-opacity: $component-disabled-opacity;
+
+// .form-control[readonly]
+
+$input-readonly: (
+	background-color: $gray-100,
+	border-color: $gray-400,
+);
+
+// select.form-control
+
+$input-select-bg-position: right 0.75em center;
+$input-select-bg-size: 1em 1em;
+
+$input-select-icon-color: $gray-600 !default;
+$input-select-icon: clay-icon(
+	caret-bottom,
+	$input-select-icon-color
+);
+
+$input-select-icon-focus: c-unset;
+$input-select-icon-disabled: c-unset;
+
+$input-success-select-icon: c-unset;
+$input-warning-select-icon: c-unset;
+$input-danger-select-icon: c-unset;
+
+// select.form-control[size]
+
+$input-select-size: (
+	option: (
+		padding: 0.5rem,
+		border-radius: $border-radius-lg,
+	),
+);
+
+// .form-control-sm
+
+$input-border-radius-sm: $border-radius-lg;
+$input-font-size-sm: $input-btn-font-size-sm;
+$input-height-sm: $input-btn-height-sm;
+$input-padding-x-sm: 0.75rem;
+$input-padding-y-sm: 0.53125rem;
+
+// .form-control-lg
+
+$input-border-radius-lg: $border-radius-lg;
+$input-font-size-lg: $input-btn-font-size-lg;
+$input-height-lg: $input-btn-height-lg;
+$input-padding-x-lg: 1.125rem;
+$input-padding-y-lg: 0.8125rem;
+
+// <label>
+
+$input-label-color: $body-color;
+$input-label-font-size: $font-size-base;
+$input-label-font-weight: $font-weight-semi-bold;
+$input-label-margin-bottom: 0.25rem;
+
+// .input-group-text
+
+$input-group-addon-bg: $gray-200;
+$input-group-addon-border-color: $input-border-color;
+$input-group-addon-color: $gray-600;
+$input-group-addon-padding-y: 0;
+
+$input-group-addon-min-width-sm: 2.5rem;
+
+$input-group-text: (
+	height: 100%,
+);
+
+// .input-group-text-secondary
+
+$input-group-secondary-addon-border-color: $input-group-addon-border-color;
+$input-group-secondary-addon-color: $input-group-addon-color;
+
+// .input-group-inset
+
+$input-group-inset: (
+	disabled: (
+		input-group-inset-item: (
+			opacity: $input-disabled-opacity,
+		),
+	),
+);
+
+// Form Group Autofit
+
+$form-group-item-label-spacer: 1.5rem;
+
+// .form-text
+
+$form-text-font-weight: $font-weight-normal;
+
+// .form-feedback-item
+
+$form-feedback-font-size: $font-size-sm;
+$form-feedback-font-weight: $font-weight-normal;
+
+// Form Control Label (Labels inside Form Control Tag Group)
+
+$form-control-label-size: (
+	border-width: 0.0625rem,
+	height: auto,
+	margin-bottom: 0.25rem,
+	margin-right: 0.5rem,
+	margin-top: 0.25rem,
+	min-height: 1.25rem,
+);
+
+// .form-control-tag-group
+
+$form-control-tag-group-padding-y: calc(
+	(#{$input-height} - #{$input-border-bottom-width} - #{$input-border-top-width} - #{map-get($form-control-label-size, min-height)} -
+			(#{map-get($form-control-label-size, margin-bottom)}) -
+			(#{map-get($form-control-label-size, margin-top)})
+	) * 0.5
+);

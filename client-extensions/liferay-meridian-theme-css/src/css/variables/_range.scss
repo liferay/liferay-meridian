@@ -1,0 +1,31 @@
+// .clay-range-input
+
+$clay-range-input: (
+	clay-range-thumb: (
+		box-shadow: 0 0.0625rem 0.25rem set-alpha($gray-900, 20%),
+	),
+	tooltip: (
+		min-width: 3.75rem,
+	),
+	tooltip-inner: (
+		padding: c-unset,
+	),
+	form-control-range: (
+		hover: (
+			clay-range-thumb: (
+				background-color: c-unset,
+			),
+		),
+		disabled: (
+			clay-range-progress: (
+				background-color: set-alpha($primary, $component-disabled-opacity),
+			),
+			clay-range-thumb: (
+				background-color: c-unset,
+			),
+			clay-range-track: (
+				background-color: set-alpha($gray-200, $component-disabled-opacity),
+			),
+		),
+	),
+);

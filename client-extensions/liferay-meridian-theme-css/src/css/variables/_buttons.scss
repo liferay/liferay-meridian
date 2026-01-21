@@ -1,0 +1,419 @@
+// .btn
+
+$btn-border-radius: $border-radius-lg;
+$btn-border-width: var(--btn-border-width);
+$btn-font-size: var(--btn-font-size);
+$btn-font-weight: var(--btn-font-weight);
+$btn-padding-x: var(--btn-padding-x);
+$btn-padding-y: var(--btn-padding-y);
+
+// .btn-lg
+
+$btn-border-radius-lg: $border-radius-lg;
+$btn-font-size-lg: $input-btn-font-size-lg;
+$btn-padding-x-lg: var(--btn-padding-x-lg);
+$btn-padding-y-lg: var(--btn-padding-y-lg);
+
+// .btn-sm
+
+$btn-border-radius-sm: $border-radius;
+$btn-font-size-sm: $input-btn-font-size-sm;
+$btn-line-height-sm: $input-btn-line-height-sm;
+$btn-padding-x-sm: var(--btn-padding-x-sm);
+$btn-padding-y-sm: var(--btn-padding-y-sm);
+
+// .btn-xs
+
+$btn-border-radius-xs: $border-radius;
+
+// Button Sizes
+
+$btn-sizes: (
+	btn-xs: (
+		border-radius: $btn-border-radius-xs,
+		font-size: $font-size-xs,
+		padding-bottom: var(--btn-padding-y-xs),
+		padding-left: var(--btn-padding-x-xs),
+		padding-right: var(--btn-padding-x-xs),
+		padding-top: var(--btn-padding-y-xs),
+	),
+);
+
+// .btn-monospaced
+
+$btn-monospaced-size: $input-btn-height;
+$btn-monospaced-size-lg: $input-btn-height-lg;
+$btn-monospaced-size-sm: $input-btn-height-sm;
+$btn-monospaced-size-xs: var(--btn-monospaced-size-xs);
+
+// Button Monospaced Sizes
+
+$btn-monospaced-sizes: (
+	btn-monospaced-xs: (
+		height: $btn-monospaced-size-xs,
+		width: $btn-monospaced-size-xs,
+	),
+);
+
+$btn: (
+	hover: (
+		color: c-unset,
+	),
+);
+
+// .btn-primary
+
+$btn-primary: (
+	background-color: var(--btn-primary-background-color),
+	border-color: c-unset,
+	color: var(--btn-primary-color),
+	hover: (
+		background-color: var(--btn-primary-hover-background-color),
+		border-color: c-unset,
+		color: var(--btn-primary-hover-color),
+	),
+	focus: (
+		background-color: var(--btn-primary-hover-background-color),
+		border-color: c-unset,
+		color: var(--btn-primary-hover-color),
+	),
+	active: (
+		background-color: var(--btn-primary-active-background-color),
+		border-color: c-unset,
+		color: var(--btn-primary-active-color),
+	),
+	disabled: (
+		border-color: c-unset,
+		color: c-unset,
+	),
+);
+
+// .btn-outline-primary
+
+$btn-outline-primary: (
+	border-color: var(--btn-outline-primary-border-color),
+	color: var(--btn-outline-primary-color),
+	hover: (
+		background-color: var(--btn-outline-primary-hover-background-color),
+		border-color: var(--btn-outline-primary-hover-border-color),
+		color: var(--btn-outline-primary-hover-color),
+	),
+	focus: (
+		background-color: var(--btn-outline-primary-hover-background-color),
+		border-color: var(--btn-outline-primary-hover-border-color),
+		color: var(--btn-outline-primary-hover-color),
+	),
+	active: (
+		background-color: var(--btn-outline-primary-active-background-color),
+		border-color: var(--btn-outline-primary-active-border-color),
+		color: var(--btn-outline-primary-active-color),
+	),
+	disabled: (
+		background-color: transparent,
+		border-color: var(--btn-outline-primary-border-color),
+		color: var(--btn-outline-primary-color),
+	),
+);
+
+// .btn-secondary
+
+$btn-secondary: (
+	background-color: var(--btn-secondary-background-color),
+	border-color: var(--btn-secondary-border-color),
+	color: var(--btn-secondary-color),
+	hover: (
+		background-color: var(--btn-secondary-hover-background-color),
+		border-color: c-unset,
+		color: var(--btn-secondary-hover-color),
+	),
+	focus: (
+		background-color: var(--btn-secondary-hover-background-color),
+		border-color: c-unset,
+		color: var(--btn-secondary-hover-color),
+	),
+	active: (
+		background-color: var(--btn-secondary-active-background-color),
+		border-color: c-unset,
+		color: var(--btn-secondary-active-color),
+	),
+	disabled: (
+		background-color: var(--btn-secondary-background-color),
+		border-color: c-unset,
+		color: var(--btn-secondary-color),
+	),
+);
+
+// .btn-outline-secondary
+
+$btn-outline-secondary: $btn-secondary;
+
+// .btn-outline-borderless
+
+$btn-outline-borderless: (
+	border-color: transparent !important,
+	active: (
+		border-color: transparent,
+	),
+);
+
+// .btn-link
+
+$btn-link: (
+	background-color: transparent,
+	border-radius: c-unset,
+	hover: (
+		background-color: transparent,
+	),
+	focus: (
+		background-color: transparent,
+	),
+	active: (
+		background-color: transparent,
+		color: $primary-d2,
+	),
+);
+
+$btn-palette: (
+	'.btn-translucent.btn-primary': (
+		background-color: set-alpha($primary-d1, 4%),
+		hover: (
+			background-color: set-alpha($primary-d1, 6%),
+		),
+		focus: (
+			background-color: set-alpha($primary-d1, 6%),
+		),
+		active: (
+			background-color: set-alpha($primary-d1, 8%),
+		),
+	),
+	'.btn-translucent.btn-secondary': (
+		background-color: set-alpha($gray-800, 4%),
+		color: $gray-800,
+		hover: (
+			background-color: set-alpha($gray-800, 6%),
+			color: $gray-900,
+		),
+		focus: (
+			background-color: set-alpha($gray-800, 6%),
+			color: $gray-900,
+		),
+		active: (
+			background-color: set-alpha($gray-800, 8%),
+			color: $gray-900,
+		),
+	),
+	'.btn-translucent.btn-info, .btn-beta': (
+		background-color: set-alpha($info-d1, 4%),
+		hover: (
+			background-color: set-alpha($info-d1, 6%),
+		),
+		focus: (
+			background-color: set-alpha($info-d1, 6%),
+		),
+		active: (
+			background-color: set-alpha($info-d1, 8%),
+		),
+	),
+	'.btn-translucent.btn-success': (
+		background-color: set-alpha($success-d1, 4%),
+		hover: (
+			background-color: set-alpha($success-d1, 6%),
+		),
+		focus: (
+			background-color: set-alpha($success-d1, 6%),
+		),
+		active: (
+			background-color: set-alpha($success-d1, 8%),
+		),
+	),
+	'.btn-translucent.btn-warning': (
+		background-color: set-alpha($warning-d1, 4%),
+		hover: (
+			background-color: set-alpha($warning-d1, 6%),
+		),
+		focus: (
+			background-color: set-alpha($warning-d1, 6%),
+		),
+		active: (
+			background-color: set-alpha($warning-d1, 8%),
+		),
+	),
+	'.btn-translucent.btn-danger': (
+		background-color: set-alpha($danger-d1, 4%),
+		hover: (
+			background-color: set-alpha($danger-d1, 6%),
+		),
+		focus: (
+			background-color: set-alpha($danger-d1, 6%),
+		),
+		active: (
+			background-color: set-alpha($danger-d1, 8%),
+		),
+	),
+	'%clay-dark-btn-translucent-primary': (
+		background-color: set-alpha($primary-l2, 4%),
+		hover: (
+			background-color: set-alpha($primary-l2, 6%),
+		),
+		focus: (
+			background-color: set-alpha($primary-l2, 6%),
+		),
+		active: (
+			background-color: set-alpha($primary-l2, 8%),
+		),
+	),
+	'%clay-dark-btn-translucent-info': (
+		background-color: set-alpha($info-l2, 4%),
+		hover: (
+			background-color: set-alpha($info-l2, 6%),
+		),
+		focus: (
+			background-color: set-alpha($info-l2, 6%),
+		),
+		active: (
+			background-color: set-alpha($info-l2, 8%),
+		),
+	),
+	'%clay-dark-btn-translucent-success': (
+		background-color: set-alpha($success-l2, 4%),
+		hover: (
+			background-color: set-alpha($success-l2, 6%),
+		),
+		focus: (
+			background-color: set-alpha($success-l2, 6%),
+		),
+		active: (
+			background-color: set-alpha($success-l2, 8%),
+		),
+	),
+	'%clay-dark-btn-translucent-warning': (
+		background-color: set-alpha($warning-l2, 4%),
+		hover: (
+			background-color: set-alpha($warning-l2, 6%),
+		),
+		focus: (
+			background-color: set-alpha($warning-l2, 6%),
+		),
+		active: (
+			background-color: set-alpha($warning-l2, 8%),
+		),
+	),
+	'%clay-dark-btn-translucent-danger': (
+		background-color: set-alpha($danger-l2, 4%),
+		hover: (
+			background-color: set-alpha($danger-l2, 6%),
+		),
+		focus: (
+			background-color: set-alpha($danger-l2, 6%),
+		),
+		active: (
+			background-color: set-alpha($danger-l2, 8%),
+		),
+	),
+	'%clay-dark-btn-primary': (
+		background-color: var(--btn-primary-inverted-background-color),
+		color: var(--btn-primary-inverted-color),
+		hover: (
+			background-color: var(--btn-primary-inverted-hover-background-color),
+			color: var(--btn-primary-inverted-hover-color),
+		),
+		focus: (
+			background-color: var(--btn-primary-inverted-hover-background-color),
+			color: var(--btn-primary-inverted-hover-color),
+		),
+		active: (
+			background-color: var(--btn-primary-inverted-active-background-color),
+			color: var(--btn-primary-inverted-active-color),
+		),
+		disabled: (
+			background-color: var(--btn-primary-inverted-background-color),
+		),
+	),
+	'.clay-dark .btn-primary': (
+		extend: '%clay-dark-btn-primary',
+	),
+	'.clay-dark.btn-primary': (
+		extend: '%clay-dark-btn-primary',
+	),
+	'%clay-dark-btn-outline-primary': (
+		background-color: var(--btn-outline-primary-inverted-background-color),
+		border-color: var(--btn-outline-primary-inverted-border-color),
+		color: var(--btn-outline-primary-inverted-color),
+		hover: (
+			background-color: var(--btn-outline-primary-inverted-hover-background-color),
+			border-color: var(--btn-outline-primary-inverted-hover-border-color),
+			color: var(--btn-outline-primary-inverted-hover-color),
+		),
+		focus: (
+			background-color: var(--btn-outline-primary-inverted-hover-background-color),
+			border-color: var(--btn-outline-primary-inverted-hover-border-color),
+			color: var(--btn-outline-primary-inverted-hover-color),
+		),
+		active: (
+			background-color: var(--btn-outline-primary-inverted-active-background-color),
+			border-color: var(--btn-outline-primary-inverted-active-border-color),
+			color: var(--btn-outline-primary-inverted-active-color),
+		),
+		disabled: (
+			background-color: var(--btn-outline-primary-inverted-background-color),
+			border-color: var(--btn-outline-primary-inverted-border-color),
+			color: var(--btn-outline-primary-inverted-color),
+		),
+	),
+	'.clay-dark .btn-outline-primary': (
+		extend: '%clay-dark-btn-outline-primary',
+	),
+	'.clay-dark.btn-outline-primary': (
+		extend: '%clay-dark-btn-outline-primary',
+	),
+	'%clay-dark-btn-secondary': (
+		background-color: var(--btn-secondary-inverted-background-color),
+		color: var(--btn-secondary-inverted-color),
+		hover: (
+			background-color: var(--btn-secondary-inverted-hover-background-color),
+			color: var(--btn-secondary-inverted-hover-color),
+		),
+		focus: (
+			background-color: var(--btn-secondary-inverted-hover-background-color),
+			color: var(--btn-secondary-inverted-hover-color),
+		),
+		active: (
+			background-color: var(--btn-secondary-inverted-active-background-color),
+			color: var(--btn-secondary-inverted-active-color),
+		),
+		disabled: (
+			background-color: var(--btn-secondary-inverted-background-color),
+			color: var(--btn-secondary-inverted-color),
+		),
+	),
+	'.clay-dark .btn-secondary': (
+		extend: '%clay-dark-btn-secondary',
+	),
+	'.clay-dark.btn-secondary': (
+		extend: '%clay-dark-btn-secondary',
+	),
+	'.clay-dark .btn-outline-secondary': (
+		extend: '%clay-dark-btn-secondary',
+	),
+	'.clay-dark.btn-outline-secondary': (
+		extend: '%clay-dark-btn-secondary',
+	),
+	'%clay-dark-btn-link': (
+		color: $white,
+		hover: (
+			color: $white,
+		),
+		active: (
+			color: $gray-400,
+		),
+		disabled: (
+			color: $white,
+		),
+	),
+	'.clay-dark .btn-link': (
+		extend: '%clay-dark-btn-link',
+	),
+	'.clay-dark.btn-link': (
+		extend: '%clay-dark-btn-link',
+	),
+);

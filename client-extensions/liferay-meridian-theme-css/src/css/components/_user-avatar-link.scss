@@ -1,0 +1,14 @@
+.user-avatar-link {
+	.text-default {
+		align-items: center;
+		display: flex;
+
+		.user-full-name {
+			margin-left: 0.5rem;
+
+			@include media-breakpoint-down(xs) {
+				display: none;
+			}
+		}
+	}
+}

@@ -1,0 +1,3986 @@
+{
+	"frontendTokenCategories": [
+		{
+			"frontendTokenSets": [
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "#fff",
+							"editorType": "ColorPicker",
+							"label": "white",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "white"
+								}
+							],
+							"name": "whiteColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#f7f8f9",
+							"editorType": "ColorPicker",
+							"label": "gray-100",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "gray-100"
+								}
+							],
+							"name": "gray100Color",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#e9ecef",
+							"editorType": "ColorPicker",
+							"label": "gray-200",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "gray-200"
+								}
+							],
+							"name": "gray200Color",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#dee2e6",
+							"editorType": "ColorPicker",
+							"label": "gray-300",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "gray-300"
+								}
+							],
+							"name": "gray300Color",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#ced4da",
+							"editorType": "ColorPicker",
+							"label": "gray-400",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "gray-400"
+								}
+							],
+							"name": "gray400Color",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#adb5bd",
+							"editorType": "ColorPicker",
+							"label": "gray-500",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "gray-500"
+								}
+							],
+							"name": "gray500Color",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#6c757d",
+							"editorType": "ColorPicker",
+							"label": "gray-600",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "gray-600"
+								}
+							],
+							"name": "gray600Color",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#495057",
+							"editorType": "ColorPicker",
+							"label": "gray-700",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "gray-700"
+								}
+							],
+							"name": "gray700Color",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#343a40",
+							"editorType": "ColorPicker",
+							"label": "gray-800",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "gray-800"
+								}
+							],
+							"name": "gray800Color",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#212529",
+							"editorType": "ColorPicker",
+							"label": "gray-900",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "gray-900"
+								}
+							],
+							"name": "gray900Color",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#000",
+							"editorType": "ColorPicker",
+							"label": "black",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "black"
+								}
+							],
+							"name": "blackColor",
+							"type": "String"
+						}
+					],
+					"label": "grays",
+					"name": "grays"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "#007dad",
+							"editorType": "ColorPicker",
+							"label": "primary",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "primary"
+								}
+							],
+							"name": "primaryColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#00648a",
+							"editorType": "ColorPicker",
+							"label": "primary-d1",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "primary-d1"
+								}
+							],
+							"name": "primaryD1Color",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#004b68",
+							"editorType": "ColorPicker",
+							"label": "primary-d2",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "primary-d2"
+								}
+							],
+							"name": "primaryD2Color",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#009bd7",
+							"editorType": "ColorPicker",
+							"label": "primary-l0",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "primary-l0"
+								}
+							],
+							"name": "primaryL0Color",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#69c4e7",
+							"editorType": "ColorPicker",
+							"label": "primary-l1",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "primary-l1"
+								}
+							],
+							"name": "primaryL1Color",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#b8e4f5",
+							"editorType": "ColorPicker",
+							"label": "primary-l2",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "primary-l2"
+								}
+							],
+							"name": "primaryL2Color",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#effaff",
+							"editorType": "ColorPicker",
+							"label": "primary-l3",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "primary-l3"
+								}
+							],
+							"name": "primaryL3Color",
+							"type": "String"
+						}
+					],
+					"label": "primary",
+					"name": "primary"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "#6b6c7e",
+							"editorType": "ColorPicker",
+							"label": "secondary",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "secondary"
+								}
+							],
+							"name": "secondaryColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#595a69",
+							"editorType": "ColorPicker",
+							"label": "secondary-d1",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "secondary-d1"
+								}
+							],
+							"name": "secondaryD1Color",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#474854",
+							"editorType": "ColorPicker",
+							"label": "secondary-d2",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "secondary-d2"
+								}
+							],
+							"name": "secondaryD2Color",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#9393a4",
+							"editorType": "ColorPicker",
+							"label": "secondary-l0",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "secondary-l0"
+								}
+							],
+							"name": "secondaryL0Color",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#a7a9bc",
+							"editorType": "ColorPicker",
+							"label": "secondary-l1",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "secondary-l1"
+								}
+							],
+							"name": "secondaryL1Color",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#cdced9",
+							"editorType": "ColorPicker",
+							"label": "secondary-l2",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "secondary-l2"
+								}
+							],
+							"name": "secondaryL2Color",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#e7e7ed",
+							"editorType": "ColorPicker",
+							"label": "secondary-l3",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "secondary-l3"
+								}
+							],
+							"name": "secondaryL3Color",
+							"type": "String"
+						}
+					],
+					"label": "secondary",
+					"name": "secondary"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "#2e5aac",
+							"editorType": "ColorPicker",
+							"label": "info",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "info"
+								}
+							],
+							"name": "infoColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#294f98",
+							"editorType": "ColorPicker",
+							"label": "info-d1",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "info-d1"
+								}
+							],
+							"name": "infoD1Color",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#234584",
+							"editorType": "ColorPicker",
+							"label": "info-d2",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "info-d2"
+								}
+							],
+							"name": "infoD2Color",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#89a7e0",
+							"editorType": "ColorPicker",
+							"label": "info-l1",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "info-l1"
+								}
+							],
+							"name": "infoL1Color",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#eef2fa",
+							"editorType": "ColorPicker",
+							"label": "info-l2",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "info-l2"
+								}
+							],
+							"name": "infoL2Color",
+							"type": "String"
+						}
+					],
+					"label": "info",
+					"name": "info"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "#287d3c",
+							"editorType": "ColorPicker",
+							"label": "success",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "success"
+								}
+							],
+							"name": "successColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#226a33",
+							"editorType": "ColorPicker",
+							"label": "success-d1",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "success-d1"
+								}
+							],
+							"name": "successD1Color",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#1c5629",
+							"editorType": "ColorPicker",
+							"label": "success-d2",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "success-d2"
+								}
+							],
+							"name": "successD2Color",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#5aca75",
+							"editorType": "ColorPicker",
+							"label": "success-l1",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "success-l1"
+								}
+							],
+							"name": "successL1Color",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#edf9f0",
+							"editorType": "ColorPicker",
+							"label": "success-l2",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "success-l2"
+								}
+							],
+							"name": "successL2Color",
+							"type": "String"
+						}
+					],
+					"label": "success",
+					"name": "success"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "#b95000",
+							"editorType": "ColorPicker",
+							"label": "warning",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "warning"
+								}
+							],
+							"name": "warningColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#9f4500",
+							"editorType": "ColorPicker",
+							"label": "warning-d1",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "warning-d1"
+								}
+							],
+							"name": "warningD1Color",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#863a00",
+							"editorType": "ColorPicker",
+							"label": "warning-d2",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "warning-d2"
+								}
+							],
+							"name": "warningD2Color",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#ff8f39",
+							"editorType": "ColorPicker",
+							"label": "warning-l1",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "warning-l1"
+								}
+							],
+							"name": "warningL1Color",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#fff4ec",
+							"editorType": "ColorPicker",
+							"label": "warning-l2",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "warning-l2"
+								}
+							],
+							"name": "warningL2Color",
+							"type": "String"
+						}
+					],
+					"label": "warning",
+					"name": "warning"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "#da1414",
+							"editorType": "ColorPicker",
+							"label": "danger",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "danger"
+								}
+							],
+							"name": "dangerColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#c31212",
+							"editorType": "ColorPicker",
+							"label": "danger-d1",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "danger-d1"
+								}
+							],
+							"name": "dangerD1Color",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#ab1010",
+							"editorType": "ColorPicker",
+							"label": "danger-d2",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "danger-d2"
+								}
+							],
+							"name": "dangerD2Color",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#f48989",
+							"editorType": "ColorPicker",
+							"label": "danger-l1",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "danger-l1"
+								}
+							],
+							"name": "dangerL1Color",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#feefef",
+							"editorType": "ColorPicker",
+							"label": "danger-l2",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "danger-l2"
+								}
+							],
+							"name": "dangerL2Color",
+							"type": "String"
+						}
+					],
+					"label": "danger",
+					"name": "danger"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "#006eff",
+							"editorType": "ColorPicker",
+							"label": "blue",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "blue"
+								}
+							],
+							"name": "blueColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#4d5fff",
+							"editorType": "ColorPicker",
+							"label": "indigo",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "indigo"
+								}
+							],
+							"name": "indigoColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#aa33ff",
+							"editorType": "ColorPicker",
+							"label": "purple",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "purple"
+								}
+							],
+							"name": "purpleColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#e50082",
+							"editorType": "ColorPicker",
+							"label": "pink",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "pink"
+								}
+							],
+							"name": "pinkColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#e60000",
+							"editorType": "ColorPicker",
+							"label": "red",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "red"
+								}
+							],
+							"name": "redColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#cc4e00",
+							"editorType": "ColorPicker",
+							"label": "orange",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "orange"
+								}
+							],
+							"name": "orangeColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#ffbb00",
+							"editorType": "ColorPicker",
+							"label": "yellow",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "yellow"
+								}
+							],
+							"name": "yellowColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#458613",
+							"editorType": "ColorPicker",
+							"label": "green",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "green"
+								}
+							],
+							"name": "greenColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#1b7e6e",
+							"editorType": "ColorPicker",
+							"label": "teal",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "teal"
+								}
+							],
+							"name": "tealColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#0077b3",
+							"editorType": "ColorPicker",
+							"label": "cyan",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "cyan"
+								}
+							],
+							"name": "cyanColor",
+							"type": "String"
+						}
+					],
+					"label": "colors",
+					"name": "colors"
+				}
+			],
+			"label": "color-system",
+			"name": "colorSystem"
+		},
+		{
+			"frontendTokenSets": [
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "0",
+							"editorType": "Length",
+							"label": "spacer-0",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "spacer-0"
+								}
+							],
+							"name": "spacer0",
+							"type": "String"
+						},
+						{
+							"defaultValue": "0.25rem",
+							"editorType": "Length",
+							"label": "spacer-1",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "spacer-1"
+								}
+							],
+							"name": "spacer1",
+							"type": "String"
+						},
+						{
+							"defaultValue": "0.5rem",
+							"editorType": "Length",
+							"label": "spacer-2",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "spacer-2"
+								}
+							],
+							"name": "spacer2",
+							"type": "String"
+						},
+						{
+							"defaultValue": "1rem",
+							"editorType": "Length",
+							"label": "spacer-3",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "spacer-3"
+								}
+							],
+							"name": "spacer3",
+							"type": "String"
+						},
+						{
+							"defaultValue": "1.5rem",
+							"editorType": "Length",
+							"label": "spacer-4",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "spacer-4"
+								}
+							],
+							"name": "spacer4",
+							"type": "String"
+						},
+						{
+							"defaultValue": "2rem",
+							"editorType": "Length",
+							"label": "spacer-5",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "spacer-5"
+								}
+							],
+							"name": "spacer5",
+							"type": "String"
+						},
+						{
+							"defaultValue": "2.5rem",
+							"editorType": "Length",
+							"label": "spacer-6",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "spacer-6"
+								}
+							],
+							"name": "spacer6",
+							"type": "String"
+						},
+						{
+							"defaultValue": "3rem",
+							"editorType": "Length",
+							"label": "spacer-7",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "spacer-7"
+								}
+							],
+							"name": "spacer7",
+							"type": "String"
+						},
+						{
+							"defaultValue": "4rem",
+							"editorType": "Length",
+							"label": "spacer-8",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "spacer-8"
+								}
+							],
+							"name": "spacer8",
+							"type": "String"
+						},
+						{
+							"defaultValue": "5rem",
+							"editorType": "Length",
+							"label": "spacer-9",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "spacer-9"
+								}
+							],
+							"name": "spacer9",
+							"type": "String"
+						},
+						{
+							"defaultValue": "6rem",
+							"editorType": "Length",
+							"label": "spacer-10",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "spacer-10"
+								}
+							],
+							"name": "spacer10",
+							"type": "String"
+						}
+					],
+					"label": "spacing",
+					"name": "spacing"
+				}
+			],
+			"label": "spacing",
+			"name": "spacing"
+		},
+		{
+			"frontendTokenSets": [
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--white)",
+							"editorType": "ColorPicker",
+							"label": "background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "body-background-color"
+								}
+							],
+							"name": "bodyBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--gray-900)",
+							"editorType": "ColorPicker",
+							"label": "color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "body-color"
+								}
+							],
+							"name": "bodyColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--gray-700)",
+							"editorType": "ColorPicker",
+							"label": "secondary-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "text-secondary-color"
+								}
+							],
+							"name": "textSecondaryColor",
+							"type": "String"
+						}
+					],
+					"label": "body",
+					"name": "body"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--primary)",
+							"editorType": "ColorPicker",
+							"label": "color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "link-color"
+								}
+							],
+							"name": "linkColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "none",
+							"label": "text-decoration",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "link-text-decoration"
+								}
+							],
+							"name": "linkTextDecoration",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--primary-d1)",
+							"editorType": "ColorPicker",
+							"label": "hover-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "link-hover-color"
+								}
+							],
+							"name": "linkHoverColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "underline",
+							"label": "hover-text-decoration",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "link-hover-text-decoration"
+								}
+							],
+							"name": "linkHoverTextDecoration",
+							"type": "String"
+						}
+					],
+					"label": "link",
+					"name": "link"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--primary)",
+							"editorType": "ColorPicker",
+							"label": "active-background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "component-active-background-color"
+								}
+							],
+							"name": "componentActiveColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--white)",
+							"editorType": "ColorPicker",
+							"label": "active-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "component-active-color"
+								}
+							],
+							"name": "componentActiveColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "0.4",
+							"label": "disabled-opacity",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "component-disabled-opacity"
+								}
+							],
+							"name": "componentDisabledOpacity",
+							"type": "String"
+						},
+						{
+							"defaultValue": "#88acff",
+							"label": "focus-border-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "component-focus-border-color"
+								}
+							],
+							"name": "componentFocusBorderColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "0 0 0 0.125rem #fff, 0 0 0 0.25rem #688fe8",
+							"label": "focus-box-shadow",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "component-focus-box-shadow"
+								}
+							],
+							"name": "componentFocusBoxShadow",
+							"type": "String"
+						},
+						{
+							"defaultValue": "inset 0 0 0 0.125rem #688fe8, inset 0 0 0 0.25rem #fff",
+							"label": "focus-inset-box-shadow",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "component-focus-inset-box-shadow"
+								}
+							],
+							"name": "componentFocusInsetBoxShadow",
+							"type": "String"
+						}
+						
+					],
+					"label": "component",
+					"name": "component"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "0.125rem",
+							"editorType": "Length",
+							"label": "border-radius-sm",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "border-radius-sm"
+								}
+							],
+							"name": "borderRadiusSm",
+							"type": "String"
+						},
+						{
+							"defaultValue": "0.25rem",
+							"editorType": "Length",
+							"label": "border-radius",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "border-radius"
+								}
+							],
+							"name": "borderRadius",
+							"type": "String"
+						},
+						{
+							"defaultValue": "0.5rem",
+							"editorType": "Length",
+							"label": "border-radius-lg",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "border-radius-lg"
+								}
+							],
+							"name": "borderRadiusLg",
+							"type": "String"
+						},
+						{
+							"defaultValue": "1rem",
+							"editorType": "Length",
+							"label": "border-radius-xl",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "border-radius-xl"
+								}
+							],
+							"name": "borderRadiusXl",
+							"type": "String"
+						}
+					],
+					"label": "border-radius",
+					"name": "borderRadius"
+				}
+			],
+			"label": "general",
+			"name": "general"
+		},
+		{
+			"frontendTokenSets": [
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen-Sans, Ubuntu, Cantarell, 'Helvetica Neue', Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol'",
+							"label": "font-family-sans-serif",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "font-family-sans-serif"
+								}
+							],
+							"name": "fontFamilySansSerif",
+							"type": "String"
+						},
+						{
+							"defaultValue": "georgia, 'Times New Roman', times, serif",
+							"label": "font-family-serif",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "font-family-serif"
+								}
+							],
+							"name": "fontFamilySerif",
+							"type": "String"
+						},
+						{
+							"defaultValue": "SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace",
+							"label": "font-family-monospace",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "font-family-monospace"
+								}
+							],
+							"name": "fontFamilyMonospace",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--font-family-sans-serif)",
+							"label": "font-family-base",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "font-family-base"
+								}
+							],
+							"name": "fontFamilyBase",
+							"type": "String"
+						}
+					],
+					"label": "font-family",
+					"name": "fontFamily"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "1rem",
+							"editorType": "Length",
+							"label": "font-size-base",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "font-size-base"
+								}
+							],
+							"name": "fontSizeBase",
+							"type": "String"
+						},
+						{
+							"defaultValue": "1.125rem",
+							"editorType": "Length",
+							"label": "font-size-lg",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "font-size-lg"
+								}
+							],
+							"name": "fontSizeLg",
+							"type": "String"
+						},
+						{
+							"defaultValue": "0.875rem",
+							"editorType": "Length",
+							"label": "font-size-sm",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "font-size-sm"
+								}
+							],
+							"name": "fontSizeSm",
+							"type": "String"
+						},
+						{
+							"defaultValue": "0.75rem",
+							"editorType": "Length",
+							"label": "font-size-xs",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "font-size-xs"
+								}
+							],
+							"name": "fontSizeXs",
+							"type": "String"
+						}
+						
+					],
+					"label": "font-size",
+					"name": "fontSize"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "300",
+							"label": "font-weight-light",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "font-weight-light"
+								}
+							],
+							"name": "fontWeightLight",
+							"type": "String"
+						},
+						{
+							"defaultValue": "400",
+							"label": "font-weight-normal",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "font-weight-normal"
+								}
+							],
+							"name": "fontWeightNormal",
+							"type": "String"
+						},
+						{
+							"defaultValue": "600",
+							"label": "font-weight-semi-bold",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "font-weight-semi-bold"
+								}
+							],
+							"name": "fontWeightSemiBold",
+							"type": "String"
+						},
+						{
+							"defaultValue": "700",
+							"label": "font-weight-bold",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "font-weight-bold"
+								}
+							],
+							"name": "fontWeightBold",
+							"type": "String"
+						},
+						{
+							"defaultValue": "400",
+							"label": "font-weight-base",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "font-weight-base"
+								}
+							],
+							"name": "fontWeightBolder",
+							"type": "String"
+						}
+					],
+					"label": "font-weights",
+					"name": "fontWeights"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--font-weight-bold)",
+							"label": "font-weight",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "headings-font-weight"
+								}
+							],
+							"name": "headingsFontWeight",
+							"type": "String"
+						},
+						{
+							"defaultValue": "1.5",
+							"editorType": "Length",
+							"label": "line-height",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "headings-line-height"
+								}
+							],
+							"name": "headingsLineHeight",
+							"type": "String"
+						},
+						{
+							"defaultValue": "0rem",
+							"editorType": "Length",
+							"label": "margin-bottom",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "headings-margin-bottom"
+								}
+							],
+							"name": "headingsMarginBottom",
+							"type": "String"
+						},
+						{
+							"defaultValue": "2.5rem",
+							"editorType": "Length",
+							"label": "h1-font-size",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "h1-font-size"
+								}
+							],
+							"name": "h1FontSize",
+							"type": "String"
+						},
+						{
+							"defaultValue": "2.125rem",
+							"editorType": "Length",
+							"label": "h1-font-size-tablet",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "h1-font-size-tablet"
+								}
+							],
+							"name": "h1FontSizeTablet",
+							"type": "String"
+						},
+						{
+							"defaultValue": "1.75rem",
+							"editorType": "Length",
+							"label": "h1-font-size-mobile",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "h1-font-size-mobile"
+								}
+							],
+							"name": "h1FontSizeMobile",
+							"type": "String"
+						},
+						{
+							"defaultValue": "2rem",
+							"editorType": "Length",
+							"label": "h2-font-size",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "h2-font-size"
+								}
+							],
+							"name": "h2FontSize",
+							"type": "String"
+						},
+						{
+							"defaultValue": "1.75rem",
+							"editorType": "Length",
+							"label": "h2-font-size-tablet",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "h2-font-size-tablet"
+								}
+							],
+							"name": "h2FontSizeTablet",
+							"type": "String"
+						},
+						{
+							"defaultValue": "1.625rem",
+							"editorType": "Length",
+							"label": "h2-font-size-mobile",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "h2-font-size-mobile"
+								}
+							],
+							"name": "h2FontSizeMobile",
+							"type": "String"
+						},
+						{
+							"defaultValue": "1.75rem",
+							"editorType": "Length",
+							"label": "h3-font-size",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "h3-font-size"
+								}
+							],
+							"name": "h3FontSize",
+							"type": "String"
+						},
+						{
+							"defaultValue": "1.5rem",
+							"editorType": "Length",
+							"label": "h3-font-size-tablet",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "h3-font-size-tablet"
+								}
+							],
+							"name": "h3FontSizeTablet",
+							"type": "String"
+						},
+						{
+							"defaultValue": "1.5rem",
+							"editorType": "Length",
+							"label": "h3-font-size-mobile",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "h3-font-size-mobile"
+								}
+							],
+							"name": "h3FontSizeMobile",
+							"type": "String"
+						},
+						{
+							"defaultValue": "1.5rem",
+							"editorType": "Length",
+							"label": "h4-font-size",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "h4-font-size"
+								}
+							],
+							"name": "h4FontSize",
+							"type": "String"
+						},
+						{
+							"defaultValue": "1.375rem",
+							"editorType": "Length",
+							"label": "h4-font-size-tablet",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "h4-font-size-tablet"
+								}
+							],
+							"name": "h4FontSizeTablet",
+							"type": "String"
+						},
+						{
+							"defaultValue": "1.25rem",
+							"editorType": "Length",
+							"label": "h4-font-size-mobile",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "h4-font-size-mobile"
+								}
+							],
+							"name": "h4FontSizeMobile",
+							"type": "String"
+						},
+						{
+							"defaultValue": "1.125rem",
+							"editorType": "Length",
+							"label": "h5-font-size",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "h5-font-size"
+								}
+							],
+							"name": "h5FontSize",
+							"type": "String"
+						},
+						{
+							"defaultValue": "1.125rem",
+							"editorType": "Length",
+							"label": "h5-font-size-tablet",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "h5-font-size-tablet"
+								}
+							],
+							"name": "h5FontSizeTablet",
+							"type": "String"
+						},
+						{
+							"defaultValue": "1.125rem",
+							"editorType": "Length",
+							"label": "h5-font-size-mobile",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "h5-font-size-mobile"
+								}
+							],
+							"name": "h5FontSizeMobile",
+							"type": "String"
+						},
+						{
+							"defaultValue": "0.875rem",
+							"editorType": "Length",
+							"label": "h6-font-size",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "h6-font-size"
+								}
+							],
+							"name": "h6FontSize",
+							"type": "String"
+						},
+						{
+							"defaultValue": "0.875rem",
+							"editorType": "Length",
+							"label": "h6-font-size-tablet",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "h6-font-size-tablet"
+								}
+							],
+							"name": "h6FontSizeTablet",
+							"type": "String"
+						},
+						{
+							"defaultValue": "0.875rem",
+							"editorType": "Length",
+							"label": "h6-font-size-mobile",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "h6-font-size-mobile"
+								}
+							],
+							"name": "h6FontSizeMobile",
+							"type": "String"
+						}
+					],
+					"label": "headings",
+					"name": "headings"
+				}
+			],
+			"label": "typography",
+			"name": "typography"
+		},
+		{
+			"frontendTokenSets": [
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "0.0625rem",
+							"editorType": "Length",
+							"label": "border-width",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "alert-border-width"
+								}
+							],
+							"name": "alertBorderWidth",
+							"type": "String"
+						}
+					],
+					"label": "alert",
+					"name": "alert"
+				}
+			],
+			"label": "alerts",
+			"name": "alerts"
+		},
+		{
+			"frontendTokenSets": [
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "0.0625rem",
+							"editorType": "Length",
+							"label": "border-width",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-border-width"
+								}
+							],
+							"name": "btnBorderWidth",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--font-size-base)",
+							"editorType": "Length",
+							"label": "font-size",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-font-size"
+								}
+							],
+							"name": "btnFontSize",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--font-weight-semi-bold)",
+							"label": "font-weight",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-font-weight"
+								}
+							],
+							"name": "btnFontWeight",
+							"type": "String"
+						},
+						{
+							"defaultValue": "1rem",
+							"editorType": "Length",
+							"label": "padding-x",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-padding-x"
+								}
+							],
+							"name": "btnPaddingX",
+							"type": "String"
+						},
+						{
+							"defaultValue": "0.6875rem",
+							"editorType": "Length",
+							"label": "padding-y",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-padding-y"
+								}
+							],
+							"name": "btnPaddingY",
+							"type": "String"
+						}
+					],
+					"label": "button",
+					"name": "button"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "0.5rem",
+							"editorType": "Length",
+							"label": "padding-x",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-padding-x-xs"
+								}
+							],
+							"name": "btnPaddingXXs",
+							"type": "String"
+						},
+						{
+							"defaultValue": "0.375rem",
+							"editorType": "Length",
+							"label": "padding-y",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-padding-y-xs"
+								}
+							],
+							"name": "btnPaddingYXs",
+							"type": "String"
+						}
+					],
+					"label": "button-xsmall",
+					"name": "buttonXsmall"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--font-size-sm)",
+							"editorType": "Length",
+							"label": "font-size",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-font-size-sm"
+								}
+							],
+							"name": "btnFontSizeSm",
+							"type": "String"
+						},
+						{
+							"defaultValue": "0.75rem",
+							"editorType": "Length",
+							"label": "padding-x",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-padding-x-sm"
+								}
+							],
+							"name": "btnPaddingXSm",
+							"type": "String"
+						},
+						{
+							"defaultValue": "0.53125rem",
+							"editorType": "Length",
+							"label": "padding-y",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-padding-y-sm"
+								}
+							],
+							"name": "btnPaddingYSm",
+							"type": "String"
+						}
+					],
+					"label": "button-small",
+					"name": "buttonSmall"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--font-size-lg)",
+							"editorType": "Length",
+							"label": "font-size",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-font-size-lg"
+								}
+							],
+							"name": "btnFontSizeLg",
+							"type": "String"
+						},
+						{
+							"defaultValue": "1.125rem",
+							"editorType": "Length",
+							"label": "padding-x",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-padding-x-lg"
+								}
+							],
+							"name": "btnPaddingXLg",
+							"type": "String"
+						},
+						{
+							"defaultValue": "0.84375rem",
+							"editorType": "Length",
+							"label": "padding-y",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-padding-y-lg"
+								}
+							],
+							"name": "btnPaddingYLg",
+							"type": "String"
+						}
+					],
+					"label": "button-large",
+					"name": "buttonLarge"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "3rem",
+							"editorType": "Length",
+							"label": "size",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-monospaced-size"
+								}
+							],
+							"name": "btnMonospacedSize",
+							"type": "String"
+						},
+						{
+							"defaultValue": "2rem",
+							"editorType": "Length",
+							"label": "size-xs",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-monospaced-size-xs"
+								}
+							],
+							"name": "btnMonospacedSizeXs",
+							"type": "String"
+						},
+						{
+							"defaultValue": "2.5rem",
+							"editorType": "Length",
+							"label": "size-sm",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-monospaced-size-sm"
+								}
+							],
+							"name": "btnMonospacedSizeSm",
+							"type": "String"
+						},
+						{
+							"defaultValue": "3.5rem",
+							"editorType": "Length",
+							"label": "size-lg",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-monospaced-size-lg"
+								}
+							],
+							"name": "btnMonospacedSizeLg",
+							"type": "String"
+						}
+					],
+					"label": "button-monospaced",
+					"name": "buttonMonospaced"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--primary)",
+							"editorType": "ColorPicker",
+							"label": "background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-primary-background-color"
+								}
+							],
+							"name": "btnPrimaryBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--white)",
+							"editorType": "ColorPicker",
+							"label": "color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-primary-color"
+								}
+							],
+							"name": "btnPrimaryColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--primary-d1)",
+							"editorType": "ColorPicker",
+							"label": "hover-background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-primary-hover-background-color"
+								}
+							],
+							"name": "btnPrimaryHoverBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--white)",
+							"editorType": "ColorPicker",
+							"label": "hover-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-primary-hover-color"
+								}
+							],
+							"name": "btnPrimaryHoverColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--primary-d2)",
+							"editorType": "ColorPicker",
+							"label": "active-background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-primary-active-background-color"
+								}
+							],
+							"name": "btnPrimaryActiveBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--white)",
+							"editorType": "ColorPicker",
+							"label": "active-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-primary-active-color"
+								}
+							],
+							"name": "btnPrimaryActiveColor",
+							"type": "String"
+						}
+					],
+					"label": "button-primary",
+					"name": "buttonPrimary"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--primary)",
+							"editorType": "ColorPicker",
+							"label": "background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-primary-inverted-background-color"
+								}
+							],
+							"name": "btnPrimaryInvertedBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--black)",
+							"editorType": "ColorPicker",
+							"label": "color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-primary-inverted-color"
+								}
+							],
+							"name": "btnPrimaryInvertedColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--primary-l2)",
+							"editorType": "ColorPicker",
+							"label": "hover-background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-primary-inverted-hover-background-color"
+								}
+							],
+							"name": "btnPrimaryInvertedHoverBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--black)",
+							"editorType": "ColorPicker",
+							"label": "hover-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-primary-inverted-hover-color"
+								}
+							],
+							"name": "btnPrimaryInvertedHoverColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--primary-l1)",
+							"editorType": "ColorPicker",
+							"label": "active-background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-primary-inverted-active-background-color"
+								}
+							],
+							"name": "btnPrimaryInvertedActiveBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--black)",
+							"editorType": "ColorPicker",
+							"label": "active-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-primary-inverted-active-color"
+								}
+							],
+							"name": "btnPrimaryInvertedActiveColor",
+							"type": "String"
+						}
+					],
+					"label": "button-primary-inverted",
+					"name": "buttonPrimaryInverted"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--primary)",
+							"editorType": "ColorPicker",
+							"label": "border-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-outline-primary-border-color"
+								}
+							],
+							"name": "btnOutlinePrimaryBorderColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--primary)",
+							"editorType": "ColorPicker",
+							"label": "color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-outline-primary-color"
+								}
+							],
+							"name": "btnOutlinePrimaryColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--primary-l3)",
+							"editorType": "ColorPicker",
+							"label": "hover-background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-outline-primary-hover-background-color"
+								}
+							],
+							"name": "btnOutlinePrimaryHoverBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--primary-d1)",
+							"editorType": "ColorPicker",
+							"label": "hover-border-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-outline-primary-hover-border-color"
+								}
+							],
+							"name": "btnOutlinePrimaryHoverBorderColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--primary-d1)",
+							"editorType": "ColorPicker",
+							"label": "hover-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-outline-primary-hover-color"
+								}
+							],
+							"name": "btnOutlinePrimaryHoverColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--primary-l2)",
+							"editorType": "ColorPicker",
+							"label": "active-background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-outline-primary-active-background-color"
+								}
+							],
+							"name": "btnOutlinePrimaryActiveBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--primary-d2)",
+							"editorType": "ColorPicker",
+							"label": "active-border-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-outline-primary-active-border-color"
+								}
+							],
+							"name": "btnOutlinePrimaryActiveBorderColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--primary-d2)",
+							"editorType": "ColorPicker",
+							"label": "active-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-outline-primary-active-color"
+								}
+							],
+							"name": "btnOutlinePrimaryActiveColor",
+							"type": "String"
+						}
+					],
+					"label": "button-outline-primary",
+					"name": "buttonOutlinePrimary"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "transparent",
+							"editorType": "ColorPicker",
+							"label": "background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-outline-primary-inverted-background-color"
+								}
+							],
+							"name": "btnOutlinePrimaryInvertedBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--gray-600)",
+							"editorType": "ColorPicker",
+							"label": "border-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-outline-primary-inverted-border-color"
+								}
+							],
+							"name": "btnOutlinePrimaryInvertedBorderColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--white)",
+							"editorType": "ColorPicker",
+							"label": "color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-outline-primary-inverted-color"
+								}
+							],
+							"name": "btnOutlinePrimaryInvertedColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "rgb(from var(--primary-d1) r g b / 40%)",
+							"editorType": "ColorPicker",
+							"label": "hover-background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-outline-primary-inverted-hover-background-color"
+								}
+							],
+							"name": "btnOutlinePrimaryInvertedHoverBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--gray-600)",
+							"editorType": "ColorPicker",
+							"label": "hover-border-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-outline-primary-inverted-hover-border-color"
+								}
+							],
+							"name": "btnOutlinePrimaryInvertedHoverBorderColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--white)",
+							"editorType": "ColorPicker",
+							"label": "hover-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-outline-primary-inverted-hover-color"
+								}
+							],
+							"name": "btnOutlinePrimaryInvertedHoverColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "rgb(from var(--primary-d2) r g b / 80%)",
+							"editorType": "ColorPicker",
+							"label": "active-background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-outline-primary-inverted-active-background-color"
+								}
+							],
+							"name": "btnOutlinePrimaryInvertedActiveBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--gray-600)",
+							"editorType": "ColorPicker",
+							"label": "active-border-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-outline-primary-inverted-active-border-color"
+								}
+							],
+							"name": "btnOutlinePrimaryInvertedActiveBorderColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--white)",
+							"editorType": "ColorPicker",
+							"label": "active-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-outline-primary-inverted-active-color"
+								}
+							],
+							"name": "btnOutlinePrimaryInvertedActiveColor",
+							"type": "String"
+						}
+					],
+					"label": "button-outline-primary-inverted",
+					"name": "buttonOutlinePrimaryInverted"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--white)",
+							"editorType": "ColorPicker",
+							"label": "background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-secondary-background-color"
+								}
+							],
+							"name": "btnSecondaryBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--gray-600)",
+							"editorType": "ColorPicker",
+							"label": "border-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-secondary-border-color"
+								}
+							],
+							"name": "btnSecondaryBorderColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--gray-800)",
+							"editorType": "ColorPicker",
+							"label": "color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-secondary-color"
+								}
+							],
+							"name": "btnSecondaryColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--gray-200)",
+							"editorType": "ColorPicker",
+							"label": "hover-background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-secondary-hover-background-color"
+								}
+							],
+							"name": "btnSecondaryHoverBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--gray-900)",
+							"editorType": "ColorPicker",
+							"label": "hover-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-secondary-hover-color"
+								}
+							],
+							"name": "btnSecondaryHoverColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--gray-300)",
+							"editorType": "ColorPicker",
+							"label": "active-background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-secondary-active-background-color"
+								}
+							],
+							"name": "btnSecondaryActiveBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--gray-900)",
+							"editorType": "ColorPicker",
+							"label": "active-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-secondary-active-color"
+								}
+							],
+							"name": "btnSecondaryActiveColor",
+							"type": "String"
+						}
+					],
+					"label": "button-secondary",
+					"name": "buttonSecondary"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "transparent",
+							"editorType": "ColorPicker",
+							"label": "background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-secondary-inverted-background-color"
+								}
+							],
+							"name": "btnSecondaryInvertedBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--white)",
+							"editorType": "ColorPicker",
+							"label": "color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-secondary-inverted-color"
+								}
+							],
+							"name": "btnSecondaryInvertedColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "rgb(from var(--gray-600) r g b / 40%)",
+							"editorType": "ColorPicker",
+							"label": "hover-background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-secondary-inverted-hover-background-color"
+								}
+							],
+							"name": "btnSecondaryInvertedHoverBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--white)",
+							"editorType": "ColorPicker",
+							"label": "hover-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-secondary-inverted-hover-color"
+								}
+							],
+							"name": "btnSecondaryInvertedHoverColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "rgb(from var(--gray-900) r g b / 40%)",
+							"editorType": "ColorPicker",
+							"label": "active-background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-secondary-inverted-active-background-color"
+								}
+							],
+							"name": "btnSecondaryInvertedActiveBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--white)",
+							"editorType": "ColorPicker",
+							"label": "active-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "btn-secondary-inverted-active-color"
+								}
+							],
+							"name": "btnSecondaryInvertedActiveColor",
+							"type": "String"
+						}
+					],
+					"label": "button-secondary-inverted",
+					"name": "buttonSecondaryInverted"
+				}
+			],
+			"label": "buttons",
+			"name": "buttons"
+		},
+		{
+			"frontendTokenSets": [
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--white)",
+							"editorType": "ColorPicker",
+							"label": "background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "card-background-color"
+								}
+							],
+							"name": "cardBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--gray-200)",
+							"editorType": "ColorPicker",
+							"label": "border-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "card-border-color"
+								}
+							],
+							"name": "cardBorderColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--border-radius-lg)",
+							"editorType": "Length",
+							"label": "border-radius",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "card-border-radius"
+								}
+							],
+							"name": "cardBorderRadius",
+							"type": "String"
+						},
+						{
+							"defaultValue": "0 0.125rem 0.5rem rgb(from var(--gray-900) r g b / 8%)",
+							"label": "box-shadow",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "card-box-shadow"
+								}
+							],
+							"name": "cardBoxShadow",
+							"type": "String"
+						},
+						{
+							"defaultValue": "0 0.125rem 0.75rem rgb(from var(--gray-900) r g b / 12%)",
+							"label": "hover-box-shadow",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "card-hover-box-shadow"
+								}
+							],
+							"name": "cardHoverBoxShadow",
+							"type": "String"
+						}
+					],
+					"label": "card",
+					"name": "card"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "1rem",
+							"editorType": "Length",
+							"label": "padding",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "card-body-padding"
+								}
+							],
+							"name": "cardBodyPaddingBottom",
+							"type": "String"
+						}
+					],
+					"label": "card-body",
+					"name": "cardBody"
+				}
+			],
+			"label": "cards",
+			"name": "cards"
+		},
+		{
+			"frontendTokenSets": [
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "0 0.25rem 0.5rem rgb(from var(--gray-900) r g b / 12%)",
+							"label": "box-shadow",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "dropdown-box-shadow"
+								}
+							],
+							"name": "boxShadowDropdown",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--font-size-base)",
+							"editorType": "Length",
+							"label": "font-size",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "dropdown-font-size"
+								}
+							],
+							"name": "dropdownFontSize",
+							"type": "String"
+						}
+					],
+					"label": "dropdown",
+					"name": "dropdown"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--primary-l3)",
+							"editorType": "ColorPicker",
+							"label": "hover-background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "dropdown-link-hover-background-color"
+								}
+							],
+							"name": "dropdownLinkHoverBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--dropdown-link-hover-background-color)",
+							"editorType": "ColorPicker",
+							"label": "active-background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "dropdown-link-active-background-color"
+								}
+							],
+							"name": "dropdownLinkActiveBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--body-color)",
+							"editorType": "ColorPicker",
+							"label": "active-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "dropdown-link-active-color"
+								}
+							],
+							"name": "dropdownLinkActiveColor",
+							"type": "String"
+						}
+					],
+					"label": "dropdown-link",
+					"name": "dropdownLink"
+				}
+			],
+			"label": "dropdowns",
+			"name": "dropdowns"
+		},
+		{
+			"frontendTokenSets": [
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--white)",
+							"editorType": "ColorPicker",
+							"label": "background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "input-background-color"
+								}
+							],
+							"name": "inputBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--gray-400)",
+							"editorType": "ColorPicker",
+							"label": "border-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "input-border-color"
+								}
+							],
+							"name": "inputBorderColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "0.0625rem",
+							"editorType": "Length",
+							"label": "border-width",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "input-border-width"
+								}
+							],
+							"name": "inputBorderWidth",
+							"type": "String"
+						}
+					],
+					"label": "input",
+					"name": "input"
+				}
+			],
+			"label": "forms",
+			"name": "forms"
+		},
+		{
+			"frontendTokenSets": [
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--border-radius)",
+							"editorType": "Length",
+							"label": "border-radius",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "label-border-radius"
+								}
+							],
+							"name": "labelBorderRadius",
+							"type": "String"
+						}
+					],
+					"label": "label",
+					"name": "label"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--font-size-sm)",
+							"editorType": "Length",
+							"label": "font-size",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "label-font-size-lg"
+								}
+							],
+							"name": "labelFontSize",
+							"type": "String"
+						}
+					],
+					"label": "label-large",
+					"name": "labelLarge"
+				}
+			],
+			"label": "labels",
+			"name": "labels"
+		},
+		{
+			"frontendTokenSets": [
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--border-radius-xl)",
+							"editorType": "Length",
+							"label": "border-radius",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "modal-content-border-radius"
+								}
+							],
+							"name": "modalContentBorderRadius",
+							"type": "String"
+						},
+						{
+							"defaultValue": "0 0.25rem 1rem rgb(from var(--gray-900) r g b / 20%)",
+							"label": "box-shadow",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "modal-content-box-shadow"
+								}
+							],
+							"name": "modalContentBoxShadow",
+							"type": "String"
+						}
+					],
+					"label": "modal",
+					"name": "modal"
+				}
+			],
+			"label": "modals",
+			"name": "modals"
+		},
+		{
+			"frontendTokenSets": [
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "1rem",
+							"editorType": "Length",
+							"label": "padding-x",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "nav-link-padding-x"
+								}
+							],
+							"name": "navLinkPaddingX",
+							"type": "String"
+						},
+						{
+							"defaultValue": "0.84375rem",
+							"editorType": "Length",
+							"label": "padding-y",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "nav-link-padding-y"
+								}
+							],
+							"name": "navLinkPaddingY",
+							"type": "String"
+						}
+					],
+					"label": "nav-link",
+					"name": "navLink"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--gray-300)",
+							"editorType": "ColorPicker",
+							"label": "border-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "nav-tabs-border-color"
+								}
+							],
+							"name": "navTabsBorderColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--border-radius-lg) var(--border-radius-lg) 0 0",
+							"label": "border-radius",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "nav-tabs-border-radius"
+								}
+							],
+							"name": "navTabsBorderRadius",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--font-size-sm)",
+							"editorType": "Length",
+							"label": "font-size",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "nav-tabs-font-size"
+								}
+							],
+							"name": "navTabsFontSize",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--text-secondary-color)",
+							"editorType": "ColorPicker",
+							"label": "color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "nav-tabs-link-color"
+								}
+							],
+							"name": "navTabsLinkColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "1.25rem",
+							"editorType": "Length",
+							"label": "padding-x",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "nav-tabs-link-padding-x"
+								}
+							],
+							"name": "navTabsLinkPaddingX",
+							"type": "String"
+						},
+						{
+							"defaultValue": "0.375rem",
+							"editorType": "Length",
+							"label": "padding-y",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "nav-tabs-link-padding-y"
+								}
+							],
+							"name": "navTabsLinkPaddingY",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--gray-200)",
+							"editorType": "ColorPicker",
+							"label": "hover-background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "nav-tabs-link-hover-background-color"
+								}
+							],
+							"name": "navTabsLinkHoverBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--white)",
+							"editorType": "ColorPicker",
+							"label": "active-background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "nav-tabs-link-active-background-color"
+								}
+							],
+							"name": "navTabsLinkActiveBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--body-color)",
+							"editorType": "ColorPicker",
+							"label": "active-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "nav-tabs-link-active-color"
+								}
+							],
+							"name": "navTabsLinkActiveColor",
+							"type": "String"
+						}
+					],
+					"label": "nav-tabs",
+					"name": "navTabs"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--font-size-sm)",
+							"editorType": "Length",
+							"label": "font-size",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "nav-underline-font-size"
+								}
+							],
+							"name": "navUnderlineFontSize",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--text-secondary-color)",
+							"editorType": "ColorPicker",
+							"label": "color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "nav-underline-link-color"
+								}
+							],
+							"name": "navUnderlineLinkColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "1.25rem",
+							"editorType": "Length",
+							"label": "padding-x",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "nav-underline-link-padding-x"
+								}
+							],
+							"name": "navUnderlineLinkPaddingX",
+							"type": "String"
+						},
+						{
+							"defaultValue": "0.75rem",
+							"editorType": "Length",
+							"label": "padding-y",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "nav-underline-link-padding-y"
+								}
+							],
+							"name": "navUnderlineLinkPaddingY",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--primary-d1)",
+							"editorType": "ColorPicker",
+							"label": "hover-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "nav-underline-link-hover-color"
+								}
+							],
+							"name": "navUnderlineLinkHoverColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--primary-d2)",
+							"editorType": "ColorPicker",
+							"label": "active-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "nav-underline-link-active-color"
+								}
+							],
+							"name": "navUnderlineLinkActiveColor",
+							"type": "String"
+						}
+					],
+					"label": "nav-underline",
+					"name": "navUnderline"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--border-radius-lg)",
+							"editorType": "Length",
+							"label": "border-radius",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "nav-pills-border-radius"
+								}
+							],
+							"name": "navPillsBorderRadius",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--font-size-sm)",
+							"editorType": "Length",
+							"label": "font-size",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "nav-pills-font-size"
+								}
+							],
+							"name": "navPillsFontSize",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--nav-link-padding-x)",
+							"editorType": "Length",
+							"label": "padding-x",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "nav-pills-link-padding-x"
+								}
+							],
+							"name": "navPillsLinkPaddingX",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--nav-link-padding-y)",
+							"editorType": "Length",
+							"label": "padding-y",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "nav-pills-link-padding-y"
+								}
+							],
+							"name": "navPillsLinkPaddingY",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--text-secondary-color)",
+							"editorType": "ColorPicker",
+							"label": "color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "nav-pills-link-color"
+								}
+							],
+							"name": "navPillsLinkColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--body-color)",
+							"editorType": "ColorPicker",
+							"label": "hover-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "nav-pills-link-hover-color"
+								}
+							],
+							"name": "navPillsLinkHoverColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--primary-l2)",
+							"editorType": "ColorPicker",
+							"label": "active-background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "nav-pills-link-active-background-color"
+								}
+							],
+							"name": "navPillsLinkActiveBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--body-color)",
+							"editorType": "ColorPicker",
+							"label": "active-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "nav-pills-link-active-color"
+								}
+							],
+							"name": "navPillsLinkActiveColor",
+							"type": "String"
+						}
+					],
+					"label": "nav-pills",
+					"name": "navPills"
+				}
+			],
+			"label": "navs",
+			"name": "navs"
+		},
+		{
+			"frontendTokenSets": [
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--font-size-sm)",
+							"editorType": "Length",
+							"label": "font-size",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "navigation-bar-font-size"
+								}
+							],
+							"name": "navigationBarFontSize",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--text-secondary-color)",
+							"editorType": "ColorPicker",
+							"label": "color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "navigation-bar-link-color"
+								}
+							],
+							"name": "navigationBarLinkColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--body-color)",
+							"editorType": "ColorPicker",
+							"label": "hover-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "navigation-bar-link-hover-color"
+								}
+							],
+							"name": "navigationBarLinkHoverColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--body-color)",
+							"editorType": "ColorPicker",
+							"label": "active-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "navigation-bar-link-active-color"
+								}
+							],
+							"name": "navigationBarLinkActiveColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--primary)",
+							"editorType": "ColorPicker",
+							"label": "active-stroke-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "navigation-bar-link-active-stroke-color"
+								}
+							],
+							"name": "paginationActiveStrokeColor",
+							"type": "String"
+						}
+					],
+					"label": "navigation-bar",
+					"name": "navigationBar"
+				}
+			],
+			"label": "navigation-bars",
+			"name": "navigationBars"
+		},
+		{
+			"frontendTokenSets": [
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "transparent",
+							"editorType": "ColorPicker",
+							"label": "background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "pagination-background-color"
+								}
+							],
+							"name": "paginationBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--text-secondary-color)",
+							"editorType": "ColorPicker",
+							"label": "color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "pagination-color"
+								}
+							],
+							"name": "paginationColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--font-size-sm)",
+							"editorType": "Length",
+							"label": "font-size",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "pagination-font-size"
+								}
+							],
+							"name": "paginationFontSize",
+							"type": "String"
+						},
+						{
+							"defaultValue": "0.5rem",
+							"editorType": "Length",
+							"label": "padding-x",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "pagination-padding-x"
+								}
+							],
+							"name": "paginationPaddingX",
+							"type": "String"
+						},
+						{
+							"defaultValue": "0.5rem",
+							"editorType": "Length",
+							"label": "padding-y",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "pagination-padding-y"
+								}
+							],
+							"name": "paginationPaddingY",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--gray-100)",
+							"editorType": "ColorPicker",
+							"label": "hover-background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "pagination-hover-background-color"
+								}
+							],
+							"name": "paginationHoverBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--body-color)",
+							"editorType": "ColorPicker",
+							"label": "hover-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "pagination-hover-color"
+								}
+							],
+							"name": "paginationHoverColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--gray-600)",
+							"editorType": "ColorPicker",
+							"label": "hover-stroke-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "pagination-hover-stroke-color"
+								}
+							],
+							"name": "paginationHoverStrokeColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--primary-l3)",
+							"editorType": "ColorPicker",
+							"label": "active-background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "pagination-active-background-color"
+								}
+							],
+							"name": "paginationActiveBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--body-color)",
+							"editorType": "ColorPicker",
+							"label": "active-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "pagination-active-color"
+								}
+							],
+							"name": "paginationActiveColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--primary-l0)",
+							"editorType": "ColorPicker",
+							"label": "active-stroke-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "pagination-active-stroke-color"
+								}
+							],
+							"name": "paginationActiveStrokeColor",
+							"type": "String"
+						}
+					],
+					"label": "pagination",
+					"name": "pagination"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--border-radius)",
+							"editorType": "Length",
+							"label": "border-radius",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "pagination-link-border-radius"
+								}
+							],
+							"name": "paginationLinkBorderRadius",
+							"type": "String"
+						}
+					],
+					"label": "pagination-link",
+					"name": "paginationLink"
+				}
+			],
+			"label": "pagination",
+			"name": "pagination"
+		},
+		{
+			"frontendTokenSets": [
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--gray-200)",
+							"editorType": "ColorPicker",
+							"label": "border-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "panel-border-color"
+								}
+							],
+							"name": "panelBorderColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--border-radius-lg)",
+							"editorType": "Length",
+							"label": "border-radius",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "panel-border-radius"
+								}
+							],
+							"name": "panelBorderRadius",
+							"type": "String"
+						}
+					],
+					"label": "panel",
+					"name": "panel"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "1rem",
+							"editorType": "Length",
+							"label": "padding-x",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "panel-header-padding-x"
+								}
+							],
+							"name": "panelHeaderPaddingX",
+							"type": "String"
+						},
+						{
+							"defaultValue": "1rem",
+							"editorType": "Length",
+							"label": "padding-y",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "panel-header-padding-y"
+								}
+							],
+							"name": "panelHeaderPaddingY",
+							"type": "String"
+						}
+					],
+					"label": "panel-header",
+					"name": "panelHeader"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "1rem",
+							"editorType": "Length",
+							"label": "padding-x",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "panel-body-padding-x"
+								}
+							],
+							"name": "panelBodyPaddingX",
+							"type": "String"
+						},
+						{
+							"defaultValue": "1rem",
+							"editorType": "Length",
+							"label": "padding-y",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "panel-body-padding-y"
+								}
+							],
+							"name": "panelBodyPaddingY",
+							"type": "String"
+						}
+					],
+					"label": "panel-body",
+					"name": "panelBody"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--font-size-lg)",
+							"editorType": "Length",
+							"label": "font-size",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "panel-title-font-size"
+								}
+							],
+							"name": "panelTitleFontSize",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--font-weight-semi-bold)",
+							"label": "font-weight",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "panel-title-font-weight"
+								}
+							],
+							"name": "panelTitleFontWeight",
+							"type": "String"
+						}
+					],
+					"label": "panel-title",
+					"name": "panelTitle"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--gray-400)",
+							"editorType": "ColorPicker",
+							"label": "border-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "panel-default-border-color"
+								}
+							],
+							"name": "panelDefaultBorderColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "0 0 0.0625rem 0",
+							"editorType": "Length",
+							"label": "border-width",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "panel-default-border-width"
+								}
+							],
+							"name": "panelDefaultBorderWidth",
+							"type": "String"
+						}
+					],
+					"label": "panel-default",
+					"name": "panelDefault"
+				}
+			],
+			"label": "panels",
+			"name": "panels"
+		},
+		{
+			"frontendTokenSets": [
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--border-radius-lg)",
+							"editorType": "Length",
+							"label": "border-radius",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "sticker-border-radius"
+								}
+							],
+							"name": "stickerBorderRadius",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--font-weight-semi-bold)",
+							"label": "font-weight",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "sticker-font-weight"
+								}
+							],
+							"name": "stickerFontWeight",
+							"type": "String"
+						}
+					],
+					"label": "sticker",
+					"name": "sticker"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--white)",
+							"editorType": "ColorPicker",
+							"label": "background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "sticker-primary-background-color"
+								}
+							],
+							"name": "stickerPrimaryBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--primary)",
+							"editorType": "ColorPicker",
+							"label": "color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "sticker-primary-color"
+								}
+							],
+							"name": "stickerPrimaryColor",
+							"type": "String"
+						}
+					],
+					"label": "sticker-primary",
+					"name": "stickerPrimary"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--white)",
+							"editorType": "ColorPicker",
+							"label": "background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "sticker-secondary-background-color"
+								}
+							],
+							"name": "stickerSecondaryBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--gray-600)",
+							"editorType": "ColorPicker",
+							"label": "color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "sticker-secondary-color"
+								}
+							],
+							"name": "stickerSecondaryColor",
+							"type": "String"
+						}
+					],
+					"label": "sticker-secondary",
+					"name": "stickerSecondary"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--white)",
+							"editorType": "ColorPicker",
+							"label": "background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "sticker-info-background-color"
+								}
+							],
+							"name": "stickerInfoBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--info)",
+							"editorType": "ColorPicker",
+							"label": "color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "sticker-info-color"
+								}
+							],
+							"name": "stickerInfoColor",
+							"type": "String"
+						}
+					],
+					"label": "sticker-info",
+					"name": "stickerInfo"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--white)",
+							"editorType": "ColorPicker",
+							"label": "background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "sticker-success-background-color"
+								}
+							],
+							"name": "stickerSuccessBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--success)",
+							"editorType": "ColorPicker",
+							"label": "color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "sticker-success-color"
+								}
+							],
+							"name": "stickerSuccessColor",
+							"type": "String"
+						}
+					],
+					"label": "sticker-success",
+					"name": "stickerSuccess"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--white)",
+							"editorType": "ColorPicker",
+							"label": "background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "sticker-warning-background-color"
+								}
+							],
+							"name": "stickerWarningBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--warning)",
+							"editorType": "ColorPicker",
+							"label": "color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "sticker-warning-color"
+								}
+							],
+							"name": "stickerWarningColor",
+							"type": "String"
+						}
+					],
+					"label": "sticker-warning",
+					"name": "stickerWarning"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--white)",
+							"editorType": "ColorPicker",
+							"label": "background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "sticker-danger-background-color"
+								}
+							],
+							"name": "stickerDangerBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--danger)",
+							"editorType": "ColorPicker",
+							"label": "color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "sticker-danger-color"
+								}
+							],
+							"name": "stickerDangerColor",
+							"type": "String"
+						}
+					],
+					"label": "sticker-danger",
+					"name": "stickerDanger"
+				}
+			],
+			"label": "stickers",
+			"name": "stickers"
+		},
+		{
+			"frontendTokenSets": [
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--gray-300)",
+							"editorType": "ColorPicker",
+							"label": "border-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "table-border-color"
+								}
+							],
+							"name": "tableBorderColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--border-radius-lg)",
+							"editorType": "Length",
+							"label": "border-radius",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "table-border-radius"
+								}
+							],
+							"name": "tableBorderRadius",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--body-color)",
+							"editorType": "ColorPicker",
+							"label": "color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "table-color"
+								}
+							],
+							"name": "tableColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--primary-l3)",
+							"editorType": "ColorPicker",
+							"label": "hover-background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "table-hover-background-color"
+								}
+							],
+							"name": "tableHoverBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--table-hover-background-color)",
+							"editorType": "ColorPicker",
+							"label": "active-background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "table-active-background-color"
+								}
+							],
+							"name": "tableActiveBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--gray-100)",
+							"editorType": "ColorPicker",
+							"label": "accent-background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "table-accent-background-color"
+								}
+							],
+							"name": "tableAccentBackgroundColor",
+							"type": "String"
+						}
+					],
+					"label": "table",
+					"name": "table"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--gray-200)",
+							"editorType": "ColorPicker",
+							"label": "border-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "table-cell-border-color"
+								}
+							],
+							"name": "tableCellBorderColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "1rem",
+							"editorType": "Length",
+							"label": "padding-x",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "table-cell-padding-x"
+								}
+							],
+							"name": "tableCellPaddingX",
+							"type": "String"
+						},
+						{
+							"defaultValue": "0.5rem",
+							"editorType": "Length",
+							"label": "padding-y",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "table-cell-padding-y"
+								}
+							],
+							"name": "tableCellPaddingY",
+							"type": "String"
+						}
+					],
+					"label": "table-cell",
+					"name": "tableCell"
+				},
+				{
+					"frontendTokens": [
+						{
+							"defaultValue": "var(--white)",
+							"editorType": "ColorPicker",
+							"label": "background-color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "table-head-background-color"
+								}
+							],
+							"name": "tableHeadBackgroundColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--text-secondary-color)",
+							"editorType": "ColorPicker",
+							"label": "color",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "table-head-color"
+								}
+							],
+							"name": "tableHeadColor",
+							"type": "String"
+						},
+						{
+							"defaultValue": "var(--font-weight-semi-bold)",
+							"label": "font-weight",
+							"mappings": [
+								{
+									"type": "cssVariable",
+									"value": "table-head-font-weight"
+								}
+							],
+							"name": "tableHeadFontWeight",
+							"type": "String"
+						}
+					],
+					"label": "table-head",
+					"name": "tableHead"
+				}
+			],
+			"label": "tables",
+			"name": "tables"
+		}
+	]
+}

@@ -1,0 +1,61 @@
+// .breadcrumb
+
+$breadcrumb-font-size: $font-size-sm;
+
+// Breadcrumb Link
+
+$breadcrumb-link-color: $text-secondary;
+
+$breadcrumb-active-color: $body-color;
+$breadcrumb-active-font-weight: $font-weight-semi-bold;
+
+// .breadcrumb-item + .breadcrumb-item::before
+
+$breadcrumb-divider-color: $breadcrumb-link-color !default;
+$breadcrumb-divider-svg-icon: clay-icon(
+	angle-right,
+	$breadcrumb-divider-color
+) !default;
+$breadcrumb-divider-svg-icon-height: 0.715em;
+$breadcrumb-divider-svg-icon-width: $breadcrumb-divider-svg-icon-height !default;
+
+// Breadcrumb Item
+
+$breadcrumb-item: (
+	font-size: $breadcrumb-font-size,
+	margin-right: 0.85em,
+	position: relative,
+	active: (
+		color: $breadcrumb-active-color,
+		font-weight: $breadcrumb-active-font-weight,
+	),
+	breadcrumb-item: (
+		padding-left: 1.58em,
+		before: (
+			color: $breadcrumb-divider-color,
+			display: block,
+			float: left,
+			background-image: $breadcrumb-divider-svg-icon,
+			background-repeat: no-repeat,
+			background-size: 100%,
+			content: '',
+			height: $breadcrumb-divider-svg-icon-height,
+			left: 0,
+			margin-top:
+				calc(#{math-sign($breadcrumb-divider-svg-icon-height)} / 2),
+			padding: 0,
+			position: absolute,
+			top: 50%,
+			width: $breadcrumb-divider-svg-icon-width,
+		),
+	),
+	dropdown-toggle: (
+		text-decoration: none,
+		hover: (
+			text-decoration: none,
+		),
+		focus: (
+			text-decoration: none,
+		),
+	),
+);

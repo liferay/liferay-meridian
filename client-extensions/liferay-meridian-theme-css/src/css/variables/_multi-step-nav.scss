@@ -1,0 +1,40 @@
+// .multi-step-icon
+
+$multi-step-icon-bg: $gray-200;
+$multi-step-icon-border-color: transparent;
+$multi-step-icon-border-style: solid;
+$multi-step-icon-border-width: 0.125rem;
+$multi-step-icon-color: $gray-600;
+$multi-step-icon-font-size: $font-size-sm;
+$multi-step-icon-font-weight: $font-weight-semi-bold;
+$multi-step-icon-size: 2rem;
+
+// .multi-step-divider
+
+$multi-step-divider-bg: $gray-200;
+$multi-step-divider-height: 0.125rem;
+
+// .multi-step-item.complete .multi-step-icon
+
+$multi-step-icon-complete-bg: $primary;
+$multi-step-icon-complete-color: $white;
+
+$multi-step-divider-complete-bg: $primary;
+
+// .multi-step-item.active .multi-step-icon
+
+$multi-step-icon-active-bg: $white;
+$multi-step-icon-active-border-color: $primary;
+$multi-step-icon-active-color: $primary;
+
+// .multi-step-item.disabled .multi-step-icon
+
+$multi-step-icon-disabled-bg: $multi-step-icon-bg;
+$multi-step-icon-disabled-color: $multi-step-icon-color;
+$multi-step-icon-disabled-opacity: $component-disabled-opacity;
+
+// .multi-step-indicator-label
+
+$multi-step-indicator-label-font-size: $font-size-sm;
+$multi-step-indicator-label-color: $text-secondary;
+$multi-step-indicator-spacer-y: 0.25rem;

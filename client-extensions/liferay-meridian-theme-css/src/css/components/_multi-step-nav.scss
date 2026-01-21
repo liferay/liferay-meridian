@@ -1,0 +1,32 @@
+.multi-step-item {
+	&.active,
+	&.active.complete {
+		.multi-step-icon {
+			border-color: $multi-step-icon-active-border-color;
+		}
+	}
+}
+
+.multi-step-indicator-label-bottom {
+	.multi-step-item {
+		padding-bottom: calc(
+			#{$multi-step-indicator-label-font-size} * #{$line-height-base} + #{$multi-step-indicator-spacer-y}
+		);
+	}
+
+	.multi-step-indicator-label {
+		top: calc(#{$multi-step-icon-size} + #{$multi-step-indicator-spacer-y});
+	}
+}
+
+.multi-step-indicator-label-top {
+	.multi-step-item {
+		padding-top: calc(
+			#{$multi-step-indicator-label-font-size} * #{$line-height-base} + #{$multi-step-indicator-spacer-y}
+		);
+	}
+
+	.multi-step-indicator-label {
+		bottom: calc(#{$multi-step-icon-size} + #{$multi-step-divider-height} + #{$multi-step-indicator-spacer-y});
+	}
+}

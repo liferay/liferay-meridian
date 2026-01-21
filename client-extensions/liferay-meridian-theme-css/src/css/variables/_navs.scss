@@ -1,0 +1,212 @@
+// .nav
+
+$nav-font-size: $font-size-sm;
+
+// .nav-link
+
+$nav-link-padding-x: var(--nav-link-padding-x);
+$nav-link-padding-y: var(--nav-link-padding-y);
+
+// .nav-link-monospaced
+
+$nav-item-monospaced-size: 2.5rem;
+
+// .nav-tabs
+
+$nav-tabs-border-color: var(--nav-tabs-border-color);
+$nav-tabs-border-radius: var(--nav-tabs-border-radius);
+$nav-tabs-border-width: $border-width !default;
+$nav-tabs-font-size: var(--nav-tabs-font-size);
+
+// .nav-tabs .nav-link
+
+$nav-tabs-link-color: var(--nav-tabs-link-color);
+$nav-tabs-link-padding-x: var(--nav-tabs-link-padding-x);
+$nav-tabs-link-padding-y: var(--nav-tabs-link-padding-y);
+
+$nav-tabs-link-active-bg: var(--nav-tabs-link-active-background-color);
+$nav-tabs-link-active-border-color: $nav-tabs-border-color $nav-tabs-border-color $nav-tabs-link-active-bg;
+$nav-tabs-link-active-color: var(--nav-tabs-link-active-color);
+
+$nav-link-disabled-color: set-alpha($nav-tabs-link-color, $component-disabled-opacity);
+
+$nav-tabs-link-show-border-color: $nav-tabs-border-color;
+
+$nav-tabs-link: (
+	hover: (
+		background-color: var(--nav-tabs-link-hover-background-color),
+	),
+);
+
+$nav-tabs: (
+	column-gap: 0.25rem,
+);
+
+// .nav-pills
+
+$nav-pills: (
+	column-gap: 0.75rem,
+	font-size: var(--nav-pills-font-size),
+	nav-link: (
+		border-radius: var(--nav-pills-border-radius),
+		color: var(--nav-pills-link-color),
+		font-weight: $font-weight-semi-bold,
+		padding-bottom: var(--nav-pills-link-padding-y),
+		padding-left: var(--nav-pills-link-padding-x),
+		padding-right: var(--nav-pills-link-padding-x),
+		padding-top: var(--nav-pills-link-padding-y),
+		hover: (
+			color: var(--nav-pills-link-hover-color),
+		),
+		focus: (
+			color: var(--nav-pills-link-hover-color),
+		),
+		active: (
+			background-color: var(--nav-pills-link-active-background-color),
+			color: var(--nav-pills-link-active-color),
+		),
+		show: (
+			background-color: var(--nav-pills-link-active-background-color),
+			color: var(--nav-pills-link-active-color),
+		),
+		disabled: (
+			background-color: transparent,
+			color: var(--nav-pills-link-color),
+			opacity: $component-disabled-opacity,
+		),
+	),
+);
+
+// .nav-pills-dark
+
+$nav-pills-dark: (
+	nav-link: (
+		color: $gray-200,
+		hover: (
+			color: $white,
+		),
+		focus: (
+			color: $white,
+		),
+		active: (
+			background-color: $primary-d1,
+			color: $white,
+		),
+		show: (
+			background-color: $primary-d1,
+			color: $white,
+		),
+		disabled: (
+			color: $gray-200,
+		),
+	),
+);
+
+// Nav Underline Link Highlight
+
+$nav-underline-link-highlight-content: null !default;
+$nav-underline-link-highlight-height: null !default;
+$nav-underline-link-highlight-bottom: 0 !default;
+$nav-underline-link-highlight-left: 0 !default;
+$nav-underline-link-highlight-right: 0 !default;
+$nav-underline-link-highlight-top: null !default;
+
+$nav-underline-link-hover-highlight: var(--nav-underline-link-hover-color) !default;
+$nav-underline-link-hover-content: '' !default;
+$nav-underline-link-hover-highlight-height: 0.25rem !default;
+
+$nav-underline-link-active-highlight: var(--nav-underline-link-active-color) !default;
+$nav-underline-link-active-content: '' !default;
+$nav-underline-link-active-highlight-height: 0.25rem !default;
+
+$nav-underline-link-disabled-highlight: null !default;
+
+// .nav-underline
+
+$nav-underline-font-size: var(--nav-underline-font-size) !default;
+
+$nav-underline-link-highlight-palette: null !default;
+
+$nav-underline-link-color: var(--nav-underline-link-color) !default;
+$nav-underline-link-padding-x: var(--nav-underline-link-padding-x) !default;
+$nav-underline-link-padding-y: var(--nav-underline-link-padding-y) !default;
+
+$nav-underline-link-hover-color: var(--nav-underline-link-hover-color) !default;
+
+$nav-underline-link-active-color: var(--nav-underline-link-active-color) !default;
+
+$nav-underline-link-disabled-color: $nav-link-disabled-color !default;
+
+// .nav-underline .nav-link[aria-expanded='true']
+
+$nav-underline-link-show: () !default;
+$nav-underline-link-show: (
+	color: $nav-underline-link-active-color,
+	after: (
+		content: $nav-underline-link-active-content,
+		height: $nav-underline-link-active-highlight-height,
+	),
+);
+
+$nav-underline-link: (
+	border-radius: $border-radius-lg,
+	color: $nav-underline-link-color,
+	font-weight: $font-weight-semi-bold,
+	padding-bottom: $nav-underline-link-padding-y,
+	padding-left: $nav-underline-link-padding-x,
+	padding-right: $nav-underline-link-padding-x,
+	padding-top: $nav-underline-link-padding-y,
+	transition: box-shadow 0.15s ease-in-out,
+	after: (
+		bottom: $nav-underline-link-highlight-bottom,
+		content: $nav-underline-link-highlight-content,
+		display: block,
+		height: $nav-underline-link-highlight-height,
+		position: absolute,
+		left: $nav-underline-link-highlight-left,
+		right: $nav-underline-link-highlight-right,
+		top: $nav-underline-link-highlight-top,
+		width: auto,
+	),
+	hover: (
+		color: $nav-underline-link-hover-color,
+		after: (
+			background-color: $nav-underline-link-hover-highlight,
+			content: $nav-underline-link-hover-content,
+			height: $nav-underline-link-hover-highlight-height,
+		),
+	),
+	active-class: (
+		color: $nav-underline-link-active-color,
+		after: (
+			background-color: $nav-underline-link-active-highlight,
+			content: $nav-underline-link-active-content,
+			height: $nav-underline-link-active-highlight-height,
+		),
+	),
+	show: $nav-underline-link-show,
+	disabled: (
+		box-shadow: none,
+		color: $nav-underline-link-disabled-color,
+		after: (
+			content: none,
+		),
+	),
+);
+
+// .nav-underline
+
+$nav-underline: (
+	border-bottom: $nav-tabs-border-width solid var(--nav-underline-border-color),
+	column-gap: 0.25rem,
+	font-size: $nav-underline-font-size,
+	nav-link: $nav-underline-link,
+	padding-left: 1.5rem,
+	padding-right: 1.5rem,
+);
+
+$nav-palette: (
+	nav-pills: $nav-pills,
+	nav-pills-dark: $nav-pills-dark,
+	nav-underline: $nav-underline,
+);

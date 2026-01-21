@@ -1,0 +1,60 @@
+// .list-group
+
+$list-group-border-radius: $border-radius-lg;
+$list-group-hover-bg: $primary-l3;
+$list-group-font-size: $font-size-sm;
+
+$list-group: (
+	overflow: hidden,
+);
+
+// .list-group-item
+
+$list-group-item-padding-x: 1.5rem;
+$list-group-item-flex-checkbox-offset-top: 0.375rem;
+$list-group-item-flex-offset-top: 0;
+$list-group-item-flex-list-group-title-offset-top: 0.25rem;
+
+// .list-group-header-title
+
+$list-group-header-title: (
+	color: $text-secondary,
+	text-transform: c-unset,
+);
+
+// .list-group-title
+
+$list-group-title: (
+	color: $body-color,
+	font-size: $font-size-base,
+	line-height: $line-height-base,
+	margin-bottom: 0.5rem,
+	last-child: (
+		margin-bottom: 0,
+	),
+);
+
+// .list-group-subtitle
+
+$list-group-subtitle-link: (
+	color: inherit,
+);
+
+$list-group-subtitle: (
+	color: $text-secondary,
+);
+
+// .list-group-text
+
+$list-group-text: (
+	color: $text-secondary,
+);
+
+$list-group-text-active-color: $text-secondary;
+
+// .list-group-notification .list-group-item-primary
+
+$list-group-notification-item-primary: (
+	border-left-color: $primary-l1,
+	active-border-left-color: $primary-l1,
+);

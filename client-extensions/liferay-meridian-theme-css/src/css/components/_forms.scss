@@ -1,0 +1,17 @@
+.filled {
+
+	&:not(.has-success):not(.has-warning):not(.has-danger) {
+
+		.form-control {
+
+			&:not(:focus):not(:focus-visible):not(.focus):not(:disabled):not(.disabled):not([readonly]):not(:placeholder-shown) {
+
+				&,
+				~ .input-group-inset-item {
+					border-color: $gray-600;
+				}
+			}
+		}
+
+	}
+}

@@ -1,0 +1,81 @@
+// .panel
+
+$panel-border-color: var(--panel-border-color);
+$panel-border-radius: var(--panel-border-radius);
+
+// .panel-header
+
+$panel-header-font-size: $font-size-lg;
+$panel-header-padding-x: var(--panel-header-padding-x);
+$panel-header-padding-y: var(--panel-header-padding-y);
+
+$panel-header-collapse-icon-font-size: 1rem;
+
+// .panel-header-link
+
+$panel-header-link: (
+	color: $body-color,
+	hover: (
+		color: $body-color,
+	),
+);
+
+// .panel-title
+
+$panel-title-font-size: var(--panel-title-font-size);
+$panel-title-font-weight: var(--panel-title-font-weight);
+$panel-title-text-transform: c-unset;
+
+// .panel-body
+
+$panel-body-padding-x: var(--panel-body-padding-x);
+$panel-body-padding-y: var(--panel-body-padding-y);
+
+$panel: (
+	panel-header: (
+		color: $gray-600,
+	),
+	panel-body: (
+		padding: 0 $panel-body-padding-x $panel-body-padding-y,
+	),
+);
+
+// .panel-secondary
+
+$panel-secondary: (
+	enabled: false,
+);
+
+$panel-palette: (
+	panel-default: (
+		background-color: transparent,
+		border-color: var(--panel-default-border-color),
+		border-radius: unquote("0 !important"),
+		border-width: var(--panel-default-border-width),
+		panel-header: (
+			border-radius: c-unset,
+			color: c-unset,
+			font-size: c-unset,
+			line-height: c-unset,
+			padding-bottom: $panel-header-padding-y,
+			padding-top: $panel-header-padding-y,
+			text-transform: c-unset,
+			link: (
+				border-bottom: c-unset,
+			),
+		),
+		collapse-icon: (
+			font-size: c-unset,
+			top: c-unset,
+		),
+		panel-body: (
+			padding: 0 0 $panel-body-padding-y,
+		),
+		panel-title: (
+			font-size: c-unset,
+		),
+		panel-footer: (
+			padding: 0 0 $panel-body-padding-y,
+		),
+	),
+);

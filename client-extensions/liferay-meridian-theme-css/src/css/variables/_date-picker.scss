@@ -1,0 +1,47 @@
+// .date-picker-dropdown-menu
+
+$date-picker-dropdown-menu: (
+	max-width: 366px,
+);
+
+// .date-picker-calendar-body
+
+$date-picker-calendar-body-container: (
+	padding-bottom: 0,
+	media-breakpoint-down: (
+		xs: (
+			padding-bottom: c-unset,
+		),
+	),
+);
+
+// .date-picker-nav select.form-control
+
+$date-picker-nav-select: (
+	color: $gray-600,
+);
+
+// .date-picker-row
+
+$date-picker-row: (
+	margin-bottom: 1rem,
+	margin-top: 1rem,
+	media-breakpoint-down: (
+		xs: (
+			margin-bottom: 0.5rem,
+			margin-top: 0.5rem,
+		),
+	),
+);
+
+// .previous-month-date
+
+$date-picker-previous-month-date: (
+	color: $gray-400,
+);
+
+// .next-month-date
+
+$date-picker-next-month-date: (
+	color: $gray-400,
+);

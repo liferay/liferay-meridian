@@ -1,0 +1,227 @@
+// .menubar-transparent.menubar-vertical-expand-md
+
+$menubar-vertical-transparent-md: (
+	nav-link: (
+		border-radius: $border-radius,
+		color: $text-secondary,
+		font-weight: c-unset,
+		letter-spacing: c-unset,
+		line-height: 1.3,
+		hover: (
+			background-color: $gray-100,
+			color: $body-color,
+			font-weight: $font-weight-semi-bold,
+			letter-spacing: c-unset,
+			before: (
+				background-color: $gray-600,
+				width: 0.25rem,
+			),
+		),
+		active-class: (
+			background-color: $primary-l3,
+			color: $body-color,
+			font-weight: $font-weight-semi-bold,
+			letter-spacing: c-unset,
+			before: (
+				background-color: $primary,
+				width: 0.25rem,
+			),
+		),
+		disabled: (
+			color: set-alpha($text-secondary, $component-disabled-opacity),
+			font-weight: c-unset,
+			letter-spacing: c-unset,
+		),
+		show: (
+			font-weight: $font-weight-semi-bold,
+			hover: (
+				before: (
+					background-color: $gray-600,
+					width: 0.25rem,
+				),
+			),
+		),
+		collapse-icon: (
+			collapse-icon-closed: (
+				font-size: 1rem,
+				top: 50%,
+				transform: translateY(-50%),
+			),
+			collapse-icon-open: (
+				font-size: 1rem,
+				top: 50%,
+				transform: translateY(-50%),
+			),
+		),
+	),
+	media-breakpoint-down: (
+		sm: (
+			nav-link: (
+				hover: (
+					background-color: $gray-100,
+				),
+			),
+			active-class: (
+				background-color: $primary-l3,
+			),
+		),
+	),
+);
+
+// .menubar-transparent.menubar-vertical-expand-lg
+
+$menubar-vertical-transparent-lg: (
+	nav-link: (
+		color: $text-secondary,
+		font-weight: c-unset,
+		letter-spacing: c-unset,
+		hover: (
+			background-color: $gray-100,
+			color: $body-color,
+			font-weight: $font-weight-semi-bold,
+			letter-spacing: c-unset,
+			before: (
+				background-color: $gray-600,
+				width: 0.25rem,
+			),
+		),
+		active-class: (
+			background-color: $primary-l3,
+			color: $body-color,
+			font-weight: $font-weight-semi-bold,
+			letter-spacing: c-unset,
+			before: (
+				background-color: $primary,
+				width: 0.25rem,
+			),
+		),
+		disabled: (
+			color: set-alpha($text-secondary, $component-disabled-opacity),
+			font-weight: c-unset,
+			letter-spacing: c-unset,
+		),
+		show: (
+			font-weight: $font-weight-semi-bold,
+			hover: (
+				before: (
+					background-color: $gray-600,
+					width: 0.25rem,
+				),
+			),
+		),
+	),
+	media-breakpoint-down: (
+		md: (
+			nav-link: (
+				hover: (
+					background-color: $gray-100,
+				),
+			),
+			active-class: (
+				background-color: $primary-l3,
+			),
+		),
+	),
+);
+
+// .menubar-decorated
+
+$menubar-vertical-decorated-md-nav: (
+	enabled: false,
+);
+
+$menubar-vertical-decorated-md-nav-item-nav: (
+	border-left-color: $gray-200,
+	border-left-style: solid,
+	border-left-width: 0.125rem,
+	margin-bottom: c-unset,
+	margin-left: 1.5rem,
+	margin-top: c-unset,
+);
+
+$menubar-vertical-decorated-md-nav-link: (
+	border-radius: $border-radius,
+	color: $text-secondary,
+	line-height: 1.3,
+	padding-left: $nav-link-padding-x,
+	hover: (
+		color: $body-color,
+		font-weight: $font-weight-semi-bold,
+	),
+	active-class: (
+		color: $body-color,
+		font-weight: $font-weight-semi-bold,
+	),
+	disabled: (
+		color: set-alpha($text-secondary, $component-disabled-opacity),
+	),
+	show: (
+		font-weight: $font-weight-semi-bold,
+	),
+);
+
+$menubar-vertical-decorated-md-nav-link-after-active: (
+	background-color: $primary,
+	left: math-sign(
+		map-get($menubar-vertical-decorated-md-nav-item-nav, border-left-width)
+	),
+);
+
+$menubar-palette: (
+	'.clay-dark .menubar-vertical-expand-md.menubar-transparent, .clay-dark.menubar-vertical-expand-md.menubar-transparent': (
+		nav-link: (
+			color: $gray-300,
+			hover: (
+				background-color: unquote("rgb(from #{$gray-900} r g b / 40%)"),
+				color: $white,
+				before: (
+					background-color: $gray-400,
+				),
+			),
+			focus: (
+				color: $white,
+			),
+			active: (
+				color: $white,
+			),
+			active-class: (
+				background-color: $primary-d1,
+				color: $white,
+				before: (
+					background-color: $primary-l1,
+				),
+			),
+			disabled: (
+				color: unquote("rgb(from #{$gray-300} r g b / #{$component-disabled-opacity})"),
+			),
+			show: (
+				background-color: c-unset,
+				hover: (
+					before: (
+						background-color: $gray-400,
+					),
+				),
+			),
+		),
+	),
+	'.clay-dark .menubar-vertical-expand-md.menubar-decorated, .clay-dark.menubar-vertical-expand-md.menubar-decorated': (
+		nav-link: (
+			color: $gray-300,
+			hover: (
+				color: $white,
+			),
+			focus: (
+				color: $white,
+			),
+			active: (
+				color: $white,
+			),
+			active-class: (
+				color: $white,
+			),
+			disabled: (
+				color: unquote("rgb(from #{$gray-300} r g b / #{$component-disabled-opacity})"),
+			),
+		),
+	),
+);

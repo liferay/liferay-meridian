@@ -1,0 +1,11 @@
+.navbar-classic {
+	.navbar-form {
+		padding: 0;
+	}
+
+	.portlet-search-bar {
+		@include media-breakpoint-down(sm) {
+			width: 100%;
+		}
+	}
+}

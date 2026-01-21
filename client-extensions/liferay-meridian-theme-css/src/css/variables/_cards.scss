@@ -1,0 +1,324 @@
+// .card
+
+$card-bg: var(--card-background-color);
+$card-border-color: var(--card-border-color);
+$card-border-radius: var(--card-border-radius);
+$card-border-width: 0px !default;
+$card-box-shadow: var(--card-box-shadow);
+
+$card-hover-box-shadow: var(--card-hover-box-shadow);
+
+$card: (
+	color: $text-secondary,
+);
+
+$card-inner-border-radius: calc(
+	#{$card-border-radius} - #{$card-border-width}
+) !default;
+
+// .card-body
+
+$card-body: (
+	padding-bottom: c-unset,
+	padding-left: c-unset,
+	padding-right: c-unset,
+	padding-top: c-unset,
+	padding: var(--card-body-padding),
+);
+
+// .card-title
+
+$card-title: map-deep-merge(
+	(
+		color: $body-color,
+		margin-bottom: 0.25rem,
+	),
+	$h5
+);
+
+// .card-title[href], .card-title a[href]
+
+$card-title-link: (
+	color: inherit,
+	hover: (
+		color: c-unset,
+	),
+);
+
+// .card-subtitle
+
+$card-subtitle: (
+	color: c-unset,
+	font-size: $font-size-xs,
+	font-weight: $font-weight-semi-bold,
+	line-height: $line-height-base,
+	margin-bottom: 0.25rem,
+	text-transform: uppercase,
+);
+
+// .card-subtitle[href], .card-subtitle a[href]
+
+$card-subtitle-link: (
+	color: inherit,
+	hover: (
+		color: c-unset,
+	),
+);
+
+// .card-text
+
+$card-text: (
+	color: c-unset,
+	margin-bottom: 0.25rem,
+);
+
+// Card Link
+
+$card-link: (
+	color: inherit,
+	font-size: c-unset,
+	hover: (
+		color: inherit,
+	),
+);
+
+// .form-check-card
+
+$form-check-card-checked-box-shadow: $card-box-shadow;
+
+$form-check-card: (
+	hover: (
+		card: (
+			box-shadow: $card-hover-box-shadow,
+		),
+	),
+);
+
+// .form-check-bottom-left .card-horizontal > .card-body,
+// .form-check-middle-left .card-horizontal > .card-body,
+// .form-check-top-left .card-horizontal > .card-body
+
+$checkbox-left-card-padding: 42px;
+
+// .form-check-middle-left
+
+$form-check-middle-left: (
+	custom-control: (
+		custom-control-label: (
+			margin-top: -0.1875rem,
+		),
+	),
+);
+
+// .form-check-middle-right
+
+$form-check-middle-right: (
+	custom-control: (
+		custom-control-label: (
+			margin-top: -0.1875rem,
+		),
+	),
+);
+
+// .card-interactive
+
+$card-interactive: (
+	hover: (
+		background-color: c-unset,
+		box-shadow: $card-hover-box-shadow,
+		color: map-get($card, color),
+	),
+	active: (
+		enabled: false,
+	),
+	disabled: (
+		box-shadow: $card-box-shadow,
+		cursor: $disabled-cursor,
+		opacity: $component-disabled-opacity,
+	),
+	after-highlight: (
+		enabled: false,
+	),
+);
+
+// .card-interactive-primary
+
+$card-interactive-primary: (
+	enabled: false,
+);
+
+// .card-interactive-secondary
+
+$card-interactive-secondary: (
+	enabled: false,
+);
+
+// .card-type-asset
+
+$card-type-asset: (
+	card-body: (
+		padding-top: c-unset,
+	),
+);
+
+// .user-card
+
+$user-card: (
+	aspect-ratio: (
+		border-width: 0,
+		padding-bottom: 6rem,
+	),
+	card-type-asset-icon: (
+		bottom: 0,
+		top: auto,
+		transform: translateX(-50%),
+		width: 5rem,
+		sticker: (
+			background-color: $primary-l3,
+			box-shadow: none,
+			color: $primary,
+			font-size: 2rem,
+		),
+	),
+);
+
+// .product-card
+
+$product-card: (
+	overflow: hidden,
+	card-title: (
+		font-size: $font-size-base,
+	),
+	card-subtitle: (
+		font-size: $font-size-sm,
+		font-weight: $font-weight-normal,
+	),
+	card-text: (
+		font-size: map-get($h5, font-size),
+		font-weight: $font-weight-semi-bold,
+	),
+);
+
+// .card-type-directory
+
+$card-type-directory: (
+	card-title: (
+		font-size: $font-size-base,
+		margin-bottom: 0,
+	),
+	sticker: (
+		color: $gray-600,
+		font-size: c-unset,
+	),
+);
+
+// .card-type-template
+
+$card-type-template: (
+	border-width: c-unset,
+	box-shadow: c-unset,
+	color: c-unset,
+	hover: (
+		color: c-unset,
+	),
+	after-highlight: (
+		enabled: false,
+	),
+	aspect-ratio: (
+		horizontal: c-unset,
+		padding-bottom: 8rem,
+		vertical: c-unset,
+		lexicon-icon: (
+			width: 3.5rem,
+		),
+	),
+	card-subtitle: (
+		margin-bottom: 0.5rem,
+	),
+);
+
+// .card-outline
+
+$card-outline: (
+	border-width: 0.0625rem,
+	box-shadow: none,
+);
+
+// .card-outline.card-interactive
+
+$card-outline-interactive: (
+	hover: (
+		box-shadow: none,
+		card-title: (
+			text-decoration: underline,
+		),
+	),
+	disabled: (
+		box-shadow: none,
+		card-title: (
+			text-decoration: none,
+		),
+	),
+);
+
+// .card-flat
+
+$card-flat: (
+	background-color: $gray-100,
+	box-shadow: none,
+);
+
+// .card-flat.card-interactive
+
+$card-flat-interactive: (
+	hover: (
+		box-shadow: none,
+		card-title: (
+			text-decoration: underline,
+		),
+	),
+	disabled: (
+		box-shadow: none,
+		card-title: (
+			text-decoration: none,
+		),
+	),
+);
+
+// .card-flush
+
+$card-flush: (
+	box-shadow: none,
+	card-body: (
+		padding-left: 0,
+		padding-right: 0
+	),
+	card-footer: (
+		padding-left: 0,
+		padding-right: 0,
+	),
+	card-header: (
+		padding-left: 0,
+		padding-right: 0,
+	),
+	card-item-fist: (
+		border-radius: clay-enable-rounded($card-inner-border-radius),
+	),
+);
+
+// .card-flush.card-interactive
+
+$card-flush-interactive: (
+	hover: (
+		box-shadow: none,
+		card-title: (
+			color: $link-hover-color,
+		),
+	),
+	disabled: (
+		box-shadow: none,
+		card-title: (
+			color: map-get($card-title, color),
+		),
+	),
+);

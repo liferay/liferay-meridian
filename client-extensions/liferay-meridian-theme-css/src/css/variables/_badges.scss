@@ -1,0 +1,49 @@
+// .badge
+
+$badge-border-color: c-unset;
+$badge-border-style: c-unset;
+$badge-border-width: c-unset;
+$badge-font-size: $font-size-xs;
+$badge-font-weight: $font-weight-semi-bold;
+$badge-padding-x: 0.25rem;
+$badge-padding-y: 0.1875rem;
+
+$badge: (
+	min-width: 1.25rem,
+);
+
+$badge-palette: (
+	'.badge-translucent.badge-primary': (
+		background-color: set-alpha($primary-d1, 4%),
+		border-color: c-unset,
+		color: $primary,
+	),
+	'.badge-translucent.badge-info, .badge-beta': (
+		background-color: set-alpha($info-d1, 4%),
+	),
+	'.badge-translucent.badge-success': (
+		background-color: set-alpha($success-d1, 4%),
+		color: $success,
+	),
+	'.badge-translucent.badge-warning': (
+		background-color: set-alpha($warning-d1, 4%),
+	),
+	'.badge-translucent.badge-danger': (
+		background-color: set-alpha($danger-d1, 4%),
+	),
+	'%clay-dark-badge-translucent-primary': (
+		background-color: set-alpha($primary-l2, 4%),
+	),
+	'%clay-dark-badge-translucent-info': (
+		background-color: set-alpha($info-l2, 4%),
+	),
+	'%clay-dark-badge-translucent-success': (
+		background-color: set-alpha($success-l2, 4%),
+	),
+	'%clay-dark-badge-translucent-warning': (
+		background-color: set-alpha($warning-l2, 4%),
+	),
+	'%clay-dark-badge-translucent-danger': (
+		background-color: set-alpha($danger-l2, 4%),
+	),
+);

@@ -1,0 +1,161 @@
+// .table
+
+$table-bg: $white;
+$table-border-color: var(--table-border-color);
+$table-border-radius: var(--table-border-radius);
+$table-color: var(--table-color);
+$table-font-size: $font-size-sm;
+$table-hover-bg: var(--table-hover-background-color);
+$table-hover-color: c-unset;
+$table-active-bg: var(--table-active-background-color);
+$table-accent-bg: var(--table-accent-background-color);
+$table-disabled-color: set-alpha($table-color, $component-disabled-opacity);
+
+// .table thead {th,td}
+
+$table-head-bg: var(--table-head-background-color);
+$table-head-color: var(--table-head-color);
+$table-head-font-weight: var(--table-head-font-weight);
+
+$table-head-link: (
+	color: $table-head-color,
+	hover: (
+		color: $table-color,
+	),
+);
+
+// .table {th,td}
+
+$table-cell-gutters: var(--table-cell-padding-x);
+$table-cell-padding: var(--table-cell-padding-y) var(--table-cell-padding-x);
+$table-data-border-color: var(--table-cell-border-color);
+
+// .table .table-divider {th,td}
+
+$table-divider-font-size: $font-size-xs;
+$table-divider-padding: $table-cell-padding;
+
+// .table-title
+
+$table-title: (
+	color: c-unset,
+	font-size: c-unset,
+);
+
+$table-title-link: (
+	color: $table-color,
+	hover: (
+		color: $table-color,
+	)
+);
+
+// .table-link
+
+$table-link: (
+	color: $table-color,
+	hover: (
+		color: $table-color,
+	),
+);
+
+$c-table: (
+	table-column-start: (
+		padding-left: c-unset,
+	),
+);
+
+// .table-sm
+
+$c-table-sm: (
+	table-cell: (
+		height: 40px,
+	),
+	component-action: (
+		height: $btn-monospaced-size-xs,
+		width: $btn-monospaced-size-xs,	
+	),
+);
+
+// .table-list
+
+$table-list-border-color: $table-border-color;
+$table-list-border-radius: $table-border-radius;
+$table-list-color: c-unset;
+$table-list-accent-bg: $table-accent-bg;
+$table-list-active-bg: c-unset;
+$table-list-disabled-bg: c-unset;
+$table-list-disabled-color: c-unset;
+$table-list-head-bg: c-unset;
+
+// .table-list {thead,tbody,tfoot} {th,td}
+
+$c-table-list-cell: (
+	border-color: $table-data-border-color,
+);
+
+// .table-list .table-divider {th,td}
+
+$table-list-divider-padding-x: var(--table-cell-padding-x);
+$table-list-divider-padding-y: var(--table-cell-padding-y);
+
+// .table-list-title
+
+$table-list-title: $table-title;
+$table-list-title-link: $table-link;
+
+$c-table-list: (
+	table-divider: (
+		table-cell: (
+			enabled: false,
+		),
+	),
+);
+
+// .table-spaced
+
+$c-table-spaced: (
+	background-color: transparent,
+	border-collapse: separate,
+	border-spacing: 0 0.5rem,
+	border-width: 0,
+	thead: (
+		border-radius: $table-border-radius,
+	),
+	tbody: (
+		border-radius: $table-border-radius,
+		tr: (
+			background-color: $table-bg,
+		),
+	),
+	table-cell: (
+		border-width: 0,
+	),
+	table-column-start: (
+		border-bottom-left-radius: $table-border-radius,
+		border-top-left-radius: $table-border-radius,
+	),
+	table-column-end: (
+		border-bottom-right-radius: $table-border-radius,
+		border-top-right-radius: $table-border-radius,
+	),
+	table-row-start: (
+		table-cell-start: (
+			border-bottom-left-radius: $table-border-radius,
+			border-top-left-radius: $table-border-radius,
+		),
+		table-cell-end: (
+			border-bottom-right-radius: $table-border-radius,
+			border-top-right-radius: $table-border-radius,
+		),
+	),
+	table-row-end: (
+		table-cell-start: (
+			border-bottom-left-radius: $table-border-radius,
+			border-top-left-radius: $table-border-radius,
+		),
+		table-cell-end: (
+			border-bottom-right-radius: $table-border-radius,
+			border-top-right-radius: $table-border-radius,
+		),
+	),
+);

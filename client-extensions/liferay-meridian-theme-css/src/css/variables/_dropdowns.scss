@@ -1,0 +1,99 @@
+// .dropdown-menu
+
+$dropdown-padding-y: 0.5rem;
+
+$dropdown-menu: (
+	border-radius: $border-radius-lg,
+	box-shadow: var(--dropdown-box-shadow),
+	color: $body-color,
+	font-size: var(--dropdown-font-size),
+);
+
+// .dropdown-item
+
+$dropdown-item-margin-x: 0.5rem;
+$dropdown-item-padding-x: 0.5rem;
+$dropdown-item-padding-y: 0.75rem;
+
+$dropdown-link-color: map-get($dropdown-menu, color);
+
+$dropdown-link-hover-bg: var(--dropdown-link-hover-background-color);
+$dropdown-link-hover-color: $dropdown-link-color;
+
+$dropdown-link-active-bg: var(--dropdown-link-active-background-color);
+$dropdown-link-active-color: var(--dropdown-link-active-color);
+
+$dropdown-link-disabled-color: $dropdown-link-color;
+
+$dropdown-item-base: (
+	border-radius: $border-radius-lg,
+	color: $dropdown-link-color,
+	margin-left: $dropdown-item-margin-x,
+	margin-right: $dropdown-item-margin-x,
+	width: calc(100% - #{$dropdown-item-margin-x * 2}),
+	disabled: (
+		opacity: $component-disabled-opacity,
+	),
+);
+
+$dropdown-item-text: (
+	margin-left: $dropdown-item-margin-x,
+	margin-right: $dropdown-item-margin-x,
+);
+
+// .dropdown-header
+
+$dropdown-header-padding-y: $dropdown-padding-y;
+
+$dropdown-header: (
+	margin-left: $dropdown-item-margin-x,
+	margin-right: $dropdown-item-margin-x,
+);
+
+// .dropdown-subheader
+
+$dropdown-subheader-padding-y: $dropdown-padding-y;
+
+$dropdown-subheader: (
+	color: map-get($dropdown-menu, color),
+	font-size: $font-size-xs,
+	font-weight: $font-weight-semi-bold,
+	margin-left: $dropdown-item-margin-x,
+	margin-right: $dropdown-item-margin-x,
+);
+
+// .dropdown-menu .alert
+
+$dropdown-alert-padding-y: 0.75rem;
+
+// .dropdown-divider
+
+$dropdown-divider: (
+	border-top: 1px solid $gray-200,
+	margin: 0.25rem 0,
+);
+
+// .dropdown-section
+
+$dropdown-section: (
+	margin-left: $dropdown-item-margin-x,
+	margin-right: $dropdown-item-margin-x,
+);
+
+// .dropdown-footer
+
+$dropdown-footer: (
+	padding: $dropdown-padding-y ($dropdown-item-padding-x + $dropdown-item-margin-x) 0,
+);
+
+// .dropdown-item-indicator
+
+$dropdown-item-indicator-start: (
+	top: 50%,
+	transform: translateY(-50%),
+);
+
+$dropdown-item-indicator-end: (
+	top: 50%,
+	transform: translateY(-50%),
+);

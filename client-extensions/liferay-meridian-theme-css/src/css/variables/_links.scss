@@ -1,0 +1,12 @@
+$component-action: (
+	color: $gray-600,
+	hover: (
+		background-color: $gray-100,
+	),
+	focus: (
+		background-color: $gray-100,
+	),
+	active: (
+		background-color: $gray-200,
+	),
+);

@@ -1,0 +1,90 @@
+// .label
+
+$label-border-radius: var(--label-border-radius);
+$label-border-width: 0.0625rem !default;
+$label-font-size: $font-size-xs;
+$label-font-weight: $font-weight-normal;
+$label-line-height: $line-height-base;
+$label-padding-x: 0.5rem;
+$label-padding-y: 0.125rem;
+$label-text-transform: c-unset;
+
+// .label-item .close
+
+$label-close: (
+	margin: math-sign($label-padding-y + $label-border-width) math-sign($label-padding-x),
+);
+
+// .label-item-after, .label-item-before
+
+$label-item-spacer-x: 0.5rem;
+
+// .label-lg
+
+$label-lg: (
+	font-size: var(--label-font-size-lg),
+	padding-bottom: 0.1875rem,
+	padding-left: 0.5rem,
+	padding-right: 0.5rem,
+	padding-top: 0.1875rem,
+	text-transform: c-unset,
+);
+
+// .label-primary
+
+$label-primary-border-color: $primary;
+
+// .label-secondary
+
+$label-secondary-color: $gray-700;
+$label-secondary-border-color: $gray-300;
+
+// .label-info
+
+$label-info-border-color: $info;
+
+// .label-success
+
+$label-success-border-color: $success;
+
+// .label-warning
+
+$label-warning-border-color: $warning;
+
+// .label-danger
+
+$label-danger-border-color: $danger;
+
+// .label-inverse-secondary
+
+$label-inverse-secondary: (
+	background-color: $gray-700,
+	border-color: $gray-700,
+);
+
+$label-palette: (
+	'.label-translucent.label-primary': (
+		background-color: $primary-l3,
+		border-color: $primary-l3,
+	),
+	'.label-translucent.label-secondary': (
+		background-color: $gray-100,
+		border-color: $gray-100,
+	),
+	'.label-translucent.label-info': (
+		background-color: $info-l2,
+		border-color: $info-l2,
+	),
+	'.label-translucent.label-success': (
+		background-color: $success-l2,
+		border-color: $success-l2,
+	),
+	'.label-translucent.label-warning': (
+		background-color: $warning-l2,
+		border-color: $warning-l2,
+	),
+	'.label-translucent.label-danger': (
+		background-color: $danger-l2,
+		border-color: $danger-l2,
+	),
+);

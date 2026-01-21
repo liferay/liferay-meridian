@@ -1,0 +1,22 @@
+// .modal-backdrop
+
+$modal-backdrop-bg: $gray-700;
+
+// .modal-content
+
+$modal-content-border-radius: var(--modal-content-border-radius);
+$modal-content-border-width: 0;
+$modal-content-box-shadow-xs: var(--modal-content-box-shadow);
+$modal-content-box-shadow-sm-up: $modal-content-box-shadow-xs;
+
+// .modal-header
+
+$modal-header-height: 3.5rem;
+
+// .modal-title
+
+$modal-title-font-size: 1.125rem;
+
+// .modal-title + .close
+
+$modal-close-spacer-x: 0;

@@ -1,0 +1,7 @@
+@function set-alpha($color, $alpha) {
+	@if (is-css-var($color)) {
+		@return unquote("rgb(from #{$color} r g b / #{$alpha})");
+	}
+
+	@return rgba($color, $alpha);
+}

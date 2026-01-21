@@ -1,0 +1,60 @@
+$custom-control-input-size: 1.5rem;
+
+// Custom Control Indicator
+
+$custom-control-indicator-border-width: $border-width;
+$custom-control-indicator-size: 1.125rem;
+
+$custom-control-indicator-disabled-bg: c-unset;
+$custom-control-indicator-disabled-border-color: c-unset;
+
+// Custom Control Indicator Checked
+
+$custom-control-indicator-checked-disabled-bg: c-unset;
+$custom-control-indicator-checked-disabled-border-color: c-unset;
+
+$custom-control-label-disabled-color: c-unset;
+
+$custom-control-label-disabled: (
+	opacity: $component-disabled-opacity,
+);
+
+$custom-radio-indicator-disabled-border-color: c-unset;
+$custom-radio-indicator-checked-disabled-border-color: c-unset;
+
+// .custom-control-label
+
+$custom-control-label-position: ($custom-control-input-size - $custom-control-indicator-size) / 2;
+
+$custom-control-label: (
+	before: (
+		clip-path: circle(1rem),
+		top: $custom-control-label-position,
+	),
+	after: (
+		left: math-sign($custom-control-label-position),
+	),
+);
+
+// .custom-control-input
+
+$custom-control-input: (
+	left: math-sign($custom-control-label-position),
+	hover: (
+		custom-control-label: (
+			before: (
+				box-shadow: 0 0 0 0.5rem set-alpha($primary-l2, 40%),
+			),
+		),
+	),
+);
+
+// .custom-checkbox
+
+$custom-checkbox-indicator-border-radius: 0.125rem;
+$custom-checkbox-indicator-icon-checked-bg-size: $custom-control-indicator-size;
+$custom-checkbox-indicator-icon-indeterminate-bg-size: $custom-control-indicator-size;
+
+// .custom-radio
+
+$custom-radio-indicator-icon-checked-bg-size: 0.5rem;

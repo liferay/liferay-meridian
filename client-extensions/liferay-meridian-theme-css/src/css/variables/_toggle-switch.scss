@@ -1,0 +1,26 @@
+// .toggle-switch
+
+$toggle-switch-font-weight: $font-weight-normal;
+
+// .toggle-switch-check~.toggle-switch-bar::before
+
+$toggle-switch-bar-bg: $gray-400;
+$toggle-switch-bar-icon-color: $gray-600;
+$toggle-switch-bar-padding: 3px;
+$toggle-switch-bar-padding-mobile: $toggle-switch-bar-padding;
+
+// .toggle-switch-check~.toggle-switch-bar::after
+
+$toggle-switch-button-icon-color: $gray-600;
+$toggle-switch-button-width: 18px;
+$toggle-switch-button-width-mobile: $toggle-switch-button-width;
+
+// .toggle-switch-sm
+
+$toggle-switch-sizes: (
+	toggle-switch-sm: (
+		toggle-switch-label: (
+			font-size: $font-size-sm,
+		),
+	),
+);

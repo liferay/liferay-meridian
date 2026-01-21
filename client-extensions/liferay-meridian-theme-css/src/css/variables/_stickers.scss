@@ -1,0 +1,42 @@
+// .sticker
+
+$sticker-border-radius: var(--sticker-border-radius);
+$sticker-font-weight: var(--sticker-font-weight);
+
+// .sticker-xxl
+
+$sticker-xxl: (
+	lexicon-icon: (
+		font-size: 2rem,
+	),
+);
+
+// .sticker-primary
+
+$sticker-primary-bg: var(--sticker-primary-background-color);
+$sticker-primary-color: var(--sticker-primary-color);
+
+// .sticker-secondary
+
+$sticker-secondary-bg: var(--sticker-secondary-background-color);
+$sticker-secondary-color: var(--sticker-secondary-color);
+
+// .sticker-info
+
+$sticker-info-bg: var(--sticker-info-background-color);
+$sticker-info-color: var(--sticker-info-color);
+
+// .sticker-success
+
+$sticker-success-bg: var(--sticker-success-background-color);
+$sticker-success-color: var(--sticker-success-color);
+
+// .sticker-warning
+
+$sticker-warning-bg: var(--sticker-warning-background-color);
+$sticker-warning-color: var(--sticker-warning-color);
+
+// .sticker-danger
+
+$sticker-danger-bg: var(--sticker-danger-background-color);
+$sticker-danger-color: var(--sticker-danger-color);

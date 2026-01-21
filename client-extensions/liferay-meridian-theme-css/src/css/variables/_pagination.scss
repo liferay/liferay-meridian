@@ -1,0 +1,71 @@
+// .pagination
+
+$pagination-bg: var(--pagination-background-color);
+$pagination-color: var(--pagination-color);
+$pagination-font-size: var(--pagination-font-size);
+
+$pagination-padding-y: var(--pagination-padding-y);
+$pagination-padding-x: var(--pagination-padding-x);
+
+$pagination-hover-bg: var(--pagination-hover-background-color);
+$pagination-hover-color: var(--pagination-hover-color);
+
+$pagination-active-bg: var(--pagination-active-background-color);
+$pagination-active-color: var(--pagination-active-color);
+
+$pagination-disabled-color: $pagination-color;
+$pagination-disabled-opacity: $component-disabled-opacity;
+
+// .page-item
+
+$pagination-item-height: 2rem !default;
+$pagination-item-margin-x: 0.125rem;
+
+// .page-link
+
+$pagination-link-border-radius: var(--pagination-link-border-radius);
+
+$pagination-link-hover: (
+	font-weight: c-unset,
+	letter-spacing: c-unset,
+	before: (
+		background-color: var(--pagination-hover-stroke-color),
+		height: 0.125rem,
+	),
+);
+
+$pagination-link-active: (
+	font-weight: c-unset,
+	letter-spacing: c-unset,
+);
+
+$pagination-link: (
+	font-weight: $font-weight-semi-bold,
+	letter-spacing: c-unset,
+	min-width: $pagination-item-height,
+	before: (
+		border-radius: 0 0 $pagination-link-border-radius $pagination-link-border-radius,
+	),
+	active-class: (
+		font-weight: c-unset,
+		letter-spacing: c-unset,
+		before: (
+			background-color: var(--pagination-active-stroke-color),
+		),
+	),
+	show: (
+		hover: (
+			before: (
+				background-color: var(--pagination-hover-stroke-color),
+				height: 0.125rem,
+			),
+		),
+	),
+);
+
+// .pagination-items-per-page > a, .pagination-items-per-page > button
+
+$pagination-items-per-page-link: (
+	font-weight: $font-weight-semi-bold,
+	letter-spacing: c-unset,
+);

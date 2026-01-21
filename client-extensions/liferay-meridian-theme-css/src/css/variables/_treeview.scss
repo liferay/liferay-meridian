@@ -1,0 +1,118 @@
+// .treeview
+
+$treeview: (
+	treeview-link: (
+		background-color: transparent,
+		cursor: pointer,
+		display: block,
+		border-color: transparent,
+		border-style: solid,
+		border-width: 1px,
+		margin-bottom: 4px,
+		margin-top: 4px,
+		min-width: 100%,
+		padding: 1.5px 0,
+		position: relative,
+		text-align: left,
+		user-select: none,
+		treeview-dropping-middle: (
+			background-color: $primary-l3,
+			border-color: $primary-l0,
+		),
+		hover: (
+			text-decoration: none,
+		),
+		focus: (
+			box-shadow: $component-focus-inset-box-shadow,
+			outline: 0,
+		),
+		disabled: (
+			cursor: $disabled-cursor,
+		),
+	),
+);
+
+// .treeview-light
+
+$treeview-light: (
+	component-expander: (
+		color: $gray-400,
+		disabled: (
+			color: $gray-400,
+			opacity: $component-disabled-opacity,
+		),
+	),
+	treeview-link: (
+		color: $text-secondary,
+		treeview-no-hover: (
+			hover: (
+				color: $body-color,
+			),
+		),
+		hover: (
+			background-color: $gray-100,
+			box-shadow: c-unset,
+			color: $body-color,
+		),
+		active: (
+			background-color: $gray-200,
+			box-shadow: c-unset,
+			color: $body-color,
+		),
+		active-class: (
+			background-color: $gray-200,
+			box-shadow: c-unset,
+			color: $body-color,
+		),
+		disabled: (
+			color: set-alpha($text-secondary, $component-disabled-opacity),
+		),
+	),
+	component-icon: (
+		color: $text-secondary,
+	),
+);
+
+// .treeview-dark
+
+$treeview-dark: (
+	component-expander: (
+		color: $gray-400,
+		disabled: (
+			color: $gray-400,
+			opacity: $component-disabled-opacity,
+		),
+	),
+	treeview-link: (
+		color: $gray-400,
+		treeview-no-hover: (
+			hover: (
+				color: $white,
+			),
+		),
+		hover: (
+			background-color: set-alpha($white, 4%),
+			box-shadow: c-unset,
+			color: $white,
+		),
+		active: (
+			background-color: set-alpha($white, 6%),
+			box-shadow: c-unset,
+			color: $white,
+		),
+		active-class: (
+			background-color: set-alpha($white, 6%),
+			box-shadow: c-unset,
+			color: $white,
+		),
+		disabled: (
+			color: set-alpha($gray-400, $component-disabled-opacity),
+		),
+	),
+	component-action: (
+		color: $gray-400,
+		disabled: (
+			color: $gray-400,
+		),
+	),
+);

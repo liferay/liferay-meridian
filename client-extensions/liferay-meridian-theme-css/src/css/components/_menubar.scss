@@ -1,0 +1,39 @@
+.menubar-vertical-expand-md {
+	&.menubar-decorated {
+		@include media-breakpoint-up(md) {
+			.nav-link {
+				@include clay-link($menubar-vertical-decorated-md-nav-link);
+			}
+		}
+	}
+}
+
+.menubar-vertical-expand-lg {
+	&.menubar-decorated {
+		@include media-breakpoint-up(lg) {
+			.nav-link {
+				@include clay-link($menubar-vertical-decorated-lg-nav-link);
+			}
+		}
+	}
+}
+
+@each $color, $value in $menubar-palette {
+	@if not clay-is-map-unset($value) {
+		$selector: if(
+			starts-with($color, '.') or
+				starts-with($color, '#') or
+				starts-with($color, '%'),
+			$color,
+			if(
+				starts-with($color, 'menubar'),
+				str-insert($color, '.', 1),
+				str-insert($color, '.menubar-', 1)
+			)
+		);
+
+		#{$selector} {
+			@include clay-menubar-vertical-variant($value);
+		}
+	}
+}
