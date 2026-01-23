@@ -1,0 +1,54 @@
+name: 🐛 Bug Report
+description: Something isn’t working quite right
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        👋 Thanks for taking the time to report a bug!
+        The more details you give, the faster we can squash it 🪲
+
+  - type: input
+    id: environment
+    attributes:
+      label: Your Setup
+      description: Where did this bug show up?
+      placeholder: macOS 14 • Chrome 121
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Help us summon the bug on our end
+      placeholder: |
+        1. Go to...
+        2. Click...
+        3. Everything breaks 💥
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What You Expected
+      placeholder: I expected it to save without yelling at me
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: What Actually Happened
+      placeholder: Error message / crash / spooky behavior
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs, Screenshots, or Error Messages
+      description: Paste anything helpful here
+      render: shell

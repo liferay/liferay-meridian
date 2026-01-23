@@ -1,0 +1,42 @@
+name: ✨ Feature Request
+description: Got an idea? We wanna hear it
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        🚀 Big ideas welcome!
+        Tell us what would make this project even better.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What’s the Problem?
+      placeholder: I’m frustrated when...
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Your Brilliant Idea
+      placeholder: It would be amazing if I could...
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or Workarounds
+      placeholder: I tried doing X, but it’s kinda clunky
+
+  - type: checkboxes
+    id: impact
+    attributes:
+      label: Impact
+      options:
+        - label: Breaking change
+        - label: Performance improvement
+        - label: Developer experience
+        - label: User-facing feature

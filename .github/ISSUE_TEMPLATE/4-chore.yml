@@ -1,0 +1,27 @@
+name: 🔧 Chore / Maintenance
+description: Cleanup, refactors, and behind-the-scenes work
+title: "[Chore]: "
+labels: ["chore"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        🧹 Not glamorous, but very necessary.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What Needs Doing?
+      placeholder: Update dependencies, refactor X, clean up Y
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - label: Refactor
+        - label: Dependency updates
+        - label: CI/CD or tooling
+        - label: Build or config changes
