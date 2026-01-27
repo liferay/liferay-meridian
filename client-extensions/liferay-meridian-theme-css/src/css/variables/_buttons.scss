@@ -147,6 +147,146 @@ $btn-secondary: (
 
 $btn-outline-secondary: $btn-secondary;
 
+// .btn-info
+
+$btn-info: (
+	color: $white,
+	hover: (
+		color: c-unset,
+	),
+	focus: (
+		color: c-unset,
+	),
+	active: (
+		color: c-unset,
+	),
+	disabled: (
+		color: c-unset,
+	),
+);
+
+// .btn-outline-info
+
+$btn-outline-info: (
+	hover: (
+		color: $white,
+	),
+	focus: (
+		color: $white,
+	),
+	active: (
+		color: $white,
+	),
+	disabled: (
+		color: $info,
+	),
+);
+
+// .btn-success
+
+$btn-success: (
+	color: $white,
+	hover: (
+		color: c-unset,
+	),
+	focus: (
+		color: c-unset,
+	),
+	active: (
+		color: c-unset,
+	),
+	disabled: (
+		color: c-unset,
+	),
+);
+
+// .btn-outline-success
+
+$btn-outline-success: (
+	hover: (
+		color: $white,
+	),
+	focus: (
+		color: $white,
+	),
+	active: (
+		color: $white,
+	),
+	disabled: (
+		color: $success,
+	),
+);
+
+// .btn-warning
+
+$btn-warning: (
+	color: $white,
+	hover: (
+		color: c-unset,
+	),
+	focus: (
+		color: c-unset,
+	),
+	active: (
+		color: c-unset,
+	),
+	disabled: (
+		color: c-unset,
+	),
+);
+
+// .btn-outline-warning
+
+$btn-outline-warning: (
+	hover: (
+		color: $white,
+	),
+	focus: (
+		color: $white,
+	),
+	active: (
+		color: $white,
+	),
+	disabled: (
+		color: $warning,
+	),
+);
+
+// .btn-danger
+
+$btn-danger: (
+	color: $white,
+	hover: (
+		color: c-unset,
+	),
+	focus: (
+		color: c-unset,
+	),
+	active: (
+		color: c-unset,
+	),
+	disabled: (
+		color: c-unset,
+	),
+);
+
+// .btn-outline-danger
+
+$btn-outline-danger: (
+	hover: (
+		color: $white,
+	),
+	focus: (
+		color: $white,
+	),
+	active: (
+		color: $white,
+	),
+	disabled: (
+		color: $danger,
+	),
+);
+
 // .btn-outline-borderless
 
 $btn-outline-borderless: (
