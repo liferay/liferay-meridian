@@ -1,0 +1,13 @@
+{
+	"description": "Liferay Meridian Theme Spritemap",
+	"devDependencies": {
+		"@clayui/css": "*",
+		"glob": "^13.0.0"
+	},
+	"name": "@liferay/liferay-meridian-theme-spritemap",
+	"private": true,
+	"scripts": {
+		"build": "node ./buildSpritemap.js"
+	},
+	"version": "1.0.0"
+}
