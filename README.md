@@ -64,6 +64,67 @@ Here are some instructions to prepare your environment to start your local Lifer
 
 Now, a clean Liferay environment should have started.
 
-1. When finished, access your Liferay DXP instance by going to `localhost:8080` in your browser.
+When finished, access your Liferay DXP instance by going to `localhost:8080` in your browser.
 
 And voilà!
+
+## Build & Deploy
+
+### 1. Theme CSS Client Extension
+
+1. From the workspace root:
+
+    ```
+    blade gw deploy
+    ```
+
+   Or deploy only the extension:
+   
+   ```
+   cd client-extensions/liferay-meridian-theme-css
+   blade gw deploy
+    ```
+1. Confirm the deployment in your Liferay instance's console:
+
+    ```
+    STARTED liferaymeridianthemecss_7.4.13
+    ```
+1. Using Theme CSS Client Extension
+   1. Log in to Liferay.
+   1. Open <b>Site Menu</b>, expand <b>Site Builder</b>, and click <b>Pages</b>.
+   1. Click <b>Options</b> → <b>Configuration</b>.
+   1. In the <b>Theme CSS Client Extension</b> section, click Add.
+   1. Select the deployed theme css, <i>Liferay Meridian Theme CSS</i>.
+
+> [!NOTE]
+> Click [here](https://learn.liferay.com/w/dxp/development/customizing-liferays-look-and-feel/using-a-theme-css-client-extension) to learn more about using a Theme CSS Client Extension.
+
+### 2. Theme Spritemap Client Extension
+
+1. From the workspace root:
+
+    ```
+    blade gw deploy
+    ```
+
+   Or deploy only the extension:
+   
+   ```
+   cd client-extensions/liferay-meridian-theme-spritemap
+   blade gw deploy
+    ```
+1. Confirm the deployment in your Liferay instance's console:
+
+    ```
+    STARTED liferaymeridianthemespritemap_7.4.13
+    ```
+1. Using Theme Spritemap Client Extension
+   1. Log in to Liferay.
+   1. Open <b>Site Menu</b>, expand <b>Site Builder</b>, and click <b>Pages</b>.
+   1. Click <b>Options</b> → <b>Configuration</b>.
+   1. In the <b>Theme Sprite Map Client Extension</b> section, click Add.
+   1. Select the deployed spritemap, <i>Liferay Meridian Theme Spritemap</i>.
+
+> [!NOTE]
+> Click [here](https://learn.liferay.com/w/dxp/development/customizing-liferays-look-and-feel/using-a-theme-spritemap-client-extension) to learn more about using a Theme CSS Client Extension.
+
