@@ -1,12 +1,17 @@
-// .menubar-transparent.menubar-vertical-expand-md
+// .menubar-primary
 
-$menubar-vertical-transparent-md: (
+$menubar-primary: (
 	nav-link: (
 		border-radius: $border-radius,
 		color: $text-secondary,
-		font-weight: c-unset,
 		letter-spacing: c-unset,
-		line-height: 1.3,
+		line-height: c-unset,
+		margin-bottom: 0.25rem,
+		padding-bottom: 0.75rem,
+		padding-top: 0.75rem,
+		before: (
+			border-radius: $border-radius 0 0 $border-radius,
+		),
 		hover: (
 			background-color: $gray-100,
 			color: $body-color,
@@ -15,6 +20,12 @@ $menubar-vertical-transparent-md: (
 			before: (
 				background-color: $gray-600,
 				width: 0.25rem,
+			),
+		),
+		focus: (
+			enabled: false,
+			after: (
+				enabled: false,
 			),
 		),
 		active-class: (
@@ -26,10 +37,16 @@ $menubar-vertical-transparent-md: (
 				background-color: $primary,
 				width: 0.25rem,
 			),
+			focus: (
+				enabled: false,
+				before: (
+					enabled: false,
+				),
+			),
 		),
 		disabled: (
 			color: set-alpha($text-secondary, $component-disabled-opacity),
-			font-weight: c-unset,
+			font-weight: $font-weight-normal,
 			letter-spacing: c-unset,
 		),
 		show: (
@@ -42,6 +59,7 @@ $menubar-vertical-transparent-md: (
 			),
 		),
 		collapse-icon: (
+			enabled: false,
 			collapse-icon-closed: (
 				font-size: 1rem,
 				top: 50%,
@@ -53,16 +71,51 @@ $menubar-vertical-transparent-md: (
 				transform: translateY(-50%),
 			),
 		),
+		lexicon-icon: (
+			font-size: 1rem,
+		),
 	),
+);
+
+// .menubar-vertical-expand-md
+
+$menubar-vertical-expand-md: (
+	media-breakpoint-up: (
+		xs: (
+			nav-link: (
+				padding-bottom: 0.75rem,
+				padding-top: 0.75rem,
+			),
+		),
+	),
+);
+
+// .menubar-transparent.menubar-vertical-expand-md
+
+$menubar-vertical-transparent-md: (
+	nav-link: map-get($menubar-primary, nav-link),
 	media-breakpoint-down: (
 		sm: (
 			nav-link: (
 				hover: (
 					background-color: $gray-100,
 				),
+				active-class: (
+					background-color: $primary-l3,
+				),
 			),
-			active-class: (
-				background-color: $primary-l3,
+		),
+	),
+);
+
+// .menubar-vertical-expand-lg
+
+$menubar-vertical-expand-lg: (
+	media-breakpoint-up: (
+		xs: (
+			nav-link: (
+				padding-bottom: 0.75rem,
+				padding-top: 0.75rem,
 			),
 		),
 	),
@@ -71,54 +124,16 @@ $menubar-vertical-transparent-md: (
 // .menubar-transparent.menubar-vertical-expand-lg
 
 $menubar-vertical-transparent-lg: (
-	nav-link: (
-		color: $text-secondary,
-		font-weight: c-unset,
-		letter-spacing: c-unset,
-		hover: (
-			background-color: $gray-100,
-			color: $body-color,
-			font-weight: $font-weight-semi-bold,
-			letter-spacing: c-unset,
-			before: (
-				background-color: $gray-600,
-				width: 0.25rem,
-			),
-		),
-		active-class: (
-			background-color: $primary-l3,
-			color: $body-color,
-			font-weight: $font-weight-semi-bold,
-			letter-spacing: c-unset,
-			before: (
-				background-color: $primary,
-				width: 0.25rem,
-			),
-		),
-		disabled: (
-			color: set-alpha($text-secondary, $component-disabled-opacity),
-			font-weight: c-unset,
-			letter-spacing: c-unset,
-		),
-		show: (
-			font-weight: $font-weight-semi-bold,
-			hover: (
-				before: (
-					background-color: $gray-600,
-					width: 0.25rem,
-				),
-			),
-		),
-	),
+	nav-link: map-get($menubar-primary, nav-link),
 	media-breakpoint-down: (
 		md: (
 			nav-link: (
 				hover: (
 					background-color: $gray-100,
 				),
-			),
-			active-class: (
-				background-color: $primary-l3,
+				active-class: (
+					background-color: $primary-l3,
+				),
 			),
 		),
 	),
@@ -142,7 +157,7 @@ $menubar-vertical-decorated-md-nav-item-nav: (
 $menubar-vertical-decorated-md-nav-link: (
 	border-radius: $border-radius,
 	color: $text-secondary,
-	line-height: 1.3,
+	line-height: c-unset,
 	padding-left: $nav-link-padding-x,
 	hover: (
 		color: $body-color,
@@ -168,6 +183,42 @@ $menubar-vertical-decorated-md-nav-link-after-active: (
 );
 
 $menubar-palette: (
+	'.clay-dark .menubar-primary, .clay-dark.menubar-primary': (
+		nav-link: (
+			color: $gray-300,
+			hover: (
+				background-color: unquote("rgb(from #{$gray-900} r g b / 40%)"),
+				color: $white,
+				before: (
+					background-color: $gray-400,
+				),
+			),
+			focus: (
+				color: $white,
+			),
+			active: (
+				color: $white,
+			),
+			active-class: (
+				background-color: $primary-d1,
+				color: $white,
+				before: (
+					background-color: $primary-l1,
+				),
+			),
+			disabled: (
+				color: unquote("rgb(from #{$gray-300} r g b / #{$component-disabled-opacity})"),
+			),
+			show: (
+				background-color: c-unset,
+				hover: (
+					before: (
+						background-color: $gray-400,
+					),
+				),
+			),
+		),
+	),
 	'.clay-dark .menubar-vertical-expand-md.menubar-transparent, .clay-dark.menubar-vertical-expand-md.menubar-transparent': (
 		nav-link: (
 			color: $gray-300,
