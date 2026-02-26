@@ -1,0 +1,5 @@
+.input-group-lg {
+	.form-control {
+		@include clay-form-control-variant($input-lg);
+	}
+}
