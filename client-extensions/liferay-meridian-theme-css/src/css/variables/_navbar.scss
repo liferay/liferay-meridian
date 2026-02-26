@@ -1,1 +1,42 @@
 $navbar-underline-active-bg: var(--navigation-bar-link-active-stroke-color);
+
+$navbar-underline: (
+	media-breakpoint-up: (
+		lg: (
+			navbar-expand-lg: (
+				navbar-nav: (
+					nav-link: (
+						active-class: (
+							after: (
+								background-color: $navbar-underline-active-bg,
+								content: '',
+								display: block,
+								height: 0.125rem,
+								left: 0,
+								position: absolute,
+								right: 0,
+								width: auto,
+							),
+						),
+					),
+				),
+			),
+		),
+	),
+);
+
+// .navbar-nav .nav-link
+
+$navbar-nav-link-padding-x: c-unset;
+
+// .navbar-light
+
+$navbar-light-color: $text-secondary;
+$navbar-light-hover-color: $body-color;
+$navbar-light-active-color: $body-color;
+
+// .navbar-dark
+
+$navbar-dark-color: $gray-200;
+$navbar-dark-hover-color: $white;
+$navbar-dark-active-color: $white;
