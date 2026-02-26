@@ -136,3 +136,7 @@ $text-theme-colors: (
 		color: $black !important,
 	),
 );
+
+// Overflow
+
+$overflows: auto, hidden, visible, scroll;
