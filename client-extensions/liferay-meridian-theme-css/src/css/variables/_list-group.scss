@@ -24,6 +24,13 @@ $list-group-header-title: (
 
 // .list-group-title
 
+$list-group-title-link: (
+	color: inherit,
+	hover: (
+		color: inherit,
+	),
+);
+
 $list-group-title: (
 	color: $body-color,
 	font-size: $font-size-base,
@@ -38,6 +45,9 @@ $list-group-title: (
 
 $list-group-subtitle-link: (
 	color: inherit,
+	hover: (
+		color: inherit,
+	),
 );
 
 $list-group-subtitle: (
