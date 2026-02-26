@@ -11,6 +11,11 @@ $nav-link-padding-y: var(--nav-link-padding-y);
 
 $nav-item-monospaced-size: 2.5rem;
 
+$nav-link-monospaced: (
+	width: $nav-item-monospaced-size,
+	min-width: c-unset,
+);
+
 // .nav-tabs
 
 $nav-tabs-border-color: var(--nav-tabs-border-color);
@@ -99,6 +104,23 @@ $nav-pills-dark: (
 		disabled: (
 			color: $gray-200,
 		),
+	),
+);
+
+// .nav-unstyled
+
+$nav-unstyled: (
+	column-gap: 1.5rem,
+	flex-wrap: wrap,
+	row-gap: 0.75rem,
+	nav-link: (
+		line-height: c-unset,
+		padding-left: 0,
+		padding-right: 0,
+	),
+	nav-btn: (
+		padding-left: 0,
+		padding-right: 0,
 	),
 );
 
