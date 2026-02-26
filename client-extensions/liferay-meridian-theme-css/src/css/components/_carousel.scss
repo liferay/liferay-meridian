@@ -1,0 +1,191 @@
+.carousel {
+	anchor-name: --carousel;
+	container-type: inline-size;
+	overflow-x: auto;
+	overscroll-behavior-x: contain;
+	scroll-snap-type: x mandatory;
+	scrollbar-width: none;
+
+	@media (prefers-reduced-motion: no-preference) {
+		scroll-behavior: smooth;
+	}
+
+	&--scroll-buttons {
+		&::scroll-button(*) {
+			aspect-ratio: 1;
+			background-color: $white;
+			border: 0.0625rem solid $gray-300;
+			border-radius: $rounded-circle-border-radius;
+			cursor: pointer;
+			display: flex;
+			font-family: inherit;
+			font-size: inherit;
+			inline-size: 3rem;
+			line-height: 0;
+			margin: 1rem;
+			padding: 0;
+			place-content: center;
+			place-items: center;
+			position: absolute;
+			position-anchor: --carousel;
+			position-visibility: always;
+			transition: transform .3s, opacity .5s, outline-offset .25s;
+			transition-timing-function: cubic-bezier(.25, 0, .3, 1);
+
+			&:not(:disabled):is(:hover, :focus-visible) {
+				transform: scale(1.1);
+			}
+
+			&:not(:active):focus-visible {
+				outline: 0.125rem solid $primary;
+				outline-offset: 0.125rem;
+			}
+
+			&:disabled {
+				cursor: not-allowed;
+				opacity: 25%;
+			}
+		}
+
+		&::scroll-button(left) {
+			content: '\2190' / 'Previous';
+			position-area: center span-inline-end;
+
+			&:not(:disabled):active {
+				transform: translate(-0.25rem) scale(.95);
+			}
+		}
+
+		&::scroll-button(right) {
+			content: '\2192' / 'Next';
+			position-area: center span-inline-start;
+
+			&:not(:disabled):active {
+				transform: translate(0.25rem) scale(.95);
+			}
+		}
+
+		&-outer {
+			&::scroll-button(left) {
+				position-area: inline-start center;
+			}
+
+			&::scroll-button(right) {
+				position-area: inline-end center;;
+			}
+		}
+	}
+
+	&--scroll-markers {
+		margin-bottom: 3rem;
+		scroll-marker-group: after;
+
+		&::scroll-marker-group {
+			align-items: center;
+			display: grid;
+			gap: 1rem;
+			grid-auto-columns: 1rem;
+			grid-auto-flow: column;
+			justify-content: center;
+			margin-block-start: 1rem;
+			position: absolute;
+			position-anchor: --carousel;
+			position-area: block-end;
+			position-visibility: always;
+		}
+	}
+
+	&--paged {
+		columns: 1;
+		container-type: size scroll-state;
+		text-align: center;
+
+		&::column {
+			container-type: scroll-state;
+			scroll-snap-align: center;
+
+			&::scroll-marker {
+				aspect-ratio: 1;
+				border: 0.0625rem solid $gray-300;
+				border-radius: $rounded-circle-border-radius;
+				cursor: pointer;
+				content: " ";
+				text-decoration: none;
+				-webkit-tap-highlight-color: transparent;
+				transition: transform .3s cubic-bezier(.25, 0, .3, 1);
+
+				&:target-current {
+					background-color: $primary;
+					border-color: $primary;
+				}
+
+				&:not(:active) {
+					&:hover {
+						transform: scale(1.25);
+					}
+
+					&:focus {
+						outline: 0.125rem solid $primary;
+						outline-offset: 0.125rem;
+					}
+				}
+			}
+		}
+	}
+}
+
+.carousel__slide {
+	scroll-snap-align: center;
+
+	:where(.carousel--scroll-markers:not(.carousel--paged)) & {
+
+		&::scroll-marker {
+			aspect-ratio: 1;
+			border: 0.0625rem solid $gray-300;
+			border-radius: $rounded-circle-border-radius;
+			cursor: pointer;
+			content: "" / attr(data-label);
+			text-decoration: none;
+			-webkit-tap-highlight-color: transparent;
+			transition: transform .3s cubic-bezier(.25, 0, .3, 1);
+
+			&:target-current {
+				background-color: $primary;
+				border-color: $primary;
+			}
+
+			&:not(:active) {
+				&:hover {
+					transform: scale(1.25);
+				}
+
+				&:focus {
+					outline: 0.125rem solid $primary;
+					outline-offset: 0.125rem;
+				}
+			}
+		}
+	}
+
+	:where(.carousel--inert) & {
+		container-type: scroll-state;
+
+		> * {
+			@container not scroll-state(snapped) {
+				interactivity: inert;
+			}
+		}
+	}
+
+	:where(.carousel--paged) & {
+		aspect-ratio: 3/4;
+		block-size: 100%;
+		display: inline-grid;
+		scroll-snap-align: none;
+		text-align: left;
+	}
+
+	:where(.carousel--forcestop) & {
+		scroll-snap-stop: always;
+	}
+}
