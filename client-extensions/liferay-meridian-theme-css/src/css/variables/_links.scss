@@ -10,3 +10,8 @@ $component-action: (
 		background-color: $gray-200,
 	),
 );
+
+$component-action-sm: (
+	height: $btn-monospaced-size-xs,
+	width: $btn-monospaced-size-xs,
+);
