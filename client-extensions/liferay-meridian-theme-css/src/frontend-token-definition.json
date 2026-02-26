@@ -1354,7 +1354,7 @@
 				{
 					"frontendTokens": [
 						{
-							"defaultValue": "var(--font-weight-bold)",
+							"defaultValue": "var(--font-weight-semi-bold)",
 							"label": "font-weight",
 							"mappings": [
 								{
@@ -1366,7 +1366,7 @@
 							"type": "String"
 						},
 						{
-							"defaultValue": "1.5",
+							"defaultValue": "1.3",
 							"editorType": "Length",
 							"label": "line-height",
 							"mappings": [
