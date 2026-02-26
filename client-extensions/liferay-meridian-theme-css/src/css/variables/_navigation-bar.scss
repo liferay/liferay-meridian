@@ -5,9 +5,31 @@ $navigation-bar-size: (
 
 $navigation-bar-base: (
 	font-size: var(--navigation-bar-font-size),
-	container-fluid: (
-		padding-left: 0,
-		padding-right: 0,
+	min-height: 3rem,
+	dropdown-menu: (
+		border-top-left-radius: 0,
+		border-top-right-radius: 0,
+		margin-top: 0.0625rem,
+		dropdown-item: (
+			color: var(--navigation-bar-link-color),
+			font-size: var(--navigation-bar-font-size),
+			font-weight: $font-weight-semi-bold,
+			padding-bottom: $dropdown-item-padding-x,
+			padding-top: $dropdown-item-padding-x,
+			hover: (
+				color: var(--navigation-bar-link-hover-color),
+			),
+			focus: (
+				color: var(--navigation-bar-link-hover-color),
+			),
+			active: (
+				color: var(--navigation-bar-link-active-color),
+			),
+			disabled: (
+				color: var(--navigation-bar-link-color),
+				opacity: $component-disabled-opacity,
+			),
+		),
 	),
 	navbar-nav: (
 		nav-link: (
@@ -31,6 +53,15 @@ $navigation-bar-base: (
 	media-breakpoint-up: (
 		md: (
 			navbar-expand-md: (
+				navbar-underline: (
+					navbar-nav: (
+						column-gap: 0.75rem,
+					),
+				),
+			),
+		),
+		lg: (
+			navbar-expand-lg: (
 				navbar-underline: (
 					navbar-nav: (
 						column-gap: 0.75rem,
