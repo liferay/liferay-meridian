@@ -1,0 +1,19 @@
+// Overflow
+
+@each $value in $overflows {
+	.overflow-x-#{$value} {
+		overflow-x: $value !important;
+	}
+	
+	.overflow-y-#{$value} {
+		overflow-y: $value !important;
+	}
+}
+
+// Pointer Events
+
+@each $value in (auto, none) {
+	.pe-#{$value} {
+		pointer-events: $value !important;
+	}
+}
