@@ -5,12 +5,8 @@ $badge-border-style: c-unset;
 $badge-border-width: c-unset;
 $badge-font-size: $font-size-xs;
 $badge-font-weight: $font-weight-semi-bold;
-$badge-padding-x: 0.25rem;
+$badge-padding-x: 0.353rem;
 $badge-padding-y: 0.1875rem;
-
-$badge: (
-	min-width: 1.25rem,
-);
 
 $badge-palette: (
 	'.badge-translucent.badge-primary': (
