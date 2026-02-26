@@ -1,0 +1,102 @@
+// .file-icon
+
+$file-icon-size: 2.5rem;
+$file-icon-symbol: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 40" fill="#adb5bd"><path d="M0 36V4a4 4 0 0 1 4-4h16c.32 0 .627.127.854.354l10.793 10.792c.226.227.353.534.353.854v24a4 4 0 0 1-4 4v-1a3 3 0 0 0 3-3V12a.2.2 0 0 0-.06-.146L20.146 1.06A.2.2 0 0 0 20 1H4a3 3 0 0 0-3 3v32a3 3 0 0 0 3 3v1a4 4 0 0 1-3.995-3.794zm28 3v1H4v-1z"/><path d="M19.5 8V.5h1V8a3.5 3.5 0 0 0 3.5 3.5h7.5v1H24A4.5 4.5 0 0 1 19.5 8"/></svg>';
+
+$file-icon: (
+	align-items: flex-end,
+	background: transparent clay-svg-url($file-icon-symbol) no-repeat top right,
+	container-type: inline-size,
+	display: inline-flex,
+	height: $file-icon-size,
+	width: $file-icon-size,
+	before: (
+		background-color: $gray-700,
+		border-radius: 5cqi,
+		color: $white,
+		content: attr(data-type),
+		font-size: 25cqi,
+		font-weight: $font-weight-bold,
+		line-height: 1.2,
+		margin-bottom: 15cqi,
+		padding: 5cqi 7.5cqi,
+		text-transform: uppercase,
+	),
+);
+
+$file-icon-size-sm: 2rem;
+$file-icon-size-lg: 3rem;
+$file-icon-size-xl: 4rem;
+
+$file-icon-sizes: (
+	sm: (
+		height: $file-icon-size-sm,
+		width: $file-icon-size-sm,
+	),
+	lg: (
+		height: $file-icon-size-lg,
+		width: $file-icon-size-lg,
+	),
+	xl: (
+		height: $file-icon-size-xl,
+		width: $file-icon-size-xl,
+	),
+);
+
+$file-type-colors: (
+	/* audio */
+	m4a: #134fb2,
+	mp3: #43b0e3,
+	ogg: #0e6e6e,
+	wav: #094073,
+
+	/* compressed */
+	7z: #000,
+	zip: #fda321,
+	rar: #fc7508,
+
+	/* data */
+	csv: #1d6f42,
+	json: #846098,
+	xml: #8659c7,
+
+	/* design */
+	ai: #ff9a00,
+	psd: #4fccfe,
+
+	/* images */
+	bmp: #459fa0,
+	jpg: #199172,
+	jpeg: #199172,
+	gif: #0c6cff,
+	png: #19bf71,
+	svg: #d3691d,
+	tif: #b70b43,
+	tiff: #b70b43,
+
+	/* presentation */
+	odp: #fb1803,
+	pps: #bd3718,
+	ppt: #bd3718,
+	pptx: #bd3718,
+
+	/* spreadsheet */
+	ods: #1d6f42,
+	xls: #1d6f42,
+	xlsm: #1d6f42,
+	xlsx: #1d6f42,
+
+	/* text */
+	doc: #1a5cbd,
+	docx: #1a5cbd,
+	pdf: #b80000,
+
+	/* video */
+	avi: #242b8c,
+	mov: #0b61ce,
+	mp4: #0e6fb5,
+	mkv: #0a529d,
+	mpg: #1b67b1,
+	mpeg: #1b67b1,
+	wmv: #0e51b1,
+);

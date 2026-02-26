@@ -1,0 +1,15 @@
+.file-icon {
+	@include clay-map-to-css($file-icon);
+}
+
+@each $type, $color in $file-type-colors {
+	.file-icon[data-type="#{$type}"]::before {
+		background-color: $color;
+	}
+}
+
+@each $size, $value in $file-icon-sizes {
+	.file-icon-#{$size} {
+		@include clay-css($value);
+	}
+}
