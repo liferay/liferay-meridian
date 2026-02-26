@@ -1,22 +1,46 @@
 .search-facet {
-    .panel-body {
+	.panel-body {
 
-        > ul:last-child {
-            margin-bottom: 0;
-        }
+		> ul:last-child {
+			margin-bottom: 0;
+		}
 
-        .panel-body {
-            padding: 0;
-        }
-    }
+		.panel-body {
+			padding: 0;
+		}
+	}
 
-    .facet-value:not(:last-child) {
-        margin-bottom: 1rem;
-    }
+	.facet-value:not(:last-child) {
+		margin-bottom: 1rem;
+	}
 
-    .facet-clear-btn {
-        color: $text-secondary;
-        font-size: $font-size-xs;
-        margin-bottom: 1rem;
-    }
+	.facet-clear-btn {
+		color: $text-secondary;
+		font-size: $font-size-xs;
+		margin-bottom: 1rem;
+	}
+}
+
+#search-results-display-simple-list {
+	border-radius: 0;
+
+	.list-group-item-flex {
+		border-width: 0 0 0.0625rem 0;
+		margin-bottom: 0;
+
+		&:first-child,
+		&:last-child {
+			border-radius: 0;
+		}
+	}
+
+	.taglib-asset-tags-summary,
+	.taglib-asset-categories-summary {
+
+		.label {
+			background-color: $gray-100;
+			border-color: $gray-100;
+			color: $gray-700;
+		}
+	}
 }
