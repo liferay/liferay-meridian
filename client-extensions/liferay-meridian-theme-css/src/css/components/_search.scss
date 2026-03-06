@@ -21,19 +21,7 @@
 	}
 }
 
-#search-results-display-simple-list {
-	border-radius: 0;
-
-	.list-group-item-flex {
-		border-width: 0 0 0.0625rem 0;
-		margin-bottom: 0;
-
-		&:first-child,
-		&:last-child {
-			border-radius: 0;
-		}
-	}
-
+.portlet-search-results {
 	.taglib-asset-tags-summary,
 	.taglib-asset-categories-summary {
 
