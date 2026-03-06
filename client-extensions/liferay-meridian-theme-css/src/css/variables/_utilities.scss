@@ -137,6 +137,14 @@ $text-theme-colors: (
 	),
 );
 
+// Display
+
+$displays: none, inline, inline-block, block, grid, inline-grid, contents, table, table-row, table-cell, flex, inline-flex;
+
+// Object Fit
+
+$object-fit: fill, contain, cover, none, scale-down;
+
 // Overflow
 
 $overflows: auto, hidden, visible, scroll;

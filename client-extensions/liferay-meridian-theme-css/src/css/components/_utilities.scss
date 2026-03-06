@@ -1,0 +1,18 @@
+// Line Clamp
+
+@for $i from 2 through 4 {
+	.line-clamp-#{$i} {
+		overflow: hidden;
+		display: -webkit-box;
+		-webkit-line-clamp: #{$i};
+		-webkit-box-orient: vertical;
+	}
+}
+
+// Object Fit
+
+@each $value in $object-fit {
+	.object-fit-#{$value} {
+		object-fit: $value;
+	}
+}

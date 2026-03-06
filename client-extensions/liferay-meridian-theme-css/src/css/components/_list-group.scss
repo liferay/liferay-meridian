@@ -1,0 +1,7 @@
+.list-group-flush {
+	border-radius: 0;
+
+	&.list-group-notification .list-group-item {
+		border-width: 0 0 $list-group-border-width;
+	}
+}
