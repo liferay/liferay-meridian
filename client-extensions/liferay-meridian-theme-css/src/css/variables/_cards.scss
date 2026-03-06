@@ -10,6 +10,8 @@ $card-hover-box-shadow: var(--card-hover-box-shadow);
 
 $card: (
 	color: $text-secondary,
+	display: flex,
+	flex-direction: column,
 );
 
 $card-inner-border-radius: calc(
@@ -169,15 +171,20 @@ $user-card: (
 		padding-bottom: 6rem,
 	),
 	card-type-asset-icon: (
-		bottom: 0,
-		top: auto,
-		transform: translateX(-50%),
+		height: 5rem,
+		inset: auto,
+		place-self: anchor-center,
+		transform: none,
 		width: 5rem,
 		sticker: (
 			background-color: $primary-l3,
+			border-radius: 50%,
 			box-shadow: none,
 			color: $primary,
+			display: block,
 			font-size: 2rem,
+			padding-bottom: 100%,
+			width: 100%,
 		),
 	),
 );
@@ -196,6 +203,14 @@ $product-card: (
 	card-text: (
 		font-size: map-get($h5, font-size),
 		font-weight: $font-weight-semi-bold,
+	),
+);
+
+// .file-card
+
+$file-card: (
+	card-type-asset-icon: (
+		color: $gray-600,
 	),
 );
 
@@ -288,6 +303,7 @@ $card-flat-interactive: (
 // .card-flush
 
 $card-flush: (
+	background-color: transparent,
 	box-shadow: none,
 	card-body: (
 		padding-left: 0,
@@ -302,7 +318,12 @@ $card-flush: (
 		padding-right: 0,
 	),
 	card-item-fist: (
+		background-color: $card-bg,
 		border-radius: clay-enable-rounded($card-inner-border-radius),
+		outline: 0.0625rem solid $card-border-color,
+	),
+	aspect-ratio: (
+		border: none,
 	),
 );
 
