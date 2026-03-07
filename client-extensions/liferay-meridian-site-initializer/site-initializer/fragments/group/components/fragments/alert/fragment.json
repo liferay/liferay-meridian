@@ -2,6 +2,7 @@
 	"configurationPath": "configuration.json",
 	"cssPath": "index.css",
 	"htmlPath": "index.html",
+	"icon": "exclamation-circle",
 	"jsPath": "index.js",
 	"name": "Alert",
 	"thumbnailPath": "thumbnail.png",
