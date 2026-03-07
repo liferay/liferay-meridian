@@ -1,0 +1,48 @@
+<div class="footer-multi-column-fragment" style="background-color: ${configuration.backgroundColor}; color: ${configuration.color}">
+	<div class="container-fluid-max-xl mx-auto px-4 py-9 px-lg-5">
+		<div class="footer-multi-column-fragment__body navbar navbar-${configuration.theme}">
+			<div class="d-flex flex-column c-gapy-4">
+				<lfr-drop-zone></lfr-drop-zone>
+
+				<nav class="navbar-nav">
+					<ul class="nav nav-unstyled text-4">
+						<li class="nav-item" role="none">
+							<a class="nav-link" href="https://www.facebook.com/" target="_blank">
+								[@clay.icon symbol="social-facebook" /]
+							</a>
+						</li>
+						<li class="nav-item" role="none">
+							<a class="nav-link" href="https://www.instagram.com/" target="_blank">
+								[@clay.icon symbol="social-instagram" /]
+							</a>
+						</li>
+						<li class="nav-item" role="none">
+							<a class="nav-link" href="https://x.com/" target="_blank">
+								[@clay.icon symbol="twitter-x" /]
+							</a>
+						</li>
+						<li class="nav-item" role="none">
+							<a class="nav-link" href="https://www.youtube.com/" target="_blank">
+								[@clay.icon symbol="video" /]
+							</a>
+						</li>
+					</ul>
+				</nav>
+			</div>
+			<div class="footer-multi-column-fragment__nav-grid footer-multi-column-fragment__nav-grid--${configuration.numberOfColumns}">
+				[#list 1..configuration.numberOfColumns as i]
+					<div class="footer-4-column-fragment__nav-col">
+						<div>
+							<h3 class="text-3 mb-4" data-lfr-editable-id="heading-title-${i}" data-lfr-editable-type="text">Heading Example</h3>
+							[@liferay.navigation_menu instance_id="nav${i}_${fragmentEntryLinkNamespace}" /]
+						</div>
+					</div>
+				[/#list]
+			</div>
+		</div>
+
+		<div class="border-top pt-5 mt-8 mt-lg-9">
+			<p class="mb-0 text-sm" data-lfr-editable-id="copyright" data-lfr-editable-type="text">© 2026 Your Company, Inc. All rights reserved.</p>
+		</div>
+	</div>
+</div>

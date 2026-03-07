@@ -1,0 +1,59 @@
+{
+	"fieldSets": [
+		{
+			"fields": [
+				{
+					"dataType": "int",
+					"defaultValue": "4",
+					"description": "min. 2, max. 4",
+					"label": "number-of-columns",
+					"name": "numberOfColumns",
+					"type": "text",
+					"typeOptions": {
+						"validation": {
+							"min": 2,
+							"max": 4,
+							"type": "number"
+						}
+					}
+				}
+			],
+			"label": "Footer Options"
+		},
+		{
+			"configurationRole": "style",
+			"fields": [
+				{
+					"dataType": "string",
+					"defaultValue": "light",
+					"label": "theme",
+					"name": "theme",
+					"type": "select",
+					"typeOptions": {
+						"validValues": [
+							{
+								"value": "light"
+							},
+							{
+								"value": "dark"
+							}
+						]
+					}
+				},
+				{
+					"defaultValue": "#FFFFFF",
+					"label": "background-color",
+					"name": "backgroundColor",
+					"type": "colorPicker"
+				},
+				{
+					"defaultValue": "var(--body-color)",
+					"label": "color",
+					"name": "color",
+					"type": "colorPicker"
+				}
+			],
+			"label": "Footer Options"
+		}
+	]
+}
