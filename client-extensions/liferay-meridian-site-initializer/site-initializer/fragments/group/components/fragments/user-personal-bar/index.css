@@ -1,0 +1,10 @@
+.user-personal-bar-fragment {
+	.user-personal-menu-popover {
+		border: none;
+		border-radius: var(--border-radius-lg);
+		box-shadow: var(--dropdown-box-shadow);
+		margin: 0;
+		padding: 0.5rem 0;
+		width: 15rem;
+	}
+}

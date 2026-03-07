@@ -1,0 +1,68 @@
+[#if themeDisplay.isSignedIn()]
+	[#assign
+		popoverId = "user-personal-menu_" + fragmentEntryLinkNamespace
+		firstPositionArea = configuration.positionArea?split(' ')[0]
+		insetArea = ""
+	/]
+
+	[#if firstPositionArea?ends_with('-start')]
+		[#assign insetArea = firstPositionArea?replace("-start", "-end") /]
+	[#elseif firstPositionArea?ends_with('-end')]
+		[#assign insetArea = firstPositionArea?replace("-end", "-start") /]
+	[/#if]
+
+	<div class="user-personal-bar-fragment">
+		[@clay.button
+			aria\-label=languageUtil.format(locale, 'x-user-profile', user.getFullName())
+			cssClass="position-relative"
+			displayType="unstyled"
+			popovertarget="${popoverId}"
+			title="user-profile-menu"
+			style="anchor-name: --${popoverId};"
+		]
+			[@liferay_ui["user-portrait"] user=user size=configuration.userIconStickerSize /]
+
+			[#if themeDisplay.isImpersonated()]
+				<span class="sticker sticker-sm sticker-bottom-right sticker-circle sticker-outside sticker-user-icon">
+					<span class="sticker-overlay">
+						[@clay.icon symbol="user" /]
+					</span>
+				</span>
+			[/#if]
+		[/@]
+
+		<div
+			class="user-personal-menu-popover"
+			id="${popoverId}"
+			style="position-anchor: --${popoverId}; position-area: ${configuration.positionArea}; inset-${insetArea}: ${configuration.offset}"
+			popover
+		>
+			<ul class="list-unstyled m-0 dropdown-menu-indicator-start">
+				<li role="presentation">
+					<a class="dropdown-item" href="/manage?p_p_id=com_liferay_my_account_web_portlet_MyAccountPortlet&p_p_lifecycle=0&p_l_back_url=${htmlUtil.escape(themeDisplay.getURLCurrent())}" role="menuitem">
+						<span class="dropdown-item-indicator-start">
+							[@clay.icon symbol="cog" /]
+						</span>
+						${languageUtil.get(locale, "account-settings", "Account Settings")}
+					</a>
+				</li>
+				<li role="presentation">
+					<a class="dropdown-item" href="${htmlUtil.escape(themeDisplay.getURLSignOut())}" role="menuitem">
+						<span class="dropdown-item-indicator-start">
+							[@clay.icon symbol="logout" /]
+						</span>
+						${languageUtil.get(locale, "sign-out")}
+					</a>
+				</li>
+			</ul>
+		</div>
+	</div>
+[#else]
+	[@clay.link
+		displayType="unstyled"
+		href="${htmlUtil.escape(themeDisplay.getURLSignIn())}"
+		iconAfter="sign-in"
+		label="login"
+		type="button"
+	/]
+[/#if]
