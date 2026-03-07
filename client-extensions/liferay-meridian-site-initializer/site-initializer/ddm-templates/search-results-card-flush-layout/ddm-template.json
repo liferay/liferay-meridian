@@ -1,0 +1,7 @@
+{
+	"className": "com.liferay.portal.search.web.internal.result.display.context.SearchResultSummaryDisplayContext",
+	"ddmTemplateKey": "MERIDIAN-SEARCH-RESULTS-CARD-FLUSH-LAYOUT",
+	"description": "Display results with a grid of cards",
+	"name": "Card Flush Layout",
+	"resourceClassName": "com.liferay.portlet.display.template.PortletDisplayTemplate"
+}
