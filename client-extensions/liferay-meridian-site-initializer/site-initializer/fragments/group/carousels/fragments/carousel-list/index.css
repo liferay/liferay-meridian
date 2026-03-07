@@ -1,0 +1,14 @@
+.carousel-list-fragment {
+	.carousel:not(.carousel--paged) {
+		display: grid;
+		grid-auto-flow: column;
+		gap: 1.25rem;
+		padding-inline: 2vmin;
+		padding-block: 0.5rem;
+		scroll-padding-inline: 2vmin;
+	}
+
+	.carousel--paged .carousel__slide {
+		margin-inline: 0.5rem;
+	}
+}

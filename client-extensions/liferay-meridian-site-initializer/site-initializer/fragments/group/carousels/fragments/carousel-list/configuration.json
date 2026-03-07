@@ -1,0 +1,101 @@
+{
+	"fieldSets": [
+		{
+			"fields": [
+				{
+					"dataType": "int",
+					"defaultValue": "3",
+					"label": "number-of-slides",
+					"name": "numberOfSlides",
+					"type": "text",
+					"typeOptions": {
+						"validation": {
+							"min": 1,
+							"type": "number"
+						}
+					}
+				},
+				{
+					"defaultValue": "25ch",
+					"label": "Slide Width",
+					"name": "slideWidth",
+					"type": "length"
+				},
+				{
+					"defaultValue": "false",
+					"label": "Show Scroll Buttons",
+					"name": "showScrollButtons",
+					"type": "checkbox"
+				},
+				{
+					"defaultValue": "inner",
+					"label": "Scroll Buttons Position",
+					"name": "scrollButtonsPosition",
+					"type": "select",
+					"typeOptions": {
+						"dependency": {
+							"showScrollButtons": {
+								"type": "equal",
+								"value": "true"
+							}
+						},
+						"validValues": [
+							{
+								"label": "Inner",
+								"value": "inner"
+
+							},
+							{
+								"label": "Outer",
+								"value": "outer"
+
+							}
+						]
+					}
+				},
+				{
+					"defaultValue": "false",
+					"label": "Show Dot Navigation (markers)",
+					"name": "showMarkers",
+					"type": "checkbox"
+				},
+				{
+					"defaultValue": "false",
+					"description": "Automatically paginate content",
+					"label": "Auto Pages (Experimental)",
+					"name": "autoPages",
+					"type": "checkbox"
+				},
+				{
+					"defaultValue": "20lh",
+					"label": "Carousel Height",
+					"name": "carouselHeight",
+					"type": "length",
+					"typeOptions": {
+						"dependency": {
+							"autoPages": {
+								"type": "equal",
+								"value": "true"
+							}
+						}
+					}
+				},
+				{
+					"defaultValue": "false",
+					"description": "Only content on the active page is focusable / included in the tab order",
+					"label": "Inert",
+					"name": "inert",
+					"type": "checkbox"
+				},
+				{
+					"defaultValue": "false",
+					"description": "Shift carousel one slide at a time",
+					"label": "Force Stop",
+					"name": "forceStop",
+					"type": "checkbox"
+				}
+			],
+			"label": "Carousel List Options"
+		}
+	]
+}

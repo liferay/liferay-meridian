@@ -1,0 +1,43 @@
+[#assign
+	carouselCssClass = "carousel"
+	carouselCssStyle = ""
+/]
+
+[#if configuration.showScrollButtons]
+	[#assign carouselCssClass += " carousel--scroll-buttons" /]
+
+	[#if configuration.scrollButtonsPosition == "outer"]
+		[#assign carouselCssClass += " carousel--scroll-buttons-outer" /]
+	[/#if]
+[/#if]
+
+[#if configuration.showMarkers]
+	[#assign carouselCssClass += " carousel--scroll-markers" /]
+[/#if]
+
+[#if configuration.autoPages]
+	[#assign
+		carouselCssClass += " carousel--paged"
+		carouselCssStyle = "block-size: ${configuration.carouselHeight};"
+	/]
+[#else]
+	[#assign carouselCssStyle = "grid-auto-columns: ${configuration.slideWidth};" /]
+[/#if]
+
+[#if configuration.inert]
+	[#assign carouselCssClass = carouselCssClass + " carousel--inert" /]
+[/#if]
+
+[#if configuration.forceStop]
+	[#assign carouselCssClass = carouselCssClass + " carousel--forcestop" /]
+[/#if]
+
+<div class="carousel-list-fragment">
+	<div class="${carouselCssClass}" style="${carouselCssStyle}">
+		[#list 1..configuration.numberOfSlides as i]
+			<div class="carousel__slide" data-label="Slide ${i}">
+				<lfr-drop-zone data-lfr-drop-zone-id="${i}" data-lfr-priority="${i}"></lfr-drop-zone>
+			</div>
+		[/#list]
+	</div>
+</div>
