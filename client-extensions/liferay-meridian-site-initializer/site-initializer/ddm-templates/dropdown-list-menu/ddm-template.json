@@ -1,0 +1,7 @@
+{
+	"className": "com.liferay.portal.kernel.theme.NavItem",
+	"ddmTemplateKey": "MERIDIAN-DROPDOWN-LIST-MENU",
+	"description": "Displays a navigation menu with a dropdown list",
+	"name": "Dropdown List Menu",
+	"resourceClassName": "com.liferay.portlet.display.template.PortletDisplayTemplate"
+}
