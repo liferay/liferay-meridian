@@ -1,0 +1,44 @@
+{
+	"fieldSets": [
+		{
+			"fields": [
+				{
+					"dataType": "int",
+					"defaultValue": "4",
+					"label": "number-of-items",
+					"name": "numberOfItems",
+					"type": "text",
+					"typeOptions": {
+						"validation": {
+							"min": 1,
+							"type": "number"
+						}
+					}
+				},
+				{
+					"defaultValue": "1-2-1",
+					"label": "content-display",
+					"name": "contentDisplay",
+					"type": "select",
+					"typeOptions": {
+						"validValues": [
+							{
+								"label": "1x2x1",
+								"value": "1-2-1"
+							},
+							{
+								"label": "2x2",
+								"value": "2-2"
+							},
+							{
+								"label": "2x3",
+								"value": "2-3"
+							}
+						]
+					}
+				}
+			],
+			"label": "Bento Grid Options"
+		}
+	]
+}

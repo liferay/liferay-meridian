@@ -1,0 +1,80 @@
+.bento-grid-fragment {
+	container-type: inline-size;
+	padding: 1rem;
+
+	.bento-grid-fragment__grid {
+		display: grid;
+		gap: 1rem;
+	}
+
+	.bento-grid-fragment__column {
+		position: relative;
+
+		> * {
+			background-color: var(--card-background-color);
+			border-radius: var(--card-border-radius);
+			box-shadow: var(--card-box-shadow);
+			display: flex;
+			flex-direction: column;
+			height: 100%;
+			outline: 0.0625rem solid var(--card-border-color);
+			overflow: hidden;
+			position: relative;
+		}
+	}
+
+	@container (min-width: 992px) {
+		/* 1x2x1 */
+		.bento-grid-fragment__grid--1-2-1 {
+			grid-auto-flow: dense;
+			grid-auto-rows: minmax(0, 1fr);
+			grid-template-columns: repeat(3, minmax(0, 1fr));
+
+			.bento-grid-fragment__column:nth-child(4n + 1) {
+				grid-column: 1;
+				grid-row: span 2;
+			}
+
+			.bento-grid-fragment__column:nth-child(4n + 2) {
+				grid-column: 2;
+			}
+
+			.bento-grid-fragment__column:nth-child(4n + 3) {
+				grid-column: 2;
+			}
+
+			.bento-grid-fragment__column:nth-child(4n + 4) {
+				grid-column: 3;
+				grid-row: span 2;
+			}
+		}
+
+		/* 2x2 */
+		.bento-grid-fragment__grid--2-2 {
+			grid-auto-flow: dense;
+			grid-template-columns: repeat(6, minmax(0, 1fr));
+
+			.bento-grid-fragment__column:is(:nth-of-type(4n+1), :nth-of-type(4n+4)) {
+				grid-column: span 4 / span 4;
+			}
+
+			.bento-grid-fragment__column:is(:nth-child(4n+2), :nth-child(4n+3)) {
+				grid-column: span 2 / span 2;
+			}
+		}
+
+		/* 2x3 */
+		.bento-grid-fragment__grid--2-3 {
+			grid-template-columns: repeat(6, minmax(0, 1fr));
+			grid-auto-flow: dense;
+
+			.bento-grid-fragment__column:is(:nth-child(5n+1), :nth-child(5n+2)) {
+				grid-column: span 3 / span 3;
+			}
+
+			.bento-grid-fragment__column:not(:nth-child(5n+1), :nth-child(5n+2)) {
+				grid-column: span 2 / span 2;
+			}
+		}
+	}
+}

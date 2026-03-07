@@ -1,0 +1,9 @@
+<div class="bento-grid-fragment">
+	<div class="bento-grid-fragment__grid bento-grid-fragment__grid--${configuration.contentDisplay}">
+		[#list 1..configuration.numberOfItems as i]
+			<div class="bento-grid-fragment__column">
+				<lfr-drop-zone data-lfr-drop-zone-id="${i}" data-lfr-priority="${i}"></lfr-drop-zone>
+			</div>
+		[/#list]
+	</div>
+</div>
