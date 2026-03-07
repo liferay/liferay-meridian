@@ -1,0 +1,25 @@
+{
+	"fieldSets": [
+		{
+			"fields": [
+				{
+					"defaultValue": "fixed-width",
+					"label": "container-width",
+					"name": "containerWidth",
+					"type": "select",
+					"typeOptions": {
+						"validValues": [
+							{
+								"value": "fixed-width"
+							},
+							{
+								"value": "fluid"
+							}
+						]
+					}
+				}
+			],
+			"label": "Hero Options"
+		}
+	]
+}
