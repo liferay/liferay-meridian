@@ -1,0 +1,39 @@
+{
+	"fieldSets": [
+		{
+			"configurationRole": "style",
+			"fields": [
+				{
+					"dataType": "string",
+					"defaultValue": "light",
+					"label": "theme",
+					"name": "footerTheme",
+					"type": "select",
+					"typeOptions": {
+						"validValues": [
+							{
+								"value": "light"
+							},
+							{
+								"value": "dark"
+							}
+						]
+					}
+				},
+				{
+					"defaultValue": "#FFFFFF",
+					"label": "background-color",
+					"name": "footerBackgroundColor",
+					"type": "colorPicker"
+				},
+				{
+					"defaultValue": "var(--body-color)",
+					"label": "color",
+					"name": "footerColor",
+					"type": "colorPicker"
+				}
+			],
+			"label": "Footer Options"
+		}
+	]
+}
