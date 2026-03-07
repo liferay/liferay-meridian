@@ -1,7 +1,0 @@
-{
-	"className": "com.liferay.portal.kernel.theme.NavItem",
-	"ddmTemplateKey": "MERIDIAN-NAVBAR-UNSTYLED-NESTED",
-	"description": "Displays a navigation menu with an unstyled nested navigation bar",
-	"name": "Bar unstyled nested",
-	"resourceClassName": "com.liferay.portlet.display.template.PortletDisplayTemplate"
-}

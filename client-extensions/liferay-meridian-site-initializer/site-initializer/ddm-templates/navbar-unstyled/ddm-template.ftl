@@ -17,10 +17,7 @@
 			<#assign navItems = entries />
 
 			<#list navItems as navItem>
-				<#assign
-					displayIcon = navItem.getDisplayIcon()
-					showChildrenNavItems = (displayDepth != 1) && navItem.hasBrowsableChildren()
-				/>
+				<#assign showChildrenNavItems = (displayDepth != 1) && navItem.hasBrowsableChildren() />
 
 				<#if navItem.isBrowsable() || showChildrenNavItems>
 					<#assign
