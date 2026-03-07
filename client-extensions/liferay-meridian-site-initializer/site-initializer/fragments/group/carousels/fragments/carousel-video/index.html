@@ -1,0 +1,12 @@
+<div class="carousel-video-fragment">
+	<div class="carousel carousel--scroll-buttons carousel--inert carousel--forcestop">
+		[#list 1..configuration.numberOfSlides as i]
+			<div class="carousel__slide" data-label="Slide ${i}">
+				<figure role="tabpanel" aria-label="Slide ${i}">
+					<lfr-drop-zone data-lfr-drop-zone-id="${i}" data-lfr-priority="${i}" class="w-100"></lfr-drop-zone>
+					<figcaption data-lfr-editable-id="video-caption-${i}" data-lfr-editable-type="text">Video Caption</figcaption>
+				</figure>
+			</div>
+		[/#list]
+	</div>
+</div>

@@ -1,0 +1,126 @@
+.carousel-video-fragment {
+	.carousel {
+		counter-reset: page curpage;
+		display: flex;
+		inline-size: 100%;
+
+		&::after {
+			content: counter(curpage) " / " counter(page);
+			position: fixed;
+			position-anchor: --carousel;
+			position-area: span-top span-left;
+			margin-block: 0.625rem;
+			margin-inline: 1.875rem 0;
+		}
+	}
+
+	.carousel--scroll-buttons::scroll-button(*) {
+		backdrop-filter: blur(10px);
+		background-color: #fff4;
+		border: none;
+		margin-block-start: -2%;
+
+		&:is(:hover,:focus-visible) {
+			background-color: #fff3;
+		}
+
+		&:disabled {
+			visibility: hidden;
+		}
+	}
+
+	.carousel__slide {
+		animation: count-before linear forwards;
+		animation-timeline: view(x);
+		animation-range: entry 50% entry 50%;
+		contain-intrinsic-inline-size: 100cqi;
+		content-visibility: auto;
+		counter-increment: page;
+		flex-shrink: 0;
+		inline-size: 100cqi;
+		max-inline-size: initial;
+		overflow: clip;
+		padding: 0;
+	}
+
+	figure {
+		animation: squeeze linear both;
+		animation-timeline: view(inline);
+		margin: 0;
+		timeline-scope: --figure-item;
+	}
+
+	video {
+		animation: stay-centered linear both;
+		animation-timeline: view(x);
+		block-size: 100%;
+		display: block;
+		inline-size: 100%;
+		object-fit: cover;
+		timeline-scope: --figure-item;
+	}
+
+	figcaption {
+		margin-block: 0.625rem;
+		margin-inline: 0 1.875rem;
+	}
+
+	/* Video URL */
+	.video-url {
+		display: block;
+	}
+
+	.video {
+		box-shadow: none;
+		display: block;
+		height: auto !important;
+		padding: 0;
+		width: auto !important;
+	}
+
+	.video-container {
+		position: static;
+	}
+}
+
+@keyframes count-before {
+	1%,to {
+		counter-increment: page curpage
+	}
+}
+
+@keyframes squeeze {
+	entry 0% {
+		clip-path: inset(0% 100% 0% 0%);
+	}
+
+	entry 100% {
+		clip-path: inset(0% 0% 0% 0%);
+	}
+
+	exit 0% {
+		clip-path: inset(0% 0% 0% 0%);
+	}
+
+	exit 100% {
+		clip-path: inset(0% 0% 0% 100%);
+	}
+}
+
+@keyframes stay-centered {
+	entry 0% {
+		translate: -50%;
+	}
+
+	entry 100% {
+		translate: 0%;
+	}
+
+	exit 0% {
+		translate: 0%;
+	}
+
+	exit 100% {
+		translate: 50%;
+	}
+}
