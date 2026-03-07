@@ -1,0 +1,59 @@
+{
+	"fieldSets": [
+		{
+			"fields": [
+				{
+					"defaultValue": "info",
+					"label": "display-type",
+					"name": "displayType",
+					"type": "select",
+					"typeOptions": {
+						"validValues": [
+							{
+								"value": "info"
+							},
+							{
+								"value": "success"
+							},
+							{
+								"value": "warning"
+							},
+							{
+								"value": "danger"
+							}
+						]
+					}
+				},
+				{
+					"defaultValue": "default",
+					"label": "variant",
+					"name": "variant",
+					"type": "select",
+					"typeOptions": {
+						"validValues": [
+							{
+								"value": "default"
+							},
+							{
+								"value": "feedback"
+							},
+							{
+								"value": "inline"
+							},
+							{
+								"value": "stripe"
+							}
+						]
+					}
+				},
+				{
+					"defaultValue": false,
+					"label": "Dismissible",
+					"name": "dismissible",
+					"type": "checkbox"
+				}
+			],
+			"label": "Alert Options"
+		}
+	]
+}

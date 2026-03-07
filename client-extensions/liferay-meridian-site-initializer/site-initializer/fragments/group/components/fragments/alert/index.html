@@ -1,0 +1,79 @@
+[#assign
+	iconMap = {
+		"info": "info-circle",
+		"success": "check-circle-full",
+		"warning": "warning-full",
+		"danger": "exclamation-full"
+	}
+	variants = ["inline", "feedback"]
+/]
+
+[#assign alertCssClass = "alert alert-${configuration.displayType}" /]
+
+[#if configuration.variant == "inline"]
+	[#assign alertCssClass += " alert-inline" /]
+[/#if]
+
+[#if configuration.variant == "feedback"]
+	[#assign alertCssClass += " alert-feedback alert-indicator-start" /]
+[/#if]
+
+[#if configuration.variant == "stripe"]
+	[#assign alertCssClass += " alert-fluid" /]
+[/#if]
+
+[#if configuration.dismissible]
+	[#assign alertCssClass += " alert-dismissible" /]
+[/#if]
+
+<div class="${alertCssClass}" role="alert">
+	[@conditionalContainer]
+		<div class="alert-autofit-row autofit-row">
+			[#if !variants?seq_contains(configuration.variant)]
+				<div class="autofit-col">
+					<div class="autofit-section">
+						[@alertIndicator /]
+					</div>
+				</div>
+			[/#if]
+
+			<div class="autofit-col autofit-col-expand">
+				<div class="autofit-section">
+					[#if variants?seq_contains(configuration.variant)]
+						[@alertIndicator /]
+					[/#if]
+					<strong class="lead" data-lfr-editable-id="title" data-lfr-editable-type="text">Alert Title</strong>
+					<span data-lfr-editable-id="message" data-lfr-editable-type="rich-text">Default alert message</span>
+				</div>
+			</div>
+		</div>
+
+		[#if configuration.dismissible]
+			<button
+				aria-label="Close"
+				class="close"
+				data-dismiss="alert"
+				onclick="event.target.closest('[role=alert]').remove()"
+				type="button"
+			>
+				[@clay.icon symbol="times" /]
+			</button>
+		[/#if]
+	[/@]
+</div>
+
+[#macro conditionalContainer]
+	[#if configuration.variant == "stripe"]
+		<div class="container">
+			[#nested]
+		</div>
+	[#else]
+		[#nested]
+	[/#if]
+[/#macro]
+
+[#macro alertIndicator]
+	<span class="alert-indicator">
+		[@clay.icon symbol=iconMap[configuration.displayType] /]
+	</span>
+[/#macro]
