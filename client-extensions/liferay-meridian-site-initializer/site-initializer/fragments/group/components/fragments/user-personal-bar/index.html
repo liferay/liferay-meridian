@@ -37,24 +37,8 @@
 			style="position-anchor: --${popoverId}; position-area: ${configuration.positionArea}; inset-${insetArea}: ${configuration.offset}"
 			popover
 		>
-			<ul class="list-unstyled m-0 dropdown-menu-indicator-start">
-				<li role="presentation">
-					<a class="dropdown-item" href="/manage?p_p_id=com_liferay_my_account_web_portlet_MyAccountPortlet&p_p_lifecycle=0&p_l_back_url=${htmlUtil.escape(themeDisplay.getURLCurrent())}" role="menuitem">
-						<span class="dropdown-item-indicator-start">
-							[@clay.icon symbol="cog" /]
-						</span>
-						${languageUtil.get(locale, "account-settings", "Account Settings")}
-					</a>
-				</li>
-				<li role="presentation">
-					<a class="dropdown-item" href="${htmlUtil.escape(themeDisplay.getURLSignOut())}" role="menuitem">
-						<span class="dropdown-item-indicator-start">
-							[@clay.icon symbol="logout" /]
-						</span>
-						${languageUtil.get(locale, "sign-out")}
-					</a>
-				</li>
-			</ul>
+			[#assign preferences = freeMarkerPortletPreferences.getPreferences({"portletSetupPortletDecoratorId": "barebone", "displayStyle": "ddmTemplate_MERIDIAN-DROPDOWN-LIST-MENU"}) /]
+			[@liferay.navigation_menu instance_id="userPersonalMenu_${fragmentEntryLinkNamespace}" default_preferences=preferences /]
 		</div>
 	</div>
 [#else]
