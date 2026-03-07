@@ -1,0 +1,7 @@
+{
+	"className": "com.liferay.portal.kernel.theme.NavItem",
+	"ddmTemplateKey": "MERIDIAN-NAVBAR-UNSTYLED",
+	"description": "Displays a navigation menu with an unstyled navigation bar",
+	"name": "Bar unstyled",
+	"resourceClassName": "com.liferay.portlet.display.template.PortletDisplayTemplate"
+}
