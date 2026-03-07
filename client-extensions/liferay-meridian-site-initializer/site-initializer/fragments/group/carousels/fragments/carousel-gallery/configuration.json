@@ -1,0 +1,40 @@
+{
+	"fieldSets": [
+		{
+			"fields": [
+				{
+					"dataType": "int",
+					"defaultValue": "3",
+					"label": "number-of-slides",
+					"name": "numberOfSlides",
+					"type": "text",
+					"typeOptions": {
+						"validation": {
+							"min": 1,
+							"type": "number"
+						}
+					}
+				},
+				{
+					"defaultValue": "500px",
+					"label": "height",
+					"name": "height",
+					"type": "length"
+				}
+			],
+			"label": "Carousel Gallery Options"
+		},
+		{
+			"configurationRole": "style",
+			"fields": [
+				{
+					"defaultValue": "#000",
+					"label": "background-color",
+					"name": "backgroundColor",
+					"type": "colorPicker"
+				}
+			],
+			"label": "Carousel Gallery Options"
+		}
+	]
+}
