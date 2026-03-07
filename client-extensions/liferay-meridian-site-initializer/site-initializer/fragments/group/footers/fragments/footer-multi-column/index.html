@@ -30,11 +30,13 @@
 				</nav>
 			</div>
 			<div class="footer-multi-column-fragment__nav-grid footer-multi-column-fragment__nav-grid--${configuration.numberOfColumns}">
+				[#assign preferences = freeMarkerPortletPreferences.getPreferences({"portletSetupPortletDecoratorId": "barebone", "displayStyle": "ddmTemplate_MERIDIAN-NAVBAR-UNSTYLED-STACKED"})/]
+
 				[#list 1..configuration.numberOfColumns as i]
 					<div class="footer-4-column-fragment__nav-col">
 						<div>
 							<h3 class="text-3 mb-4" data-lfr-editable-id="heading-title-${i}" data-lfr-editable-type="text">Heading Example</h3>
-							[@liferay.navigation_menu instance_id="nav${i}_${fragmentEntryLinkNamespace}" /]
+							[@liferay.navigation_menu instance_id="footerMultiColumnNav${i}_${fragmentEntryLinkNamespace}" default_preferences=preferences /]
 						</div>
 					</div>
 				[/#list]

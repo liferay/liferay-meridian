@@ -1,7 +1,8 @@
 <footer class="footer-simple-centered-fragment" style="background-color: ${configuration.footerBackgroundColor}; color: ${configuration.footerColor}">
 	<div class="container-fluid-max-xl mx-auto px-4 py-9 px-lg-5">
 		<div class="navbar navbar-${configuration.footerTheme} flex-column c-gapy-5 justify-content-center p-0">
-			<lfr-widget-nav></lfr-widget-nav>
+			[#assign preferences = freeMarkerPortletPreferences.getPreferences({"portletSetupPortletDecoratorId": "barebone", "displayStyle": "ddmTemplate_MERIDIAN-NAVBAR-UNSTYLED"})/]
+			[@liferay.navigation_menu instance_id="footerSimpleCenteredNav_${fragmentEntryLinkNamespace}" default_preferences=preferences /]
 
 			<nav class="navbar-nav">
 				<ul class="nav nav-unstyled text-4">
