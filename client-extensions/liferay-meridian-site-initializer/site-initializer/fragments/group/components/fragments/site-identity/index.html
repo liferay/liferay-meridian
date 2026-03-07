@@ -1,0 +1,41 @@
+[#assign
+	theme_display = themeDisplay
+	layoutSet = layout.getLayoutSet()
+	page_group = layout.getGroup()
+
+	site_default_public_url = htmlUtil.escape(page_group.getDisplayURL(theme_display, false))
+	site_default_private_url = htmlUtil.escape(page_group.getDisplayURL(theme_display, true))
+	site_default_url = site_default_public_url
+
+	site_name = htmlUtil.escape(page_group.getDescriptiveName())
+	show_site_name = configuration.showSiteName
+
+	use_company_logo = !layoutSet.isLogo()
+
+	site_logo = htmlUtil.escape(theme_display.getCompanyLogo())
+	site_logo_height = theme_display.getCompanyLogoHeight()
+	site_logo_width = theme_display.getCompanyLogoWidth()
+
+	logo_css_class = "logo"
+	logo_description = htmlUtil.escape(page_group.getDescriptiveName())
+/]
+
+[#if (company.getLogoId() == 0) && use_company_logo]
+	[#assign logo_css_class = logo_css_class + " default-logo" /]
+[#else]
+	[#assign logo_css_class = logo_css_class + " custom-logo" /]
+[/#if]
+
+[#if layout.isPrivateLayout()]
+	[#assign site_default_url = site_default_private_url /]
+[/#if]
+
+<div class="d-inline-flex align-items-center c-gapx-3">
+	<a class="${logo_css_class}" href="${site_default_url}" title="${languageUtil.format(locale, 'go-to-x', site_name)}">
+		<img alt="${logo_description}" height="${site_logo_height}" src="${site_logo}" width="${site_logo_width}" />
+	</a>
+
+	[#if show_site_name]
+		<span class="site-name font-weight-bold text-7">${site_name}</span>
+	[/#if]
+</div>

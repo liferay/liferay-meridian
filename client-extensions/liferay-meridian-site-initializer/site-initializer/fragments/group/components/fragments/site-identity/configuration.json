@@ -1,0 +1,14 @@
+{
+	"fieldSets": [
+		{
+			"fields": [
+				{
+					"defaultValue": true,
+					"label": "show-site-name",
+					"name": "showSiteName",
+					"type": "checkbox"
+				}
+			]
+		}
+	]
+}
