@@ -1,0 +1,11 @@
+<div class="carousel-slider-fragment">
+	<div class="carousel carousel--scroll-buttons carousel--inert" aria-alive="polite" style="block-size: ${configuration.height};">
+		[#list 1..configuration.numberOfSlides as i]
+			<div class="carousel__slide" data-label="Slide ${i}">
+				<section aria-label="Slide ${i}" data-lfr-background-image-id="background-image-slide-${i}">
+					<lfr-drop-zone data-lfr-drop-zone-id="${i}" data-lfr-priority="${i}"></lfr-drop-zone>
+				</section>
+			</div>
+		[/#list]
+	</div>
+</div>
