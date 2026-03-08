@@ -10,10 +10,25 @@ $nav-link-padding-y: var(--nav-link-padding-y);
 // .nav-link-monospaced
 
 $nav-item-monospaced-size: 2.5rem;
+$nav-item-monospaced-size-sm: $btn-monospaced-size-sm;
+$nav-item-monospaced-size-xs: $btn-monospaced-size-xs;
 
 $nav-link-monospaced: (
 	width: $nav-item-monospaced-size,
 	min-width: c-unset,
+);
+
+// Nav Link Monospaced Sizes
+
+$nav-link-monospaced-sizes: (
+	nav-link-monospaced-sm: (
+		height: $btn-monospaced-size-sm,
+		width: $btn-monospaced-size-sm,
+	),
+	nav-link-monospaced-xs: (
+		height: $btn-monospaced-size-xs,
+		width: $btn-monospaced-size-xs,
+	),
 );
 
 // .nav-tabs
@@ -117,6 +132,9 @@ $nav-unstyled: (
 		line-height: c-unset,
 		padding-left: 0,
 		padding-right: 0,
+	),
+	nav-link-monospaced: (
+		margin: 0,
 	),
 	nav-btn: (
 		padding-left: 0,

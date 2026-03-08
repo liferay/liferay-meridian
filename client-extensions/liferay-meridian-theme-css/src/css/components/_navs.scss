@@ -1,3 +1,39 @@
 .nav-unstyled.nav-nested {
 	align-items: flex-start;
 }
+
+// Nav Link Monospaced
+
+@each $size, $value in $nav-link-monospaced-sizes {
+	@if not clay-is-map-unset($value) {
+		$selector: if(
+			starts-with($size, 'nav-link-monospaced-'),
+			clay-str-replace($size, 'nav-link-monospaced', '.nav-link-monospaced.nav-link'),
+			if(
+				$size == 'nav-link-monospaced',
+				clay-str-replace($size, 'nav-link-monospaced', '.nav-link-monospaced'),
+				$size
+			)
+		);
+
+		@if (starts-with($size, '%') or map-get($value, extend)) {
+			#{$selector} {
+				@include clay-link($value);
+			}
+		} @else if (starts-with($size, 'nav-link-monospaced')) {
+			$placeholder: '%clay-#{$size}';
+
+			#{$placeholder} {
+				@include clay-link($value);
+			}
+
+			#{$selector} {
+				@extend #{$placeholder} !optional;
+			}
+		} @else {
+			#{$selector} {
+				@include clay-link($value);
+			}
+		}
+	}
+}
