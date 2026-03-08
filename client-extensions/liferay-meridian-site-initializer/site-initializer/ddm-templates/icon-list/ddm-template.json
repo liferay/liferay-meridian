@@ -1,0 +1,7 @@
+{
+	"className": "com.liferay.portal.kernel.theme.NavItem",
+	"ddmTemplateKey": "MERIDIAN-ICON-LIST",
+	"description": "Displays a navigation menu with navigation items shown as icons",
+	"name": "Icon List",
+	"resourceClassName": "com.liferay.portlet.display.template.PortletDisplayTemplate"
+}
