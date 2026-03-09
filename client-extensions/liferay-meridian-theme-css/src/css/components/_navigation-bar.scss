@@ -1,0 +1,7 @@
+.navigation-bar-light {
+    &.navbar-collapse-absolute {
+        .navbar-collapse {
+            border-color: map-get($navigation-bar-light, border-color) !important;
+        }
+    }
+}

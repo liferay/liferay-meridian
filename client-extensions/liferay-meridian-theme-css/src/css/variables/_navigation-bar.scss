@@ -1,11 +1,11 @@
 $navigation-bar-size: (
-	border-bottom-width: 0px,
-	active-border-offset-bottom: -0.5rem,
+	active-border-offset-bottom: -0.75rem,
+	height: 3.5rem,
 );
 
 $navigation-bar-base: (
 	font-size: var(--navigation-bar-font-size),
-	min-height: 3rem,
+	height: 3.5rem,
 	dropdown-menu: (
 		border-top-left-radius: 0,
 		border-top-right-radius: 0,
@@ -73,7 +73,7 @@ $navigation-bar-base: (
 );
 
 $navigation-bar-light: (
-	border-color: c-unset,
+	border-color: $gray-300,
 	navbar-nav: (
 		nav-link: (
 			enabled: false,
@@ -84,7 +84,6 @@ $navigation-bar-light: (
 );
 
 $navigation-bar-secondary: (
-	background-color: c-unset,
 	navbar-nav: (
 		nav-link: (
 			color: $gray-200,
