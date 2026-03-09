@@ -7,6 +7,6 @@ $component-tbar: (
 // .tbar-light
 
 $tbar-light: (
-	box-shadow: $box-shadow-sm,
+	box-shadow: c-unset,
 	color: $body-color,
 );
