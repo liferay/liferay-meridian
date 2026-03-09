@@ -1,6 +1,6 @@
 {
 	"className": "com.liferay.portal.kernel.theme.NavItem",
-	"ddmTemplateKey": "MERIDIAN-VERTICAL-NAVIGATION",
+	"ddmTemplateKey": "MERIDIAN-VERTICAL-NAV",
 	"description": "Displays a vertical navigation menu",
 	"name": "Vertical nav",
 	"resourceClassName": "com.liferay.portlet.display.template.PortletDisplayTemplate"
