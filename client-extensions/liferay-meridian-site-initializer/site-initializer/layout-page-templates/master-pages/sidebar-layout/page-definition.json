@@ -1,0 +1,192 @@
+{
+	"pageElement": {
+		"pageElements": [
+			{
+				"definition": {
+					"fragment": {
+						"key": "sidebar",
+						"siteKey": "[$GROUP_KEY$]"
+					},
+					"fragmentConfig": {},
+					"fragmentFields": [],
+					"indexed": true
+				},
+				"pageElements": [
+					{
+						"definition": {
+							"fragmentDropZoneId": "tbarStart"
+						},
+						"type": "FragmentDropZone"
+					},
+					{
+						"definition": {
+							"fragmentDropZoneId": "tbarEnd"
+						},
+						"pageElements": [
+							{
+								"definition": {
+									"cssClasses": [
+										"c-gapx-3"
+									],
+									"indexed": true,
+									"layout": {
+										"align": "Center",
+										"contentDisplay": "FlexRow"
+									}
+								},
+								"pageElements": [
+									{
+										"definition": {
+											"widgetInstance": {
+												"widgetConfig": {
+													"destination": "/search"
+												},
+												"widgetName": "com_liferay_portal_search_web_search_bar_portlet_SearchBarPortlet"
+											}
+										},
+										"type": "Widget"
+									},
+									{
+										"definition": {
+											"fragment": {
+												"key": "notification-popover",
+												"siteKey": "[$GROUP_KEY$]"
+											},
+											"fragmentConfig": {
+												"offset": "0.8125rem"
+											},
+											"fragmentFields": [],
+											"indexed": true
+										},
+										"type": "Fragment"
+									},
+									{
+										"definition": {
+											"fragment": {
+												"key": "user-personal-bar",
+												"siteKey": "[$GROUP_KEY$]"
+											},
+											"fragmentFields": [],
+											"indexed": true
+										},
+										"type": "Fragment"
+									}
+								],
+								"type": "Section"
+							}
+						],
+						"type": "FragmentDropZone"
+					},
+					{
+						"definition": {
+							"fragmentDropZoneId": "sidebarStart"
+						},
+						"pageElements": [
+							{
+								"definition": {
+									"fragment": {
+										"key": "site-identity",
+										"siteKey": "[$GROUP_KEY$]"
+									},
+									"fragmentConfig": {
+										"showSiteName": false
+									},
+									"fragmentFields": [],
+									"indexed": true
+								},
+								"type": "Fragment"
+							}
+						],
+						"type": "FragmentDropZone"
+					},
+					{
+						"definition": {
+							"fragmentDropZoneId": "sidebarEnd"
+						},
+						"type": "FragmentDropZone"
+					}
+				],
+				"type": "Fragment"
+			},
+			{
+				"definition": {
+					"fragmentStyle": {
+						"paddingLeft": "var(--sidebar-fragment-width)"
+					},
+					"indexed": true,
+					"layout": {}
+				},
+				"pageElements": [
+					{
+						"definition": {
+							"fragmentStyle": {
+								"paddingBottom": "6",
+								"paddingLeft": "6",
+								"paddingRight": "6",
+								"paddingTop": "6"
+							},
+							"fragmentViewports": [
+								{
+									"fragmentViewportStyle": {
+										"paddingLeft": "3",
+										"paddingRight": "3"
+									},
+									"id": "landscapeMobile"
+								},
+								{
+									"fragmentViewportStyle": {
+										"paddingLeft": "4",
+										"paddingRight": "4"
+									},
+									"id": "tablet"
+								}
+							],
+							"indexed": true,
+							"layout": {
+								"paddingBottom": 6,
+								"paddingLeft": 6,
+								"paddingRight": 6,
+								"paddingTop": 6
+							}
+						},
+						"pageElements": [
+							{
+								"definition": {
+									"fragmentSettings": {
+										"unallowedFragments": []
+									}
+								},
+								"type": "DropZone"
+							}
+						],
+						"type": "Section"
+					}
+				],
+				"type": "Section"
+			}
+		],
+		"type": "Root"
+	},
+	"settings": {
+		"colorSchemeName": "01",
+		"favIcon": {
+			"externalReferenceCode": "LXC:liferay-meridian-theme-favicon",
+			"name": "Liferay Meridian Theme Favicon"
+		},
+		"themeCSSClientExtension": {
+			"externalReferenceCode": "LXC:liferay-meridian-theme-css",
+			"name": "Liferay Meridian Theme CSS"
+		},
+		"themeName": "Classic",
+		"themeSettings": {
+			"lfr-theme:regular:show-header-search": "false",
+			"lfr-theme:regular:show-header": "false",
+			"lfr-theme:regular:show-footer": "false",
+			"lfr-theme:regular:wrap-widget-page-content": "false"
+		},
+		"themeSpritemapClientExtension": {
+			"externalReferenceCode": "LXC:liferay-meridian-theme-spritemap",
+			"name": "Liferay Meridian Theme Spritemap"
+		}
+	}
+}
