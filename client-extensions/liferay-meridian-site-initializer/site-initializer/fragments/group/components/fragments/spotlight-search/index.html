@@ -1,0 +1,24 @@
+[#assign popoverId = "spotlight-search_" + fragmentEntryLinkNamespace /]
+
+<div class="spotlight-search-fragment">
+	[@clay.button
+		aria\-label="show"
+		popovertarget="${popoverId}"
+		cssClass="component-action component-action-sm"
+		displayType="unstyled"
+		icon="search"
+	/]
+
+	<div class="spotlight-search-popover" id="${popoverId}" popover="manual">
+		<div class="input-group-lg">
+			[#assign
+				preferences = freeMarkerPortletPreferences.getPreferences({
+					"portletSetupPortletDecoratorId": "barebone",
+					"destination": "/search"
+				})
+			/]
+
+			[@liferay.search_bar default_preferences="${preferences}" /]
+		</div>
+	</div>
+</div>

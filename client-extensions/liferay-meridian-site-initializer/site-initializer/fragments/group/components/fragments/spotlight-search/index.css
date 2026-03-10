@@ -1,0 +1,19 @@
+.spotlight-search-fragment {
+	.spotlight-search-popover {
+		background: none;
+		border: none;
+		inline-size: 100%;
+		margin: 5rem auto 0;
+		max-inline-size: 42rem;
+		padding: 0 1rem;
+	}
+
+	&:has(.spotlight-search-popover:popover-open)::after {
+		background-color: var(--gray-700);
+		content: "";
+		inset: 0;
+		opacity: 0.8;
+		position: fixed;
+		z-index: 980;
+	}
+}
