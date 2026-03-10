@@ -2,8 +2,8 @@
 	"configurationPath": "configuration.json",
 	"cssPath": "index.css",
 	"htmlPath": "index.html",
-	"icon": "globe-lines",
 	"jsPath": "index.js",
 	"name": "Site Identity",
+	"thumbnailPath": "thumbnail.png",
 	"type": "component"
 }
