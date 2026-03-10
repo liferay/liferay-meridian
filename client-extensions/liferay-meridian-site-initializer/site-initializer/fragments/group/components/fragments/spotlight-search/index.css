@@ -16,4 +16,11 @@
 		position: fixed;
 		z-index: 980;
 	}
+
+	.portlet-search-bar .input-group-inset-item-after .btn {
+		font-size: 1rem;
+		height: var(--btn-monospaced-size-xs);
+		padding: 0;
+		width: var(--btn-monospaced-size-xs);
+	}
 }
