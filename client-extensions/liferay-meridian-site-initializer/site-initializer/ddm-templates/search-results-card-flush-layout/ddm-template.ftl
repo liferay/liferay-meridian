@@ -1,5 +1,5 @@
 <#if searchResultsPortletDisplayContext.getKeywords()?has_content>
-	<div class="c-mb-4 c-mt-4 search-total-label">
+	<div class="c-mb-4 search-total-label">
 		<#if searchContainer.getTotal() == 1>
 			${languageUtil.format(locale, "x-result-for-x", [searchContainer.getTotal(), "<strong>" + htmlUtil.escape(searchResultsPortletDisplayContext.getKeywords()) + "</strong>"], false)}
 		<#else>

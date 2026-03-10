@@ -1,5 +1,5 @@
 <#if searchResultsPortletDisplayContext.getKeywords()?has_content>
-	<div class="c-mb-4 c-mt-4 search-total-label">
+	<div class="c-mb-4 search-total-label">
 		<#if searchContainer.getTotal() == 1>
 			${languageUtil.format(locale, "x-result-for-x", [searchContainer.getTotal(), "<strong>" + htmlUtil.escape(searchResultsPortletDisplayContext.getKeywords()) + "</strong>"], false)}
 		<#else>
@@ -8,101 +8,107 @@
 	</div>
 </#if>
 
-<div class="display-card">
-	<ul class="card-page">
+<div class="display-list">
+	<ul class="list-group list-group-flush" id="search-results-display-list">
 		<#if entries?has_content>
 			<#list entries as entry>
-				<li class="card-page-item card-page-item-asset">
-					<div class="card card-type-asset file-card card-flush">
-						<div class="aspect-ratio card-item-first">
-							<#if entry.isThumbnailVisible()>
-								<img alt="${htmlUtil.escape(entry.getTitle())}" class="aspect-ratio-item aspect-ratio-item-flush aspect-ratio-item-vertical-flush aspect-ratio-item-center-middle object-fit-cover" src="${entry.getThumbnailURLString()}" />
-							<#elseif entry.isUserPortraitVisible() && stringUtil.equals(entry.getClassName(), userClassName)>
-								<div class="user-card">
-									<div class="aspect-ratio-item-center-middle card-type-asset-icon">
-											<span class="sticker sticker-primary">
-												<span class="sticker-overlay">
-													<img alt="${htmlUtil.escape(entry.getTitle())}" class="img-fluid" src="${entry.getUserPortraitURLString()}" />
-												</span>
-											</span>
+				<li class="list-group-item list-group-item-flex">
+					<#if entry.getModelResource() == "Document">
+						<#assign document = restClient.get("/headless-delivery/v1.0/documents/${entry.getClassPK()}?fields=fileExtension") />
+
+						<#if document?is_hash>
+							<div class="autofit-col">
+								<span class="file-icon" data-type="${document.fileExtension}"></span>
+							</div>
+						</#if>
+					</#if>
+					<div class="autofit-col autofit-col-expand">
+						<section class="autofit-section">
+							<div class="c-mt-0 list-group-title">
+								<a href="${entry.getViewURL()}">
+									${entry.getHighlightedTitle()}
+								</a>
+							</div>
+
+							<div class="search-results-metadata">
+								<#if entry.isContentVisible()>
+									<p class="list-group-text">
+										${entry.getContent()}
+									</p>
+								</#if>
+
+								<#if entry.isAssetCategoriesOrTagsVisible()>
+									<div class="c-mt-2 search-document-tags">
+										<@liferay_asset["asset-tags-summary"]
+											className=entry.getClassName()
+											classPK=entry.getClassPK()
+											paramName=entry.getFieldAssetTagNames()
+										/>
+										<@liferay_asset["asset-categories-summary"]
+											className=entry.getClassName()
+											classPK=entry.getClassPK()
+											displayStyle="simple-category"
+											paramName=entry.getFieldAssetCategoryIds()
+										/>
 									</div>
-								</div>
-							<#else>
-								<div class="user-card">
-									<div class="aspect-ratio-item-center-middle card-type-asset-icon">
-											<span class="sticker sticker-primary">
-												<span class="sticker-overlay">
-													<@clay.icon symbol="${(entry.isIconVisible())?then(entry.getIconId(),'web-content')}" />
-												</span>
-											</span>
-									</div>
-								</div>
-							</#if>
-						</div>
+								</#if>
 
-						<div class="card-body">
-							<div class="card-row">
-								<div class="autofit-col autofit-col-expand">
-									<section class="autofit-section">
-										<#if entry.isCreationDateVisible()>
-											<#setting locale="${locale}" />
-											<#assign creationDate = entry.getCreationDateString()?date("MMM d, yy, h:mm a") />
-
-											<p class="card-subtitle">
-												<span class="text-truncate-inline">
-													<span class="text-truncate">
-														${creationDate?string.long}
-													</span>
-												</span>
-											</p>
-										</#if>
-
-										<h3 class="card-title">
-											<a class="d-inline-grid" href="${entry.getViewURL()}">
-												<span class="line-clamp-3">${entry.getHighlightedTitle()}</span>
+								<#if entry.isDocumentFormVisible()>
+									<div class="expand-details">
+										<span class="list-group-text text-2">
+											<a href="javascript:void(0);" role="button">
+												<@liferay.language key="details" />...
 											</a>
-										</h3>
-
-										<#if entry.isAssetCategoriesOrTagsVisible()>
-											<div class="c-mt-2 search-document-tags">
-												<@liferay_asset["asset-tags-summary"]
-													className=entry.getClassName()
-													classPK=entry.getClassPK()
-													paramName=entry.getFieldAssetTagNames()
-												/>
-												<@liferay_asset["asset-categories-summary"]
-													className=entry.getClassName()
-													classPK=entry.getClassPK()
-													displayStyle="simple-category"
-													paramName=entry.getFieldAssetCategoryIds()
-												/>
-											</div>
-										</#if>
-									</section>
-								</div>
-
-								<#if entry.isAssetRendererURLDownloadVisible()>
-									<div class="autofit-col c-mr-n2">
-										<span
-											class="lfr-portal-tooltip"
-											title="${languageUtil.format(locale, 'download-x', ['(' + languageUtil.formatStorageSize(entry.getAssetRendererDownloadSize(), locale) + ')'])}"
-										>
-											<@clay.link
-												aria\-label="${languageUtil.format(locale, 'download-x', [entry.getTitle()])}"
-												cssClass="link-monospaced link-outline link-outline-borderless link-outline-secondary"
-												displayType="secondary"
-												href="${entry.getAssetRendererURLDownload()}"
-											>
-												<@clay.icon symbol="download" />
-											</@clay.link>
 										</span>
+									</div>
+
+									<div class="hide search-results-list table-details table-responsive">
+										<table class="table table-head-bordered table-hover table-sm table-striped">
+											<thead>
+												<tr>
+													<th class="table-cell-expand-smaller table-cell-text-end">
+														<@liferay.language key="key" />
+													</th>
+													<th class="table-cell-expand">
+														<@liferay.language key="value" />
+													</th>
+												</tr>
+											</thead>
+
+											<tbody>
+												<#list entry.getDocumentFormFieldDisplayContexts() as fieldDisplayContext>
+													<tr>
+														<td class="table-cell-expand-smaller table-cell-text-end table-details-content">
+															<strong>${htmlUtil.escape(fieldDisplayContext.getName())}</strong>
+														</td>
+														<td class="table-cell-expand table-details-content">
+															<code>
+																${fieldDisplayContext.getValuesToString()}
+															</code>
+														</td>
+													</tr>
+												</#list>
+											</tbody>
+										</table>
 									</div>
 								</#if>
 							</div>
-						</div>
+						</section>
 					</div>
 				</li>
 			</#list>
 		</#if>
 	</ul>
 </div>
+
+<@liferay_aui.script use="aui-base">
+	A.one('#search-results-display-list').delegate(
+		'click',
+		function(event) {
+			var currentTarget = event.currentTarget;
+
+			currentTarget.siblings('.search-results-list').toggleClass('hide');
+		},
+		'.expand-details'
+	);
+</@liferay_aui.script>

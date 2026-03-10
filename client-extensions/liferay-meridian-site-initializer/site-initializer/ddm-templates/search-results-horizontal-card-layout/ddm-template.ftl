@@ -1,5 +1,5 @@
 <#if searchResultsPortletDisplayContext.getKeywords()?has_content>
-	<div class="c-mb-4 c-mt-4 search-total-label">
+	<div class="c-mb-4 search-total-label">
 		<#if searchContainer.getTotal() == 1>
 			${languageUtil.format(locale, "x-result-for-x", [searchContainer.getTotal(), "<strong>" + htmlUtil.escape(searchResultsPortletDisplayContext.getKeywords()) + "</strong>"], false)}
 		<#else>
@@ -16,7 +16,7 @@
 					<div class="card card-horizontal file-card card-flush">
 						<div class="card-row align-items-center c-gapx-3">
 							<div class="flex-shrink-0" style="width: 33%">
-								<div class="aspect-ratio card-item-first">
+								<div class="aspect-ratio aspect-ratio-3-to-2 card-item-first">
 									<#if entry.isThumbnailVisible()>
 										<img alt="${htmlUtil.escape(entry.getTitle())}" class="aspect-ratio-item aspect-ratio-item-flush aspect-ratio-item-vertical-flush aspect-ratio-item-center-middle object-fit-cover" src="${entry.getThumbnailURLString()}" />
 									<#elseif entry.isUserPortraitVisible() && stringUtil.equals(entry.getClassName(), userClassName)>
