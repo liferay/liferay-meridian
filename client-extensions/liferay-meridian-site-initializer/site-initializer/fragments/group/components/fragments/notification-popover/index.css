@@ -1,0 +1,34 @@
+.notification-popover-fragment {
+	> .component-action .badge {
+		inset-block-start: -0.25rem;
+		inset-inline-start: 50%;
+		margin: 0;
+		pointer-events: none;
+		position: absolute;
+	}
+
+	.notifications-popover {
+		border: none;
+		box-shadow: var(--dropdown-box-shadow);
+		margin: 0;
+		padding: 0;
+
+		&.content-display-dropdown-menu {
+			border-radius: var(--border-radius-lg);
+		}
+	}
+
+	.notification-popover-fragment__content {
+		.dropdown-item-text:not(:first-child) {
+			border-top: 0.0625rem solid var(--gray-200);
+		}
+
+		.list-group-notification .list-group-item {
+			border-width: 0 0 0.0625rem;
+		}
+
+		.list-group-notification .list-group-item-flex {
+			margin-bottom: 0;
+		}
+	}
+}

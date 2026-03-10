@@ -1,0 +1,131 @@
+{
+	"fieldSets": [
+		{
+			"fields": [
+				{
+					"defaultValue": "panel",
+					"label": "content-display",
+					"name": "contentDisplay",
+					"type": "select",
+					"typeOptions": {
+						"validValues": [
+							{
+								"label": "Panel",
+								"value": "panel"
+							},
+							{
+								"label": "Dropdown Menu",
+								"value": "dropdown-menu"
+							}
+						]
+					}
+				},
+				{
+					"defaultValue": "block-end span-inline-end",
+					"label": "Position Area",
+					"name": "positionArea",
+					"type": "select",
+					"typeOptions": {
+						"validValues": [
+							{
+								"label": "bottom",
+								"value": "block-end"
+							},
+							{
+								"label": "bottom left",
+								"value": "block-end inline-start"
+							},
+							{
+								"label": "bottom right",
+								"value": "block-end inline-end"
+							},
+							{
+								"label": "bottom span-left",
+								"value": "block-end span-inline-start"
+							},
+							{
+								"label": "bottom span-right",
+								"value": "block-end span-inline-end"
+							},
+							{
+								"label": "left",
+								"value": "inline-start"
+							},
+							{
+								"label": "left span-bottom",
+								"value": "inline-start span-block-end"
+							},
+							{
+								"label": "left span-top",
+								"value": "inline-start span-block-start"
+							},
+							{
+								"label": "right",
+								"value": "inline-end"
+							},
+							{
+								"label": "right span-bottom",
+								"value": "inline-end span-block-end"
+							},
+							{
+								"label": "right span-top",
+								"value": "inline-end span-block-start"
+							},
+							{
+								"label": "top",
+								"value": "block-start"
+							},
+							{
+								"label": "top left",
+								"value": "block-start inline-start"
+							},
+							{
+								"label": "top right",
+								"value": "block-start inline-end"
+							},
+							{
+								"label": "top span-left",
+								"value": "block-start span-inline-start"
+							},
+							{
+								"label": "top span-right",
+								"value": "block-start span-inline-end"
+							}
+						]
+					}
+				},
+				{
+					"defaultValue": "1rem",
+					"label": "offset",
+					"name": "offset",
+					"type": "length"
+				},
+				{
+					"defaultValue": "24rem",
+					"label": "width",
+					"name": "width",
+					"type": "length"
+				},
+				{
+					"defaultValue": "sm",
+					"label": "Button Size",
+					"name": "buttonSize",
+					"type": "select",
+					"typeOptions": {
+						"validValues": [
+							{
+								"label": "normal",
+								"value": "nm"
+							},
+							{
+								"label": "small",
+								"value": "sm"
+							}
+						]
+					}
+				}
+			],
+			"label": "Notification Popover Options"
+		}
+	]
+}

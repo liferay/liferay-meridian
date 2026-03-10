@@ -1,0 +1,10 @@
+{
+	"configurationPath": "configuration.json",
+	"cssPath": "index.css",
+	"htmlPath": "index.html",
+	"icon": "bell-on",
+	"jsPath": "index.js",
+	"name": "Notification Popover",
+	"thumbnailPath": "thumbnail.png",
+	"type": "component"
+}

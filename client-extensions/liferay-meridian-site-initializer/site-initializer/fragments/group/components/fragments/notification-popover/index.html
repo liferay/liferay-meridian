@@ -1,0 +1,22 @@
+[#if themeDisplay.isSignedIn()]
+	<div class="notification-popover-fragment">
+		<button class="component-action component-action-${configuration.buttonSize}">
+			[@clay.icon cssClass="text-6" symbol="bell-on" /]
+		</button>
+	</div>
+
+	<script>
+		if (Liferay?.Language?._cache) {
+			Liferay.Language._cache = {
+				...Liferay.Language._cache,
+				'an-error-occurred': '${languageUtil.get(locale, "an-error-occurred")}',
+				'mark-as-read': '${languageUtil.get(locale, "mark-as-read")}',
+				'new-notification': '${languageUtil.get(locale, "new-notification")}',
+				'notifications': '${languageUtil.get(locale, "notifications")}',
+				'notification-was-marked-as-read-successfully': '${languageUtil.get(locale, "notification-was-marked-as-read-successfully")}',
+				'view-all': '${languageUtil.get(locale, "view-all")}',
+				'you-do-not-have-any-notifications': '${languageUtil.get(locale, "you-do-not-have-any-notifications")}',
+			};
+		}
+	</script>
+[/#if]
