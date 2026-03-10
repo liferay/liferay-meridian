@@ -1,0 +1,15 @@
+.lfr-layout-structure-item-navbar {
+	position: sticky;
+	inset-block-start: 0;
+	z-index: 980;
+
+	@media (min-width: 576px) {
+		inset-block-start: calc(var(--toolbar-height, 0px) + var(--control-menu-container-height, 0px));
+	}
+}
+
+.navbar-fragment {
+	.page-editor__no-fragments-state {
+		min-width: 5rem;
+	}
+}

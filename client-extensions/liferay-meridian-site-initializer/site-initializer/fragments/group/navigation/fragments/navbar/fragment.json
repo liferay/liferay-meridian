@@ -1,0 +1,10 @@
+{
+	"configurationPath": "configuration.json",
+	"cssPath": "index.css",
+	"htmlPath": "index.html",
+	"icon": "bars",
+	"jsPath": "index.js",
+	"name": "Navbar",
+	"thumbnailPath": "thumbnail.png",
+	"type": "component"
+}

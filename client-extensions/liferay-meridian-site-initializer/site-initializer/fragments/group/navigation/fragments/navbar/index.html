@@ -1,0 +1,41 @@
+[#assign navbarId = "navbar_" + fragmentEntryLinkNamespace /]
+
+<div class="navbar-fragment">
+	<nav class="navbar navbar-underline navbar-collapse-absolute navbar-expand-lg navigation-bar navigation-bar-light flex-nowrap shadow-sm">
+		<div class="container-fluid">
+			<div class="d-flex align-items-center c-gapx-3 mr-lg-3">
+				[@clay.button
+					aria\-controls="${navbarId}"
+					aria\-label="${languageUtil.get(locale, 'toggle-navigation')}"
+					aria\-expanded="false"
+					cssClass="component-action component-action-sm navbar-toggler p-0 m-0"
+					data\-target="#${navbarId}"
+					data\-toggle="liferay-collapse"
+					displayType="unstyled"
+					monospaced=true
+					icon="bars"
+				/]
+
+				<lfr-drop-zone data-lfr-drop-zone-id="navbarStart"></lfr-drop-zone>
+			</div>
+
+			<div class="navbar-collapse collapse" id="${navbarId}">
+				<div class="container-fluid">
+					[#assign
+						preferences = freeMarkerPortletPreferences.getPreferences({
+							"portletSetupPortletDecoratorId": "barebone",
+							"displayStyle": "ddmTemplate_MERIDIAN-NAVBAR-UNDERLINE"
+						})
+					/]
+
+					[@liferay.navigation_menu
+						instance_id=navbarId
+						default_preferences=preferences
+					/]
+				</div>
+			</div>
+
+			<lfr-drop-zone data-lfr-drop-zone-id="navbarEnd"></lfr-drop-zone>
+		</div>
+	</nav>
+</div>
