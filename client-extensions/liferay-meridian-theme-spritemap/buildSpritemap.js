@@ -40,7 +40,7 @@ async function buildSpritemap() {
 		svgAttributes = svgAttributes
 			.replace(/id=".*"?/, '')
 			.replace(/xmlns="http:\/\/www\.w3\.org\/2000\/svg"/gm, '');
-		
+
 		content = content
 			.replace(HEADER_REGEXP, '')
 			.replace(/<svg.*?>/gm, `<symbol id="${fileName}" ${svgAttributes}>`)
