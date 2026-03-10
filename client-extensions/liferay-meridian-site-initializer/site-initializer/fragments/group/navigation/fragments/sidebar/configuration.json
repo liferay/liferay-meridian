@@ -1,0 +1,33 @@
+{
+	"fieldSets": [
+		{
+			"configurationRole": "style",
+			"fields": [
+				{
+					"dataType": "string",
+					"defaultValue": "light",
+					"label": "theme",
+					"name": "sidebarTheme",
+					"type": "select",
+					"typeOptions": {
+						"validValues": [
+							{
+								"value": "light"
+							},
+							{
+								"value": "dark"
+							}
+						]
+					}
+				},
+				{
+					"defaultValue": "#FFFFFF",
+					"label": "background-color",
+					"name": "sidebarBackgroundColor",
+					"type": "colorPicker"
+				}
+			],
+			"label": "Sidebar Options"
+		}
+	]
+}

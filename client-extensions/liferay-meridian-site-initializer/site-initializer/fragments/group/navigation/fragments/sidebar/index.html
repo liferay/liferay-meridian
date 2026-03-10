@@ -1,0 +1,61 @@
+[#assign sidebarId = "sidebar_" + fragmentEntryLinkNamespace /]
+
+<div class="sidebar-fragment">
+	<nav class="sidebar-fragment__tbar component-tbar tbar tbar-light">
+		<div class="container-fluid">
+			<ul class="tbar-nav input-group-sm">
+				<li class="tbar-item d-lg-none">
+					[@clay.button
+						aria\-label="show"
+						command="show-modal"
+						commandfor="${sidebarId}"
+						cssClass="component-action component-action-sm"
+						displayType="unstyled"
+						icon="bars"
+					/]
+				</li>
+
+				<li class="tbar-item">
+					<lfr-drop-zone data-lfr-drop-zone-id="tbarStart"></lfr-drop-zone>
+				</li>
+
+				<li class="tbar-item ml-auto">
+					<lfr-drop-zone data-lfr-drop-zone-id="tbarEnd"></lfr-drop-zone>
+				</li>
+			</ul>
+		</div>
+	</nav>
+
+	<dialog class="sidebar-dialog" closedby="any" id="${sidebarId}">
+		<div class="sidebar-fragment__sidebar border-right clay-${configuration.sidebarTheme}" style="background-color: ${configuration.sidebarBackgroundColor};">
+			[@clay.button
+				aria\-label="close"
+				cssClass="close"
+				command="close"
+				commandfor="${sidebarId}"
+				displayType="unstyled"
+				icon="times"
+			/]
+			<div class="d-flex flex-column flex-grow-1 c-gapy-5 px-4 py-3 overflow-y-auto">
+
+				<lfr-drop-zone data-lfr-drop-zone-id="sidebarStart"></lfr-drop-zone>
+
+				<div class="d-flex flex-column flex-grow-1">
+					[#assign
+						preferences = freeMarkerPortletPreferences.getPreferences({
+							"portletSetupPortletDecoratorId": "barebone",
+							"displayStyle": "ddmTemplate_MERIDIAN-VERTICAL-NAV"
+						})
+					/]
+
+					[@liferay.navigation_menu
+						instance_id=navbarId
+						default_preferences=preferences
+					/]
+				</div>
+
+				<lfr-drop-zone data-lfr-drop-zone-id="sidebarEnd"></lfr-drop-zone>
+			</div>
+		</div>
+	</dialog>
+</div>

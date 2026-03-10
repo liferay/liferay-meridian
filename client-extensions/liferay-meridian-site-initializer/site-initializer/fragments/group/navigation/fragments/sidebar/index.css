@@ -1,0 +1,113 @@
+:root {
+	--sidebar-fragment-content-width: 18rem;
+	--sidebar-fragment-width: 0rem;
+
+	@media (min-width: 992px) {
+		--sidebar-fragment-width: var(--sidebar-fragment-content-width);
+	}
+}
+
+.lfr-layout-structure-item-sidebar {
+	--sidebar-fragment-top: calc(var(--toolbar-height, 0px) + var(--control-menu-container-height, 0px));
+
+	position: sticky;
+	inset-block-start: 0;
+	z-index: 980;
+
+	@media (min-width: 576px) {
+		inset-block-start: var(--sidebar-fragment-top);
+	}
+}
+
+.sidebar-fragment {
+	padding-inline-start: var(--sidebar-fragment-width);
+
+	.page-editor__no-fragments-state {
+		padding: 1rem !important;
+
+		.sidebar-fragment__tbar & {
+			min-width: 8rem;
+		}
+	}
+
+	.sidebar-fragment__sidebar {
+		display: flex;
+		flex-direction: column;
+		inset-block: var(--sidebar-fragment-top) 0;
+		margin: 0;
+		padding: 0;
+		position: fixed;
+		transition: translate var(--transition-duration) cubic-bezier(0.4, 0, 0.2, 1);
+		translate: -100% 0;
+		width: var(--sidebar-fragment-content-width);
+		z-index: 50;
+
+		@media (min-width: 992px) {
+			translate: 0;
+		}
+
+		.close {
+			color: var(--gray-100);
+			display: none;
+			inset-block-start: 0.75rem;
+			inset-inline-end: -3rem;
+			opacity: 0;
+			position: absolute;
+			transition: opacity var(--transition-duration) linear, display var(--transition-duration) allow-discrete;
+		}
+	}
+
+	.sidebar-dialog {
+		--transition-duration: .5s;
+		border: none;
+		margin: 0;
+		padding: 0;
+		transition: display var(--transition-duration) allow-discrete, overlay var(--transition-duration) allow-discrete;
+
+		@media (min-width: 992px) {
+			display: block;
+			z-index: 50;
+		}
+
+		&::backdrop {
+			background-color: var(--gray-700);
+			inset-block: var(--sidebar-fragment-top) 0;
+			opacity: 0;
+			transition: opacity var(--transition-duration) linear;
+		}
+
+		&[open] {
+
+			&::backdrop {
+				opacity: 0.8;
+			}
+
+			.sidebar-fragment__sidebar {
+				translate: 0;
+
+				.close {
+					display: block;
+					opacity: 1;
+				}
+			}
+		}
+	}
+}
+
+@starting-style {
+	.sidebar-fragment {
+		.sidebar-dialog[open] {
+			&::backdrop {
+				opacity: 0;
+			}
+
+			.sidebar-fragment__sidebar {
+				translate: -100% 0;
+
+				.close {
+					opacity: 0;
+				}
+			}
+		}
+	}
+}
