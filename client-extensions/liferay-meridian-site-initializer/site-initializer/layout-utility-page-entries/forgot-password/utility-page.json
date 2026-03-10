@@ -1,0 +1,6 @@
+{
+	"defaultTemplate": true,
+	"externalReferenceCode": "MERIDIAN-FORGOT-PASSWORD",
+	"name": "Forgot Password",
+	"type": "ForgotPassword"
+}
