@@ -13,7 +13,7 @@
 				/]
 
 				[@liferay.navigation_menu
-					instance_id="footerMultiColumnSocialNav_${fragmentEntryLinkNamespace}"
+					instance_id="siteNavigationMenuPortlet_${stringUtil.randomId()}"
 					default_preferences=preferences
 				/]
 			</div>
@@ -29,8 +29,9 @@
 					<div class="footer-4-column-fragment__nav-col">
 						<div>
 							<h3 class="text-3 mb-4" data-lfr-editable-id="heading-title-${i}" data-lfr-editable-type="text">Heading Example</h3>
+
 							[@liferay.navigation_menu
-								instance_id="footerMultiColumnNav${i}_${fragmentEntryLinkNamespace}"
+								instance_id="siteNavigationMenuPortlet_${stringUtil.randomId()}"
 								default_preferences=preferences
 							/]
 						</div>

@@ -1,5 +1,3 @@
-[#assign navbarId = "navbar_" + fragmentEntryLinkNamespace /]
-
 <div class="navbar-fragment">
 	<nav class="navbar navbar-underline navbar-collapse-absolute navbar-expand-lg navigation-bar navigation-bar-light flex-nowrap shadow-sm">
 		<div class="container-fluid">
@@ -29,7 +27,7 @@
 					/]
 
 					[@liferay.navigation_menu
-						instance_id=navbarId
+						instance_id="siteNavigationMenuPortlet_${stringUtil.randomId()}"
 						default_preferences=preferences
 					/]
 				</div>
