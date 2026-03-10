@@ -37,8 +37,17 @@
 			style="position-anchor: --${popoverId}; position-area: ${configuration.positionArea}; inset-${insetArea}: ${configuration.offset}"
 			popover
 		>
-			[#assign preferences = freeMarkerPortletPreferences.getPreferences({"portletSetupPortletDecoratorId": "barebone", "displayStyle": "ddmTemplate_MERIDIAN-DROPDOWN-LIST-MENU"}) /]
-			[@liferay.navigation_menu instance_id="userPersonalMenu_${fragmentEntryLinkNamespace}" default_preferences=preferences /]
+			[#assign
+				preferences = freeMarkerPortletPreferences.getPreferences({
+					"portletSetupPortletDecoratorId": "barebone",
+					"displayStyle": "ddmTemplate_MERIDIAN-DROPDOWN-LIST-MENU"
+				})
+			/]
+
+			[@liferay.navigation_menu
+				instance_id="userPersonalMenu_${fragmentEntryLinkNamespace}"
+				default_preferences=preferences
+			/]
 		</div>
 	</div>
 [#else]
