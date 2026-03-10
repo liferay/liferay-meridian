@@ -1,0 +1,216 @@
+{
+	"pageElement": {
+		"pageElements": [
+			{
+				"definition": {
+					"fragmentStyle": {
+						"minHeight": "calc(100vh - var(--control-menu-container-height, 0px) - var(--toolbar-height, 0px))"
+					},
+					"indexed": true,
+					"layout": {
+						"contentDisplay": "FlexRow"
+					}
+				},
+				"pageElements": [
+					{
+						"definition": {
+							"fragmentStyle": {
+								"paddingBottom": "7",
+								"paddingLeft": "7",
+								"paddingRight": "7",
+								"paddingTop": "7",
+								"width": "50%"
+							},
+							"fragmentViewports": [
+								{
+									"fragmentViewportStyle": {
+										"paddingLeft": "3",
+										"paddingRight": "3"
+									},
+									"id": "landscapeMobile"
+								},
+								{
+									"fragmentViewportStyle": {
+										"width": "100%"
+									},
+									"id": "tablet"
+								}
+							],
+							"indexed": true,
+							"layout": {
+								"contentDisplay": "FlexColumn",
+								"flexWrap": "Wrap",
+								"justify": "Center",
+								"paddingBottom": 8,
+								"paddingLeft": 8,
+								"paddingRight": 8,
+								"paddingTop": 8
+							}
+						},
+						"pageElements": [
+							{
+								"definition": {
+									"fragmentStyle": {
+										"marginLeft": "auto",
+										"marginRight": "auto",
+										"maxWidth": "400px",
+										"width": "100%"
+									},
+									"fragmentViewports": [
+										{
+											"fragmentViewportStyle": {
+												"width": ""
+											},
+											"id": "landscapeMobile"
+										},
+										{
+											"fragmentViewportStyle": {
+												"maxWidth": "",
+												"width": ""
+											},
+											"id": "tablet"
+										}
+									],
+									"indexed": true,
+									"layout": {}
+								},
+								"pageElements": [
+									{
+										"definition": {
+											"fragment": {
+												"key": "site-identity",
+												"siteKey": "[$GROUP_KEY$]"
+											},
+											"fragmentConfig": {
+												"showSiteName": true
+											},
+											"fragmentFields": [],
+											"fragmentStyle": {
+												"marginBottom": "7"
+											},
+											"indexed": true
+										},
+										"type": "Fragment"
+									},
+									{
+										"definition": {
+											"fragment": {
+												"key": "BASIC_COMPONENT-heading"
+											},
+											"fragmentConfig": {
+												"headingLevel": "h1"
+											},
+											"fragmentFields": [
+												{
+													"id": "element-text",
+													"value": {
+														"fragmentLink": {},
+														"text": {
+															"value_i18n": {
+																"en_US": "Login"
+															}
+														}
+													}
+												}
+											],
+											"fragmentStyle": {
+												"marginBottom": "2"
+											},
+											"fragmentViewports": [
+												{
+													"fragmentViewportStyle": {
+														"marginBottom": "5"
+													},
+													"id": "landscapeMobile"
+												}
+											],
+											"indexed": true
+										},
+										"type": "Fragment"
+									},
+									{
+										"definition": {
+											"fragment": {
+												"key": "BASIC_COMPONENT-paragraph"
+											},
+											"fragmentConfig": {},
+											"fragmentFields": [
+												{
+													"id": "element-text",
+													"value": {
+														"fragmentLink": {},
+														"text": {
+															"value_i18n": {
+																"en_US": "Welcome back! Please enter your details."
+															}
+														}
+													}
+												}
+											],
+											"fragmentStyle": {
+												"marginBottom": "5",
+												"textColor": "textSecondaryColor"
+											},
+											"fragmentViewports": [
+												{
+													"fragmentViewportStyle": {
+														"hidden": true
+													},
+													"id": "landscapeMobile"
+												}
+											],
+											"indexed": true
+										},
+										"type": "Fragment"
+									},
+									{
+										"definition": {
+											"widgetInstance": {
+												"widgetConfig": {
+													"portletSetupPortletDecoratorId": "borderless"
+												},
+												"widgetName": "com_liferay_login_web_portlet_LoginPortlet"
+											}
+										},
+										"type": "Widget"
+									}
+								],
+								"type": "Section"
+							}
+						],
+						"type": "Section"
+					},
+					{
+						"definition": {
+							"fragmentStyle": {
+								"backgroundFragmentImage": {
+									"url": {
+										"value": "https://images.unsplash.com/photo-1496917756835-20cb06e75b4e?w=1280"
+									}
+								},
+								"width": "50%"
+							},
+							"fragmentViewports": [
+								{
+									"fragmentViewportStyle": {
+										"hidden": true
+									},
+									"id": "tablet"
+								}
+							],
+							"indexed": true,
+							"layout": {}
+						},
+						"type": "Section"
+					}
+				],
+				"type": "Section"
+			}
+		],
+		"type": "Root"
+	},
+	"settings": {
+		"colorSchemeName": "01",
+		"themeName": "Classic"
+	}
+}
