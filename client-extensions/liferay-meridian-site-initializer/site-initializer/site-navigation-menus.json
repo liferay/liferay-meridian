@@ -45,5 +45,31 @@
 		],
 		"name": "Social Navigation",
 		"typeSite": 3
+	},
+	{
+		"externalReferenceCode": "MERIDIAN-USER-PERSONAL-BAR-NAVIGATION",
+		"menuItems": [
+			{
+				"displayIcon": "cog",
+				"externalReferenceCode": "MERIDIAN-USER-PERSONAL-BAR-NAVIGATION-ACCOUNT-SETTINGS",
+				"name_i18n": {
+					"en_US": "Account Settings"
+				},
+				"type": "url",
+				"url": "/manage?p_p_id=com_liferay_my_account_web_portlet_MyAccountPortlet&p_p_lifecycle=0",
+				"useNewTab": false
+			},
+			{
+				"displayIcon": "logout",
+				"externalReferenceCode": "MERIDIAN-USER-PERSONAL-BAR-NAVIGATION-LOGOUT",
+				"name_i18n": {
+					"en_US": "Sign Out"
+				},
+				"type": "url",
+				"url": "/c/portal/logout",
+				"useNewTab": false
+			}
+		],
+		"name": "User Personal Bar Navigation"
 	}
 ]
