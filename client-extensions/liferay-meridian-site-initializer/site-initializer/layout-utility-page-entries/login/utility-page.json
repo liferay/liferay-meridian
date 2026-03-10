@@ -1,6 +1,6 @@
 {
 	"defaultTemplate": true,
-	"externalReferenceCode": "MERIDIAN-LOGIN",
+	"externalReferenceCode": "MRDN-LOGIN",
 	"name": "Login",
 	"type": "Login"
 }

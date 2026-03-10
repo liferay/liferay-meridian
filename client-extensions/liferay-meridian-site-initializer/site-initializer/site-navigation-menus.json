@@ -1,10 +1,10 @@
 [
 	{
-		"externalReferenceCode": "MERIDIAN-SOCIAL-NAVIGATION",
+		"externalReferenceCode": "MRDN-SOCIAL-NAVIGATION",
 		"menuItems": [
 			{
 				"displayIcon": "social-facebook",
-				"externalReferenceCode": "MERIDIAN-SOCIAL-NAVIGATION-FACEBOOK",
+				"externalReferenceCode": "MRDN-SOCIAL-NAVIGATION-FACEBOOK",
 				"name_i18n": {
 					"en_US": "Facebook"
 				},
@@ -14,7 +14,7 @@
 			},
 			{
 				"displayIcon": "social-instagram",
-				"externalReferenceCode": "MERIDIAN-SOCIAL-NAVIGATION-INSTAGRAM",
+				"externalReferenceCode": "MRDN-SOCIAL-NAVIGATION-INSTAGRAM",
 				"name_i18n": {
 					"en_US": "Instagram"
 				},
@@ -24,7 +24,7 @@
 			},
 			{
 				"displayIcon": "twitter-x",
-				"externalReferenceCode": "MERIDIAN-SOCIAL-NAVIGATION-X",
+				"externalReferenceCode": "MRDN-SOCIAL-NAVIGATION-X",
 				"name_i18n": {
 					"en_US": "X"
 				},
@@ -34,7 +34,7 @@
 			},
 			{
 				"displayIcon": "video",
-				"externalReferenceCode": "MERIDIAN-SOCIAL-NAVIGATION-YOUTUBE",
+				"externalReferenceCode": "MRDN-SOCIAL-NAVIGATION-YOUTUBE",
 				"name_i18n": {
 					"en_US": "Youtube"
 				},
@@ -47,11 +47,11 @@
 		"typeSite": 3
 	},
 	{
-		"externalReferenceCode": "MERIDIAN-USER-PERSONAL-BAR-NAVIGATION",
+		"externalReferenceCode": "MRDN-USER-PERSONAL-BAR-NAVIGATION",
 		"menuItems": [
 			{
 				"displayIcon": "cog",
-				"externalReferenceCode": "MERIDIAN-USER-PERSONAL-BAR-NAVIGATION-ACCOUNT-SETTINGS",
+				"externalReferenceCode": "MRDN-USER-PERSONAL-BAR-NAVIGATION-ACCOUNT-SETTINGS",
 				"name_i18n": {
 					"en_US": "Account Settings"
 				},
@@ -61,7 +61,7 @@
 			},
 			{
 				"displayIcon": "logout",
-				"externalReferenceCode": "MERIDIAN-USER-PERSONAL-BAR-NAVIGATION-LOGOUT",
+				"externalReferenceCode": "MRDN-USER-PERSONAL-BAR-NAVIGATION-LOGOUT",
 				"name_i18n": {
 					"en_US": "Sign Out"
 				},

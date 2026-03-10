@@ -272,7 +272,7 @@
 											"widgetInstance": {
 												"widgetConfig": {
 													"displayInDocumentForm": "false",
-													"displayStyle": "ddmTemplate_MERIDIAN-SEARCH-RESULTS-LIST-FLUSH-LAYOUT",
+													"displayStyle": "ddmTemplate_MRDN-SEARCH-RESULTS-LIST-FLUSH-LAYOUT",
 													"displayStyleGroupId": "[$GROUP_ID$]",
 													"displayStyleGroupKey": "[$GROUP_KEY$]",
 													"federatedSearchKey": "",

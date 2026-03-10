@@ -1,6 +1,6 @@
 {
 	"className": "com.liferay.portal.search.web.internal.result.display.context.SearchResultSummaryDisplayContext",
-	"ddmTemplateKey": "MERIDIAN-SEARCH-RESULTS-LIST-FLUSH-LAYOUT",
+	"ddmTemplateKey": "MRDN-SEARCH-RESULTS-LIST-FLUSH-LAYOUT",
 	"description": "Display results with a list",
 	"name": "List Flush Layout",
 	"resourceClassName": "com.liferay.portlet.display.template.PortletDisplayTemplate"

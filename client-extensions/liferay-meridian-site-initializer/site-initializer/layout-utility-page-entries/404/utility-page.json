@@ -1,6 +1,6 @@
 {
 	"defaultTemplate": true,
-	"externalReferenceCode": "MERIDIAN-404-ERROR",
+	"externalReferenceCode": "MRDN-404-ERROR",
 	"name": "404",
 	"type": "ErrorCode404"
 }

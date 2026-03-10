@@ -1,6 +1,6 @@
 {
 	"className": "com.liferay.portal.kernel.theme.NavItem",
-	"ddmTemplateKey": "MERIDIAN-NAVBAR-UNSTYLED-STACKED",
+	"ddmTemplateKey": "MRDN-NAVBAR-UNSTYLED-STACKED",
 	"description": "Displays a navigation menu with an unstyled stacked navigation bar",
 	"name": "Bar unstyled stacked",
 	"resourceClassName": "com.liferay.portlet.display.template.PortletDisplayTemplate"
