@@ -1,3 +1,5 @@
+[#assign navbarId = "navbar_" + fragmentEntryLinkNamespace /]
+
 <div class="navbar-fragment">
 	<nav class="navbar navbar-underline navbar-collapse-absolute navbar-expand-lg navigation-bar navigation-bar-light flex-nowrap shadow-sm">
 		<div class="container-fluid">
@@ -6,7 +8,7 @@
 					aria\-controls="${navbarId}"
 					aria\-label="${languageUtil.get(locale, 'toggle-navigation')}"
 					aria\-expanded="false"
-					cssClass="component-action component-action-sm navbar-toggler p-0 m-0"
+					cssClass="component-action component-action-sm d-lg-none"
 					data\-target="#${navbarId}"
 					data\-toggle="liferay-collapse"
 					displayType="unstyled"
