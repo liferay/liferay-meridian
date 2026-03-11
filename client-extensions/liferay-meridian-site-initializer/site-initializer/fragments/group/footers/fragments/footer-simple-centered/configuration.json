@@ -7,7 +7,7 @@
 					"dataType": "string",
 					"defaultValue": "light",
 					"label": "theme",
-					"name": "footerTheme",
+					"name": "theme",
 					"type": "select",
 					"typeOptions": {
 						"validValues": [
@@ -23,13 +23,13 @@
 				{
 					"defaultValue": "#FFFFFF",
 					"label": "background-color",
-					"name": "footerBackgroundColor",
+					"name": "backgroundColor",
 					"type": "colorPicker"
 				},
 				{
 					"defaultValue": "var(--body-color)",
 					"label": "color",
-					"name": "footerColor",
+					"name": "color",
 					"type": "colorPicker"
 				}
 			],
