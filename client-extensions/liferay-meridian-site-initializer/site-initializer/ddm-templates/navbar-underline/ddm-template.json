@@ -1,7 +1,6 @@
 {
 	"className": "com.liferay.portal.kernel.theme.NavItem",
 	"ddmTemplateKey": "MRDN-NAVBAR-UNDERLINE",
-	"description": "Displays a navigation menu with an underline navigation bar",
 	"name": "Bar underline",
 	"resourceClassName": "com.liferay.portlet.display.template.PortletDisplayTemplate"
 }

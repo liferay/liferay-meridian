@@ -1,7 +1,6 @@
 {
 	"className": "com.liferay.portal.search.web.internal.result.display.context.SearchResultSummaryDisplayContext",
 	"ddmTemplateKey": "MRDN-SEARCH-RESULTS-HORIZONTAL-CARD-LAYOUT",
-	"description": "Display results with a list of horizontal cards",
 	"name": "Horizontal Card Layout",
 	"resourceClassName": "com.liferay.portlet.display.template.PortletDisplayTemplate"
 }
