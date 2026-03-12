@@ -254,7 +254,7 @@ A vertical navigation component suitable for dashboards or documentation sites.
 
 <br/><br/>
 
-### 🧭 Widgets
+### 🧰 Widgets
 
 #### <ins>Create Account</ins>
 A custom user registration form designed to replace the default Liferay "Create Account" widget.
