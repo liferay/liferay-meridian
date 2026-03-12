@@ -1,0 +1,56 @@
+<div class="create-account-widget">
+	<form>
+		<div class="form-group-autofit">
+			<div class="form-group-item">
+				<label for="${fragmentEntryLinkNamespace}_firstName">${languageUtil.get(locale, "first-name")}</label>
+				<input id="${fragmentEntryLinkNamespace}_firstName" name="firstName" class="form-control" type="text">
+			</div>
+			<div class="form-group-item">
+				<label for="${fragmentEntryLinkNamespace}_lastName">${languageUtil.get(locale, "last-name")}</label>
+				<input id="${fragmentEntryLinkNamespace}_lastName" name="lastName" class="form-control" type="text">
+			</div>
+		</div>
+		<div class="form-group">
+			<label for="${fragmentEntryLinkNamespace}_email">${languageUtil.get(locale, "email")}</label>
+			<input autocomplete="off" id="${fragmentEntryLinkNamespace}_email" name="email" class="form-control" type="text">
+		</div>
+		<div class="form-group">
+			<label for="${fragmentEntryLinkNamespace}_password">${languageUtil.get(locale, "password")}</label>
+			<input autocomplete="off" id="${fragmentEntryLinkNamespace}_password" name="password" class="form-control" type="password">
+			<div class="form-text">
+				<ul class="pl-3">
+					<li>${languageUtil.get(locale, "must-be-at-least-8-characters", "Must be at least 8 characters")}</li>
+					<li>${languageUtil.get(locale, "mix-of-uppercase-and-lowercase", "Mix of uppercase & lowercase")}</li>
+					<li>${languageUtil.get(locale, "contain-at-least-1-number", "Contain at least 1 number")}</li>
+				</ul>
+			</div>
+		</div>
+		<button class="btn btn-block btn-primary" type="submit">${languageUtil.get(locale, "create-account")}</button>
+	</form>
+</div>
+
+<script>
+	if (Liferay?.Language?._cache) {
+		Liferay.Language._cache = {
+			...Liferay.Language._cache,
+			'account-created-successfully': '${languageUtil.get(locale, "account-created-successfully", "Account created successfully")}',
+			'an-error-occurred': '${languageUtil.get(locale, "an-error-occurred")}',
+			'contain-at-least-1-number': '${languageUtil.get(locale, "contain-at-least-1-number", "Contain at least 1 number")}',
+			'create-account': '${languageUtil.get(locale, "create-account")}',
+			'email': '${languageUtil.get(locale, "email")}',
+			'first-name': '${languageUtil.get(locale, "first-name")}',
+			'hide-password': '${languageUtil.get(locale, "hide-password", "Hide password")}',
+			'last-name': '${languageUtil.get(locale, "last-name")}',
+			'mix-of-uppercase-and-lowercase': '${languageUtil.get(locale, "mix-of-uppercase-and-lowercase", "Mix of uppercase & lowercase")}',
+			'must-be-at-least-8-characters': '${languageUtil.get(locale, "must-be-at-least-8-characters", "Must be at least 8 characters")}',
+			'must-be-at-least-x-characters-long': '${languageUtil.get(locale, "must-be-at-least-x-characters-long", "Must be at least {0} characters long")}',
+			'password': '${languageUtil.get(locale, "password")}',
+			'please-enter-a-valid-email-address': '${languageUtil.get(locale, "please-enter-a-valid-email-address")}',
+			'show-password': '${languageUtil.get(locale, "show-password", "Show password")}',
+			'that-password-must-contain-at-least-x-lowercase-characters': '${languageUtil.get(locale, "that-password-must-contain-at-least-x-lowercase-characters")}',
+			'that-password-must-contain-at-least-x-numbers': '${languageUtil.get(locale, "that-password-must-contain-at-least-x-numbers")}',
+			'that-password-must-contain-at-least-x-uppercase-characters': '${languageUtil.get(locale, "that-password-must-contain-at-least-x-uppercase-characters")}',
+			'this-field-is-required': '${languageUtil.get(locale, "this-field-is-required")}',
+		};
+	}
+</script>

@@ -1,0 +1,10 @@
+{
+	"configurationPath": "configuration.json",
+	"cssPath": "index.css",
+	"htmlPath": "index.html",
+	"icon": "user-plus",
+	"jsPath": "index.js",
+	"name": "Create Account",
+	"thumbnailPath": "thumbnail.png",
+	"type": "component"
+}
