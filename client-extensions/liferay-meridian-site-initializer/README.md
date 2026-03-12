@@ -253,6 +253,16 @@ A vertical navigation component suitable for dashboards or documentation sites.
 | Background Color | Color Picker | #FFFFFF | Sidebar background color |
 
 <br/><br/>
+
+### 🧭 Widgets
+
+#### <ins>Create Account</ins>
+A custom user registration form designed to replace the default Liferay "Create Account" widget.
+
+##### Configuration Options
+*(No configuration options available)*
+
+<br/><br/>
 ---
 <br/>
 
