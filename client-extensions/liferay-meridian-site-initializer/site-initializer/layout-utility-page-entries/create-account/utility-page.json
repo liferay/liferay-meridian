@@ -1,0 +1,6 @@
+{
+	"defaultTemplate": true,
+	"externalReferenceCode": "MRDN-CREATE-ACCOUNT",
+	"name": "Create Account",
+	"type": "CreateAccount"
+}
