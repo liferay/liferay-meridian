@@ -268,7 +268,7 @@ function main() {
 				 	: React.createElement(
 						'div',
 						{
-							className: 'd-flex flex-column align-items-center c-gapy-2 p-4 text-secondary',
+							className: 'd-flex flex-column align-items-center c-gapy-2 p-4',
 						},
 						React.createElement(
 							'div',
