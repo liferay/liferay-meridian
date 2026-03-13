@@ -23,10 +23,6 @@
 			border-top: 0.0625rem solid var(--gray-200);
 		}
 
-		.list-group-notification .list-group-item {
-			border-width: 0 0 0.0625rem;
-		}
-
 		.list-group-notification .list-group-item-flex {
 			margin-bottom: 0;
 		}

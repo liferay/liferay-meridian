@@ -95,13 +95,13 @@
 					}
 				},
 				{
-					"defaultValue": "1rem",
+					"defaultValue": "0.75rem",
 					"label": "offset",
 					"name": "offset",
 					"type": "length"
 				},
 				{
-					"defaultValue": "24rem",
+					"defaultValue": "32rem",
 					"label": "width",
 					"name": "width",
 					"type": "length"

@@ -64,10 +64,10 @@ $list-group-text-active-color: $text-secondary;
 
 // .list-group-notification .list-group-item-primary
 
-$list-group-notification-item-border-bottom-width: 0;
-$list-group-notification-item-border-left-width: 0;
-$list-group-notification-item-border-right-width: 0;
-$list-group-notification-item-border-top-width: 0;
+$list-group-notification-item-border-bottom-width: 0rem;
+$list-group-notification-item-border-left-width: 0rem;
+$list-group-notification-item-border-right-width: 0rem;
+$list-group-notification-item-border-top-width: 0rem;
 
 $list-group-notification-item-primary: (
 	border-left-color: $primary-l1,

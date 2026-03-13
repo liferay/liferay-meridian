@@ -68,9 +68,7 @@
 												"key": "notification-popover",
 												"siteKey": "[$GROUP_KEY$]"
 											},
-											"fragmentConfig": {
-												"offset": "0.8125rem"
-											},
+											"fragmentConfig": {},
 											"fragmentFields": [],
 											"indexed": true
 										},
