@@ -1,0 +1,15 @@
+.account-selector-root {
+	.account-selector {
+		.btn-account-selector {
+			height: var(--btn-monospaced-size);
+
+			.order-info {
+				align-items: center;
+			}
+		}
+
+		.label {
+			line-height: 1;
+		}
+	}
+}
