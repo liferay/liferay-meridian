@@ -294,3 +294,13 @@ These templates control how search results are displayed:
 | Card Flush Layout | Display results with a grid of cards |
 | List Flush Layout | Display results with a list |
 | Horizontal Card Layout | Display results with a list of horizontal cards |
+
+<br/>
+
+### Language Selector Templates
+
+These templates control how language selector is displayed:
+
+| Template | Description |
+|----------|-------------|
+| Dropdown Menu | Displays a dropdown menu each language's full name alongside its corresponding flag icon |
