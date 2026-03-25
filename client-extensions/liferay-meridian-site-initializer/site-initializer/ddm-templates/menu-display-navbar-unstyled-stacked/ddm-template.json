@@ -1,6 +1,6 @@
 {
 	"className": "com.liferay.portal.kernel.theme.NavItem",
-	"ddmTemplateKey": "MRDN-DROPDOWN-LIST-MENU",
-	"name": "Dropdown List Menu",
+	"ddmTemplateKey": "MRDN-MENU-DISPLAY-NAVBAR-UNSTYLED-STACKED",
+	"name": "Bar Unstyled Stacked",
 	"resourceClassName": "com.liferay.portlet.display.template.PortletDisplayTemplate"
 }

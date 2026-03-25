@@ -1,6 +1,6 @@
 {
 	"className": "com.liferay.portal.kernel.theme.NavItem",
-	"ddmTemplateKey": "MRDN-ICON-LIST",
-	"name": "Icon List",
+	"ddmTemplateKey": "MRDN-MENU-DISPLAY-DROPDOWN-LIST-MENU",
+	"name": "Dropdown List Menu",
 	"resourceClassName": "com.liferay.portlet.display.template.PortletDisplayTemplate"
 }

@@ -1,6 +1,6 @@
 {
 	"className": "com.liferay.portal.kernel.theme.NavItem",
-	"ddmTemplateKey": "MRDN-NAVBAR-UNSTYLED-STACKED",
-	"name": "Bar unstyled stacked",
+	"ddmTemplateKey": "MRDN-MENU-DISPLAY-ICON-LIST",
+	"name": "Icon List",
 	"resourceClassName": "com.liferay.portlet.display.template.PortletDisplayTemplate"
 }

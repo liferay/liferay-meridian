@@ -1,6 +1,6 @@
 {
 	"className": "com.liferay.portal.kernel.theme.NavItem",
-	"ddmTemplateKey": "MRDN-VERTICAL-NAV",
-	"name": "Vertical nav",
+	"ddmTemplateKey": "MRDN-MENU-DISPLAY-NAVBAR-UNSTYLED",
+	"name": "Bar Unstyled",
 	"resourceClassName": "com.liferay.portlet.display.template.PortletDisplayTemplate"
 }
