@@ -107,6 +107,21 @@ A flexible grid layout component for organizing content.
 
 <br/>
 
+#### <ins>List Container</ins>
+A list container component to display lists of users, tasks, or any other resource in your application.
+
+##### Configuration Options
+
+###### General Configuration
+
+| Field | Type | Default | Description |
+|-------|------|---------|-------------|
+| Number of Items | Integer | 3 | Number of list items (min 1) |
+| Content Display | Select | "list" | Display style. Options: List, Card, Card Outline |
+| Show dividers | Checkbox | true | Show divider between each list item |
+
+<br/>
+
 #### <ins>Notification Popover</ins>
 Displays notifications in a popover interface.
 

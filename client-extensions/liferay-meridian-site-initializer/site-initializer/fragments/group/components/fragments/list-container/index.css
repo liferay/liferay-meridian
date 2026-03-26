@@ -1,0 +1,46 @@
+.list-container-fragment {
+	> li {
+		padding-block: 1rem;
+
+		&.card {
+			color: var(--body-color);
+			padding-inline: 1rem;
+		}
+
+		.page-editor__no-fragments-state {
+			padding: 5vh 5vw !important;
+		}
+	}
+}
+
+.list-container-fragment--dividers {
+	> li {
+		&:not(:last-child) {
+			border-bottom: 0.0625rem solid var(--gray-200);
+		}
+
+		&.card {
+			margin-bottom: 0;
+
+			&:first-child {
+				border-bottom-left-radius: 0;
+				border-bottom-right-radius: 0;
+			}
+
+			&:last-child {
+				border-top-left-radius: 0;
+				border-top-right-radius: 0;
+			}
+
+			&:not(:first-child):not(:last-child) {
+				border-radius: 0;
+			}
+		}
+
+		&.card-outline {
+			&:not(:last-child) {
+				border-bottom-width: 0;
+			}
+		}
+	}
+}

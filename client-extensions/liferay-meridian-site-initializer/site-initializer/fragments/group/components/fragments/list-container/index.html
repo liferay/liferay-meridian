@@ -1,0 +1,7 @@
+<ul class="list-unstyled list-container-fragment [#if configuration.showDividers]list-container-fragment--dividers[/#if]">
+	[#list 1..configuration.numberOfItems as i]
+		<li class="${configuration.contentDisplay}">
+			<lfr-drop-zone data-lfr-drop-zone-id="${i}" data-lfr-priority="${i}"></lfr-drop-zone>
+		</li>
+	[/#list]
+</ul>

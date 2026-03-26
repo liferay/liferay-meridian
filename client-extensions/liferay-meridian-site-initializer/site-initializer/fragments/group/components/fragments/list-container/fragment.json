@@ -1,0 +1,10 @@
+{
+	"configurationPath": "configuration.json",
+	"cssPath": "index.css",
+	"htmlPath": "index.html",
+	"icon": "cards",
+	"jsPath": "index.js",
+	"name": "List Container",
+	"thumbnailPath": "thumbnail.png",
+	"type": "component"
+}
