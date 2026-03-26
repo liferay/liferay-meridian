@@ -303,4 +303,4 @@ These templates control how language selector is displayed:
 
 | Template | Description |
 |----------|-------------|
-| Dropdown Menu | Displays a dropdown menu each language's full name alongside its corresponding flag icon |
+| Dropdown Menu | Displays a dropdown menu with each language's full name alongside its corresponding flag icon |
