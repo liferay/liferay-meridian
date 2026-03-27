@@ -160,6 +160,19 @@ Provides a search interface with spotlight functionality.
 
 <br/>
 
+#### <ins>Star Rating</ins>
+A lightweight, accessible star rating UI
+
+##### Configuration Options
+
+###### General Configuration
+
+| Field | Type | Default | Description |
+|-------|------|---------|-------------|
+| Data Rating | Text | 2.5 | Rating value |
+
+<br/>
+
 #### <ins>User Personal Bar</ins>
 Shows user-specific information and actions.
 

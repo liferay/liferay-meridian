@@ -1,0 +1,16 @@
+{
+	"fieldSets": [
+		{
+			"fields": [
+				{
+					"dataType": "double",
+					"defaultValue": "2.5",
+					"label": "Data Rating",
+					"name": "dataRating",
+					"type": "text"
+				}
+			],
+			"label": "Star Rating Options"
+		}
+	]
+}

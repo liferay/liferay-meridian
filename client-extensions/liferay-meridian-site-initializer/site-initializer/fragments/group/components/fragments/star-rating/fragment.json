@@ -1,0 +1,10 @@
+{
+	"configurationPath": "configuration.json",
+	"cssPath": "index.css",
+	"htmlPath": "index.html",
+	"icon": "star-o",
+	"jsPath": "index.js",
+	"name": "Star Rating",
+	"thumbnailPath": "thumbnail.png",
+	"type": "component"
+}
