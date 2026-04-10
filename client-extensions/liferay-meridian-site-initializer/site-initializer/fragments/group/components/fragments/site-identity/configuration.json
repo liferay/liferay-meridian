@@ -6,7 +6,10 @@
 					"defaultValue": true,
 					"label": "show-site-name",
 					"name": "showSiteName",
-					"type": "checkbox"
+					"type": "checkbox",
+					"typeOptions": {
+						"displayType": "toggle"
+					}
 				}
 			]
 		}

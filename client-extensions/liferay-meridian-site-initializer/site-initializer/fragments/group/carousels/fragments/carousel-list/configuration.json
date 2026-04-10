@@ -25,7 +25,10 @@
 					"defaultValue": "false",
 					"label": "Show Scroll Buttons",
 					"name": "showScrollButtons",
-					"type": "checkbox"
+					"type": "checkbox",
+					"typeOptions": {
+						"displayType": "toggle"
+					}
 				},
 				{
 					"defaultValue": "inner",
@@ -57,14 +60,20 @@
 					"defaultValue": "false",
 					"label": "Show Dot Navigation (markers)",
 					"name": "showMarkers",
-					"type": "checkbox"
+					"type": "checkbox",
+					"typeOptions": {
+						"displayType": "toggle"
+					}
 				},
 				{
 					"defaultValue": "false",
 					"description": "Automatically paginate content",
 					"label": "Auto Pages (Experimental)",
 					"name": "autoPages",
-					"type": "checkbox"
+					"type": "checkbox",
+					"typeOptions": {
+						"displayType": "toggle"
+					}
 				},
 				{
 					"defaultValue": "20lh",
@@ -85,14 +94,20 @@
 					"description": "Only content on the active page is focusable / included in the tab order",
 					"label": "Inert",
 					"name": "inert",
-					"type": "checkbox"
+					"type": "checkbox",
+					"typeOptions": {
+						"displayType": "toggle"
+					}
 				},
 				{
 					"defaultValue": "false",
 					"description": "Shift carousel one slide at a time",
 					"label": "Force Stop",
 					"name": "forceStop",
-					"type": "checkbox"
+					"type": "checkbox",
+					"typeOptions": {
+						"displayType": "toggle"
+					}
 				}
 			],
 			"label": "Carousel List Options"

@@ -41,7 +41,10 @@
 					"defaultValue": "true",
 					"label": "Show Dividers",
 					"name": "showDividers",
-					"type": "checkbox"
+					"type": "checkbox",
+					"typeOptions": {
+						"displayType": "toggle"
+					}
 				}
 			],
 			"label": "List Container Options"

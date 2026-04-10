@@ -50,7 +50,10 @@
 					"defaultValue": false,
 					"label": "Dismissible",
 					"name": "dismissible",
-					"type": "checkbox"
+					"type": "checkbox",
+					"typeOptions": {
+						"displayType": "toggle"
+					}
 				}
 			],
 			"label": "Alert Options"
