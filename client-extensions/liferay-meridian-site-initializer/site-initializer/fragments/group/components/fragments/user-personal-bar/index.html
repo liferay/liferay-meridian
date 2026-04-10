@@ -15,8 +15,9 @@
 		[@clay.button
 			aria\-label=languageUtil.format(locale, 'x-user-profile', user.getFullName())
 			cssClass="position-relative"
+			command="toggle-popover"
+			commandfor="${popoverId}"
 			displayType="unstyled"
-			popovertarget="${popoverId}"
 			title="user-profile-menu"
 			style="anchor-name: --${popoverId};"
 		]

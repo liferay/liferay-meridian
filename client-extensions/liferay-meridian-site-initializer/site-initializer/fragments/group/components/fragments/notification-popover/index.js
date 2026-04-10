@@ -210,7 +210,8 @@ function main() {
 			{
 				'aria-label': unreadNotificationsCount > 0 ? `${unreadNotificationsCount} ${Liferay.Language.get('new-notification')}` : Liferay.Language.get('notifications'),
 				className: `component-action component-action-${configuration.buttonSize} position-relative overflow-visible`,
-				popovertarget: `${popoverId}`,
+				command: 'toggle-popover',
+				commandfor: `${popoverId}`,
 				style: {
 					anchorName: `--${popoverId}`,
 				}
